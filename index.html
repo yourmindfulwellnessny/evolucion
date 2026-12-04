@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/hero-camino.jpg">
+<link rel="preload" as="image" href="assets/mentoria-1a1.jpg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Service","name":"Evolución · Mentoría 1:1 de 8 semanas","provider":{"@type":"LocalBusiness","name":"Mindful Wellness","legalName":"Mindful Wellness & Coaching LLC","url":"https://www.mindfulbymonica.com/","telephone":"+1-201-679-9969","address":{"@type":"PostalAddress","addressLocality":"Wallington","addressRegion":"NJ","addressCountry":"US"}},"areaServed":"Virtual y New Jersey","availableLanguage":["es","en"],"offers":{"@type":"Offer","price":"600","priceCurrency":"USD","url":"https://www.mindfulbymonica.com/evolucion/inscripcion.html"}}
 </script>
@@ -368,6 +368,41 @@ footer{background:var(--night);color:rgba(255,255,255,.78);padding:60px 0 110px;
 
 @media(max-width:700px){.ident,.letter,.who,.promise,.journey,.incl,.voices,.invest,.faq{padding:56px 0}.final{padding:60px 0}.portrait{max-width:300px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+
+/* ===== Actualización dic. 2026: marca lavanda, mentoría individual, logo a la derecha ===== */
+:root{--night:#4a1a45;--night2:#5b2a5c;--wine:#6a3069;--wine2:#8e3f8a}
+.hero,.promise,.invest,.final,footer,.tile.big{background:radial-gradient(70% 95% at 0% 100%,rgba(178,86,167,.7),transparent 66%),radial-gradient(50% 70% at 100% 0%,rgba(117,211,117,.16),transparent 62%),linear-gradient(135deg,#4a1a45 0%,#6a3069 55%,#5b2a5c 100%)!important}
+.nav.solid{background:rgba(74,26,69,.95)!important}
+.nav .wrap{justify-content:flex-start}
+.nav-links{order:1;flex:1}
+.nav-links .btn{margin-left:auto}
+.brand{order:2}
+/* Hero dividido: texto a la izquierda, foto real a la derecha */
+@media(min-width:901px){
+  .hero{min-height:auto!important;padding:130px 0 70px!important;align-items:center!important}
+  .hero:after{left:50%!important;top:0!important;bottom:0!important;height:auto!important;background:url(assets/mentoria-1a1.jpg) 82% 45%/cover no-repeat!important}
+  .hero:before{background:linear-gradient(90deg,rgba(74,26,69,0) 49%,rgba(74,26,69,.55) 50%,rgba(74,26,69,0) 58%)!important}
+  .hero-in{margin:0!important;max-width:520px!important;text-align:left!important}
+  .hero-in .kicker,.hero-in .hero-list,.hero-in .hero-ctas,.hero-in .by{justify-content:flex-start!important}
+  .hero-in p.big{margin-left:0!important}
+  .motto{margin-left:0!important}
+  .hero h1{font-size:clamp(3.4rem,6vw,5.2rem)!important}
+}
+@media(max-width:900px){
+  .hero{padding:44vh 0 40px!important}
+  .hero:after{height:46vh!important;background:url(assets/mentoria-1a1.jpg) 50% 45%/cover no-repeat!important}
+  .hero:before{background:linear-gradient(180deg,rgba(74,26,69,0) 0,rgba(74,26,69,0) 34vh,#4a1a45 46vh)!important}
+}
+/* Inversión solo cuando la persona la pide */
+.pay-on{align-self:center}
+.pay-on>summary{list-style:none;cursor:pointer;display:block;text-align:center;padding:26px 24px;border-radius:24px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);color:#fff;font:italic 500 1.35rem var(--serif)}
+.pay-on>summary::-webkit-details-marker{display:none}
+.pay-on>summary span{display:block;margin-top:8px;font:700 .78rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold2)}
+.pay-on>summary span:after{content:" ↓"}
+.pay-on[open]>summary{display:none}
+.pay-on{border:0!important;padding:0!important}
+.pay-on>summary::after,.pay-on>summary::before{display:none!important;content:none!important}
+.pay-on>summary:hover{background:rgba(255,255,255,.14)}
 </style>
 </head>
 <body>
@@ -380,7 +415,7 @@ footer{background:var(--night);color:rgba(255,255,255,.78);padding:60px 0 110px;
     <div class="nav-links">
       <a href="#viaje">El programa</a>
       <a href="#carta">Conóceme</a>
-      <a href="#inversion">Inversión</a>
+      <a href="#inversion">Qué incluye</a>
       <a href="#preguntas">Preguntas</a>
       <a class="btn btn-gold" href="#empezar">Llamada gratuita</a>
     </div>
@@ -388,10 +423,10 @@ footer{background:var(--night);color:rgba(255,255,255,.78);padding:60px 0 110px;
 </nav>
 
 <!-- HERO -->
-<header class="hero dark" role="img" aria-label="Mujer frente a dos caminos al atardecer, pensando qué ruta tomar">
+<header class="hero dark" role="img" aria-label="Dos mujeres conversando en una sesión de mentoría uno a uno">
   <div class="wrap">
     <div class="hero-in">
-      <span class="kicker rv">Programa de mentoría 1:1 · 8 semanas</span>
+      <span class="kicker rv">Mentoría individual de 8 semanas · Mindful Wellness</span>
       <h1 class="rv d1">Evolución<span class="acc">Mentoría para mujeres que quieren crecer en su vida, su carrera o su proyecto.</span></h1>
       <p class="big rv d2">En 8 sesiones conmigo pasas de <b>“sé que puedo más”</b> a <b>un plan claro</b>, con metas, fechas y la confianza para cumplirlo. Virtual o en El Jardín, Wallington NJ.</p>
       <ul class="hero-list rv d2">
@@ -585,9 +620,9 @@ footer{background:var(--night);color:rgba(255,255,255,.78);padding:60px 0 110px;
   <span class="aur a1"></span><span class="aur a2"></span>
   <div class="wrap">
     <div class="center">
-      <span class="kicker rv">Tu inversión</span>
-      <h2 class="rv d1">Una decisión <em>que se queda contigo</em></h2>
-      <p class="lead rv d2">Sin letras pequeñas. Esto es todo lo que recibes durante tus 8 semanas.</p>
+      <span class="kicker rv">Lo que recibes</span>
+      <h2 class="rv d1">Todo lo que vives <em>en tus 8 semanas</em></h2>
+      <p class="lead rv d2">Una mentoría uno a uno, hecha a tu medida, con todo lo que necesitas para avanzar.</p>
     </div>
     <div class="inv-grid">
       <ul class="stack rv">
@@ -598,7 +633,7 @@ footer{background:var(--night);color:rgba(255,255,255,.78);padding:60px 0 110px;
         <li><div><b>Tu estrategia y plan de 30 días</b><span>Para tu proyecto, tu carrera o tu nueva etapa.</span></div></li>
         <li><div><b>Tu plan de 90 días</b><span>Para seguir creciendo cuando terminemos.</span></div></li>
       </ul>
-      <div class="price rv d1">
+      <details class="pay-on rv d1"><summary>¿Ya decidiste? <span>Ver la inversión e inscribirme</span></summary><div class="price">
         <span class="ribbon-tag">Inscripciones abiertas</span>
         <span class="kicker">Programa completo · 8 semanas</span>
         <div class="amt"><sup>$</sup><span class="js-precio">600</span></div>
@@ -609,7 +644,7 @@ footer{background:var(--night);color:rgba(255,255,255,.78);padding:60px 0 110px;
         <a class="btn btn-line" href="#empezar">Prefiero hablar primero (gratis)</a>
         <p class="pay">Pago seguro con <b>tarjeta</b> o por <b>Zelle</b> · Acompaño a pocas mujeres a la vez</p>
         <p class="season">Empieza ahora y recibe el 2027 con tu plan listo.</p>
-      </div>
+      </div></details>
     </div>
   </div>
 </section>
