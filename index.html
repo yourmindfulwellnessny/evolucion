@@ -401,6 +401,13 @@ footer{padding:48px 0 30px;font-size:.9rem}
 @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(231,211,166,.0)}50%{box-shadow:0 0 0 8px rgba(231,211,166,.18)}}
 @media(prefers-reduced-motion:reduce){.in-list li,.in-list.in li{opacity:1;translate:none;scale:none;animation:none}.in-list li:after,.pay-on>summary{animation:none}}
 
+
+.pay-link{display:block;text-align:center;text-decoration:none;padding:34px 26px;border-radius:22px;background:var(--ivory);color:var(--plum);animation:pulse 3.2s ease-in-out infinite;transition:transform .3s}
+.pay-link:hover{transform:translateY(-4px)}
+.pay-link .pq{display:block;font:italic 500 1.7rem/1.2 var(--serif)}
+.pay-link .pl{display:block;margin-top:10px;font:800 .74rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--lav)}
+.pay-link small{display:block;margin-top:8px;font-size:.85rem;color:var(--muted)}
+
 /* barra móvil */
 .mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;transform:translateY(140%);transition:transform .4s}
 .mbar.show{transform:none}
@@ -593,15 +600,7 @@ footer{padding:48px 0 30px;font-size:.9rem}
         <li><b>Tu Rueda de la Vida</b>Al inicio, en la semana 7 y al cierre, para ver tu avance.</li>
         <li><b>Tu plan y tu certificado</b>Tu plan para seguir cuidándote y “Honro mi evolución”.</li>
       </ul>
-      <details class="pay-on rv d1"><summary>¿Ya decidiste?<span>Ver la inversión e inscribirme</span></summary><div class="price">
-        <small>Programa completo · 8 semanas</small>
-        <div class="amt"><sup>$</sup><span class="js-precio">600</span></div>
-        <div class="per">equivale a <span class="js-semana">$75</span> por semana</div>
-        <div class="cuotas" id="cuotasTxt"></div>
-        <a class="btn btn-gold" href="inscripcion.html">Reservar mi lugar <span class="arrow">→</span></a>
-        <a class="btn btn-soft" href="#empezar">Prefiero hablar primero (gratis)</a>
-        <p class="pay">Pago seguro con tarjeta o por Zelle · Acompaño a pocas mujeres a la vez</p>
-      </div></details>
+      <a class="pay-on pay-link rv d1" href="inscripcion.html"><span class="pq">¿Ya decidiste?</span><span class="pl">Llena tu cupón de inscripción →</span><small>Después eliges cómo pagar: tarjeta o Zelle</small></a>
     </div>
   </div>
 </section>
@@ -695,7 +694,7 @@ footer{padding:48px 0 30px;font-size:.9rem}
   $$('.js-precio').forEach(function(e){e.textContent=Number(precio).toLocaleString('en-US')});
   $$('.js-semana').forEach(function(e){e.textContent=money(Math.round(precio/8))});
   var faq='El programa completo es de '+money(precio)+' por las 8 semanas';
-  if(cu.activo){var ct=$('#cuotasTxt');ct.textContent='o '+cu.numero+' cuotas de '+money(cu.monto);ct.style.display='block';faq+=', o en '+cu.numero+' cuotas de '+money(cu.monto)}
+  if(cu.activo){faq+=', o en '+cu.numero+' cuotas de '+money(cu.monto)}
   $('#faqPrecio').textContent=faq+'. Puedes pagar con tarjeta o por Zelle, y si prefieres lo conversamos primero en tu llamada gratuita.';
 
   // menú sólido y barra móvil
