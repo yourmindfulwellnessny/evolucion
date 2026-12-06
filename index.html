@@ -243,6 +243,37 @@ footer{padding:48px 0 30px;font-size:.9rem}
 .f-links a:hover{color:#fff}
 .f-copy{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.6);font-size:.8rem}
 
+
+/* PARA QUIÉN ES · LLEGAS / TE VAS */
+.trans{margin-top:44px;max-width:1000px;margin-inline:auto}
+.tr-head{display:grid;grid-template-columns:150px 1fr 56px 1fr;gap:0 18px;padding:0 24px 12px}
+.tr-head b{font:800 .72rem var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.tr-head .ha{color:var(--muted)}.tr-head .hb{color:var(--lav)}
+.tr-list{list-style:none;display:grid;gap:10px}
+.tr{display:grid;grid-template-columns:150px 1fr 56px 1fr;gap:0 18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 24px;transition:box-shadow .35s,border-color .35s,transform .35s}
+.tr:hover{border-color:var(--lav2);box-shadow:0 22px 36px -30px rgba(74,26,69,.6);transform:translateY(-2px)}
+.tr-k{font:800 .7rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.tr p small{display:none}
+.tr-a{color:var(--muted);font-size:1rem;line-height:1.45}
+.tr-b{font:600 1.3rem/1.25 var(--serif);color:var(--plum)}
+.tr-ar{position:relative;height:2px;background:linear-gradient(90deg,var(--line),var(--lav));transform-origin:left;transform:scaleX(0);transition:transform .9s ease .3s}
+.tr-ar:after{content:"";position:absolute;right:-1px;top:-4px;border:5px solid transparent;border-left:7px solid var(--lav);border-right:0}
+.tr.in .tr-ar{transform:scaleX(1)}
+.tr .tr-b{opacity:.15;transition:opacity .8s ease .6s}
+.tr.in .tr-b{opacity:1}
+.tr-note{margin:26px auto 22px;text-align:center;font:italic 500 1.25rem var(--serif);color:var(--lav);max-width:620px}
+.weeks .facts{margin-top:40px}
+.dlg-cta{margin-top:20px;width:100%}
+@media(max-width:900px){
+  .tr-head{display:none}
+  .tr{grid-template-columns:1fr;gap:6px;padding:18px 20px}
+  .tr p small{display:block;font:800 .64rem var(--sans);letter-spacing:.18em;text-transform:uppercase;margin-bottom:2px}
+  .tr-a small{color:var(--muted)}.tr-b small{color:var(--lav)}
+  .tr-ar{width:34px;height:2px;margin:6px 0}
+  .tr-k{margin-bottom:4px}
+  .tr-b{font-size:1.22rem}
+}
+
 /* barra móvil */
 .mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;transform:translateY(140%);transition:transform .4s}
 .mbar.show{transform:none}
@@ -285,7 +316,7 @@ footer{padding:48px 0 30px;font-size:.9rem}
 <nav class="nav" id="nav" aria-label="Principal">
   <div class="wrap">
     <div class="nav-links">
-      <a href="#programa">El programa</a>
+      <a href="#para-quien">Para quién es</a>
       <a href="#semanas">Las 8 semanas</a>
       <a href="#monica">Con Mónica</a>
       <a href="#preguntas">Preguntas</a>
@@ -311,28 +342,20 @@ footer{padding:48px 0 30px;font-size:.9rem}
   </div>
 </header>
 
-<!-- 2. PARA TI -->
-<section class="forher" id="programa">
+<!-- 2. PARA QUIÉN ES · CÓMO LLEGAS Y CÓMO TE VAS -->
+<section class="forher" id="para-quien">
   <div class="wrap">
-    <div class="fh-grid">
-      <div>
-        <span class="kicker rv">Evolución es para ti si…</span>
-        <h2 class="rv d1">Cuidas de todos. <em>Ahora te toca a ti.</em></h2>
-        <p class="fh-ans rv d2">Evolución es tu espacio para <b>volver a ti</b>: a tu ritmo, acompañada y con un plan propio.</p>
-      </div>
-      <ul class="fh-list rv d1">
-        <li><span>01</span>Llegas a casa cansada y sin nada que dar.</li>
-        <li><span>02</span>Dices que sí cuando quieres decir que no.</li>
-        <li><span>03</span>Cargas culpa y te hablas con dureza.</li>
-        <li><span>04</span>Sientes que perdiste de vista quién eres.</li>
-      </ul>
+    <div class="center">
+      <span class="kicker rv">Para quién es</span>
+      <h2 class="rv d1">Para la mujer que cuida de todos <em>y quiere volver a cuidarse</em></h2>
+      <p class="lead rv d2">Así llegas a Evolución, y así te vas después de 8 semanas.</p>
     </div>
-    <div class="facts rv">
-      <div class="fact"><b>8</b><span>encuentros individuales de 60 minutos, uno por semana</span></div>
-      <div class="fact"><b>3</b><span>pueden ser presenciales en El Jardín, Wallington NJ</span></div>
-      <div class="fact"><b>5–15</b><span>minutos de práctica entre encuentros</span></div>
-      <div class="fact"><b>1</b><span>cuaderno Evolución para escribir a mano</span></div>
+    <div class="trans">
+      <div class="tr-head rv" aria-hidden="true"><span></span><b class="ha">Cómo llegas</b><span></span><b class="hb">Cómo te vas</b></div>
+      <ul class="tr-list"><li class="tr rv d1"><span class="tr-k">Energía</span><p class="tr-a"><small>Llegas</small>Llegas a casa cansada y sin nada que dar.</p><span class="tr-ar" aria-hidden="true"></span><p class="tr-b"><small>Te vas</small>Llegas a casa con energía y un ritual que te recarga.</p></li><li class="tr rv d2"><span class="tr-k">Emociones</span><p class="tr-a"><small>Llegas</small>Explotas o te apagas, y después te sientes mal.</p><span class="tr-ar" aria-hidden="true"></span><p class="tr-b"><small>Te vas</small>Entiendes lo que sientes y sabes volver a la calma.</p></li><li class="tr rv d3"><span class="tr-k">Tu voz interior</span><p class="tr-a"><small>Llegas</small>Te hablas con dureza.</p><span class="tr-ar" aria-hidden="true"></span><p class="tr-b"><small>Te vas</small>Te hablas con cariño y con verdad.</p></li><li class="tr rv d1"><span class="tr-k">Límites</span><p class="tr-a"><small>Llegas</small>Dices que sí cuando quieres decir que no.</p><span class="tr-ar" aria-hidden="true"></span><p class="tr-b"><small>Te vas</small>Dices lo que necesitas, con claridad y con amor.</p></li><li class="tr rv d2"><span class="tr-k">Culpa</span><p class="tr-a"><small>Llegas</small>Cargas culpas que no te dejan avanzar.</p><span class="tr-ar" aria-hidden="true"></span><p class="tr-b"><small>Te vas</small>Sueltas lo que no era tuyo y haces las paces contigo.</p></li><li class="tr rv d3"><span class="tr-k">Propósito</span><p class="tr-a"><small>Llegas</small>Sientes que perdiste de vista quién eres.</p><span class="tr-ar" aria-hidden="true"></span><p class="tr-b"><small>Te vas</small>Reconoces tus dones y sales con un plan propio.</p></li></ul>
     </div>
+    <p class="tr-note rv">Lo ves con tus propios ojos: tu Rueda de la Vida del inicio, al lado de la del cierre.</p>
+    <div class="center rv"><a class="btn btn-gold" href="#empezar">Quiero conocer Evolución <span class="arrow">→</span></a></div>
   </div>
 </section>
 
@@ -340,9 +363,15 @@ footer{padding:48px 0 30px;font-size:.9rem}
 <section class="weeks" id="semanas">
   <div class="wrap">
     <div class="center">
-      <span class="kicker rv">Tu camino</span>
+      <span class="kicker rv">Cómo funciona</span>
       <h2 class="rv d1">8 semanas, <em>3 etapas</em></h2>
-      <p class="lead rv d2">Toca cada semana para ver lo que vivimos juntas y lo que te llevas.</p>
+      <p class="lead rv d2">Un encuentro contigo cada semana y prácticas cortas que caben en tu día. Toca cada semana para ver lo que vivimos juntas.</p>
+    </div>
+    <div class="facts rv">
+      <div class="fact"><b>8</b><span>encuentros individuales de 60 minutos, uno por semana</span></div>
+      <div class="fact"><b>3</b><span>pueden ser presenciales en El Jardín, Wallington NJ</span></div>
+      <div class="fact"><b>5–15</b><span>minutos de práctica entre encuentros</span></div>
+      <div class="fact"><b>1</b><span>cuaderno Evolución para escribir a mano</span></div>
     </div>
 
     <div class="stage">
@@ -372,7 +401,7 @@ footer{padding:48px 0 30px;font-size:.9rem}
       </div>
     </div>
 
-    <div class="weeks-cta rv"><a class="btn btn-plum" href="#empezar">Quiero conocer Evolución <span class="arrow">→</span></a></div>
+    <div class="weeks-cta rv"><a class="btn btn-plum" href="#empezar">Quiero empezar mi semana 1 <span class="arrow">→</span></a></div>
   </div>
 </section>
 
@@ -389,30 +418,12 @@ footer{padding:48px 0 30px;font-size:.9rem}
         <div><dt>Te llevas</dt><dd class="take" id="dlgK"></dd></div>
       </dl>
       <span class="mode" id="dlgM"></span>
+      <a class="btn btn-plum dlg-cta" href="#empezar" id="dlgGo">Quiero vivir esta semana <span class="arrow">→</span></a>
       <div class="dlg-nav"><button type="button" id="dlgPrev">← Anterior</button><button type="button" id="dlgNext">Siguiente →</button></div>
     </div>
   </div>
   <button class="dlg-x" type="button" id="dlgX" aria-label="Cerrar">×</button>
 </dialog>
-
-<!-- 4. CÓMO TERMINAS -->
-<section class="result dark">
-  <div class="wrap res-grid">
-    <div>
-      <span class="kicker rv">Así terminas</span>
-      <h2 class="rv d1">En 8 semanas, <em>vuelves a ti</em></h2>
-      <p class="lead rv d2">Lo vas a ver con tus propios ojos: tu Rueda de la Vida del inicio, al lado de la del cierre.</p>
-      <a class="btn btn-gold rv d3" href="#empezar">Quiero conocer Evolución <span class="arrow">→</span></a>
-    </div>
-    <ul class="res-list rv d1">
-      <li>Más tranquila y en paz contigo misma.</li>
-      <li>Con más energía al llegar a casa.</li>
-      <li>Expresando lo que necesitas, con claridad y con amor.</li>
-      <li>Mirándote con compasión y reconociendo tus dones.</li>
-      <li>Con un plan propio para seguir cuidándote.</li>
-    </ul>
-  </div>
-</section>
 
 <!-- 5. CON MÓNICA -->
 <section class="monica" id="monica">
@@ -511,7 +522,7 @@ footer{padding:48px 0 30px;font-size:.9rem}
         <button type="button" class="opt" role="radio" aria-checked="true" data-v="lo antes posible">Lo antes posible</button>
         <button type="button" class="opt" role="radio" aria-checked="false" data-v="en enero 2027">En enero 2027</button>
       </div>
-      <button class="btn btn-plum" type="submit">Quiero conocer Evolución <span class="arrow">→</span></button>
+      <button class="btn btn-plum" type="submit">Quiero mi llamada gratuita <span class="arrow">→</span></button>
       <small>Sin compromiso · Se abre WhatsApp con tu mensaje listo</small>
     </form>
   </div>
@@ -585,6 +596,7 @@ footer{padding:48px 0 30px;font-size:.9rem}
   $('#dlgPrev').addEventListener('click',function(){if(cur>0)fill(cur-1)});
   $('#dlgNext').addEventListener('click',function(){if(cur<7)fill(cur+1)});
   dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+  $('#dlgGo').addEventListener('click',function(){dlg.close()});
 
   // formulario → WhatsApp
   function radio(id){var os=$$('#'+id+' .opt'),v=os[0].dataset.v;os.forEach(function(o){o.addEventListener('click',function(){os.forEach(function(x){x.setAttribute('aria-checked',String(x===o))});v=o.dataset.v})});return function(){return v}}
