@@ -317,6 +317,19 @@ footer:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:
 @media(max-width:900px){.f-grid{grid-template-columns:1fr;gap:26px}footer{padding-bottom:92px}}
 @media(prefers-reduced-motion:reduce){.f-soc a,footer:before{animation:none}}
 
+
+/* ajustes dic. 6 */
+.flip{height:250px}
+.face p{font-size:1.28rem;line-height:1.28}
+.ins .ps{display:block;margin-top:6px;font-size:.9rem;color:var(--muted)}
+.f-ins{width:100%;margin-top:12px}
+.fc-x{display:block;max-height:0;overflow:hidden;opacity:0;transition:max-height .6s ease,opacity .5s ease,margin .5s}
+.fc[aria-checked=true] .fc-x{max-height:420px;opacity:1;margin-top:12px}
+.fc ul,.fc[aria-checked=true] ul{max-height:none;opacity:1;margin-top:10px}
+.fc-p{display:block;font-size:.9rem;line-height:1.5;color:var(--muted)}
+.mq-t span{font-size:1.2rem}
+@media(max-width:900px){.flips{grid-template-columns:1fr!important}.flip{height:190px!important}.face p{font-size:1.2rem!important}}
+
 /* barra móvil */
 .mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:8px;transform:translateY(140%);transition:transform .4s}
 .mbar.show{transform:none}
@@ -371,7 +384,6 @@ footer:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:
 <nav class="nav" id="nav" aria-label="Principal">
   <div class="nav-row" style="max-width:var(--max);margin:0 auto">
     <a class="nav-tag" href="#top"><b>Evolución</b><span>8 semanas para volver a ti</span></a>
-    <a class="btn btn-gold" href="#empezar">Llamada gratuita</a>
     <a class="brand" href="https://www.mindfulbymonica.com/"><img src="assets/logo-claro.png" alt="Mindful Wellness" width="115" height="48"></a>
   </div>
   <div class="qnav" id="qnav"><div class="wrap"><div class="qn-in">
@@ -402,8 +414,8 @@ footer:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:
 </header>
 
 <div class="marq" aria-hidden="true"><div class="mq-t">
-  <span>Calma</span><span>Energía</span><span>Límites con amor</span><span>Compasión</span><span>Mis dones</span><span>Propósito</span><span>Volver a mí</span>
-  <span>Calma</span><span>Energía</span><span>Límites con amor</span><span>Compasión</span><span>Mis dones</span><span>Propósito</span><span>Volver a mí</span>
+  <span>8 semanas para volver a ti</span><span>Mentoría individual, solo tú y yo</span><span>Virtual o presencial en El Jardín</span><span>Tu primera conversación es gratis</span><span>Cuidarte también es cuidar a los tuyos</span><span>Sal con un plan propio</span><span>Tu voz importa</span>
+  <span>8 semanas para volver a ti</span><span>Mentoría individual, solo tú y yo</span><span>Virtual o presencial en El Jardín</span><span>Tu primera conversación es gratis</span><span>Cuidarte también es cuidar a los tuyos</span><span>Sal con un plan propio</span><span>Tu voz importa</span>
 </div></div>
 
 <!-- PARA QUIÉN ES · CÓMO LLEGAS Y CÓMO TE VAS -->
@@ -412,27 +424,27 @@ footer:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:
     <div class="center">
       <span class="kicker rv">Para quién es</span>
       <h2 class="rv d1">Para la mujer que cuida de todos <em>y quiere volver a cuidarse</em></h2>
-      <p class="lead rv d2">Cada tarjeta muestra cómo llegas. Gírala y mira cómo te vas después de 8 semanas.</p>
+      <p class="lead rv d2">Así nos lo cuentan las mujeres al llegar. Gira cada tarjeta y mira cómo se van después de 8 semanas.</p>
     </div>
     <div class="flips" id="flips">
-      <div class="flip rv" tabindex="0" role="button" aria-label="Energía: ver cómo te vas"><div class="flip-in"><div class="face front"><span class="tk">Energía</span><span class="st">Cómo llegas</span><p>Llegas a casa cansada y sin nada que dar.</p><span class="hint">Gira la tarjeta ↻</span></div><div class="face back"><span class="tk">Energía</span><span class="st">Cómo te vas</span><p>Llegas a casa con energía y un ritual que te recarga.</p><span class="hint">Así te vas ✓</span></div></div></div>
-      <div class="flip rv d1" tabindex="0" role="button" aria-label="Emociones: ver cómo te vas"><div class="flip-in"><div class="face front"><span class="tk">Emociones</span><span class="st">Cómo llegas</span><p>Explotas o te apagas, y después te sientes mal.</p><span class="hint">Gira la tarjeta ↻</span></div><div class="face back"><span class="tk">Emociones</span><span class="st">Cómo te vas</span><p>Entiendes lo que sientes y sabes volver a la calma.</p><span class="hint">Así te vas ✓</span></div></div></div>
-      <div class="flip rv d2" tabindex="0" role="button" aria-label="Tu voz interior: ver cómo te vas"><div class="flip-in"><div class="face front"><span class="tk">Tu voz interior</span><span class="st">Cómo llegas</span><p>Te hablas con dureza.</p><span class="hint">Gira la tarjeta ↻</span></div><div class="face back"><span class="tk">Tu voz interior</span><span class="st">Cómo te vas</span><p>Te hablas con cariño y con verdad.</p><span class="hint">Así te vas ✓</span></div></div></div>
-      <div class="flip rv" tabindex="0" role="button" aria-label="Límites: ver cómo te vas"><div class="flip-in"><div class="face front"><span class="tk">Límites</span><span class="st">Cómo llegas</span><p>Dices que sí cuando quieres decir que no.</p><span class="hint">Gira la tarjeta ↻</span></div><div class="face back"><span class="tk">Límites</span><span class="st">Cómo te vas</span><p>Dices lo que necesitas, con claridad y con amor.</p><span class="hint">Así te vas ✓</span></div></div></div>
-      <div class="flip rv d1" tabindex="0" role="button" aria-label="Culpa: ver cómo te vas"><div class="flip-in"><div class="face front"><span class="tk">Culpa</span><span class="st">Cómo llegas</span><p>Cargas culpas que no te dejan avanzar.</p><span class="hint">Gira la tarjeta ↻</span></div><div class="face back"><span class="tk">Culpa</span><span class="st">Cómo te vas</span><p>Sueltas lo que no era tuyo y haces las paces contigo.</p><span class="hint">Así te vas ✓</span></div></div></div>
-      <div class="flip rv d2" tabindex="0" role="button" aria-label="Propósito: ver cómo te vas"><div class="flip-in"><div class="face front"><span class="tk">Propósito</span><span class="st">Cómo llegas</span><p>Sientes que perdiste de vista quién eres.</p><span class="hint">Gira la tarjeta ↻</span></div><div class="face back"><span class="tk">Propósito</span><span class="st">Cómo te vas</span><p>Reconoces tus dones y sales con un plan propio.</p><span class="hint">Así te vas ✓</span></div></div></div>
+      <div class="flip rv" tabindex="0" role="button" aria-label="Energía: ver cómo te vas"><div class="flip-in"><div class="face front"><span class="tk">Energía</span><span class="st">Cómo llegas</span><p>“Termino el día agotada. Llego a casa sin energía ni paciencia, ni para los míos ni para mí.”</p><span class="hint">Gira la tarjeta ↻</span></div><div class="face back"><span class="tk">Energía</span><span class="st">Cómo te vas</span><p>“Tengo un ritual para soltar el día y llego a casa con energía para los míos y para mí.”</p><span class="hint">Así te vas ✓</span></div></div></div>
+      <div class="flip rv d1" tabindex="0" role="button" aria-label="Emociones: ver cómo te vas"><div class="flip-in"><div class="face front"><span class="tk">Emociones</span><span class="st">Cómo llegas</span><p>“Me guardo lo que siento hasta que exploto por algo pequeño, y después me siento culpable.”</p><span class="hint">Gira la tarjeta ↻</span></div><div class="face back"><span class="tk">Emociones</span><span class="st">Cómo te vas</span><p>“Reconozco lo que siento a tiempo, le pongo nombre y sé volver a la calma.”</p><span class="hint">Así te vas ✓</span></div></div></div>
+      <div class="flip rv d2" tabindex="0" role="button" aria-label="Tu voz interior: ver cómo te vas"><div class="flip-in"><div class="face front"><span class="tk">Tu voz interior</span><span class="st">Cómo llegas</span><p>“Me exijo demasiado y me critico por todo. Nunca siento que lo que hago es suficiente.”</p><span class="hint">Gira la tarjeta ↻</span></div><div class="face back"><span class="tk">Tu voz interior</span><span class="st">Cómo te vas</span><p>“Me hablo con cariño y con verdad, y reconozco todo lo que sí hago bien.”</p><span class="hint">Así te vas ✓</span></div></div></div>
+      <div class="flip rv" tabindex="0" role="button" aria-label="Límites: ver cómo te vas"><div class="flip-in"><div class="face front"><span class="tk">Límites</span><span class="st">Cómo llegas</span><p>“Digo que sí a todo por no quedar mal, y mi tiempo se va en lo que otros necesitan.”</p><span class="hint">Gira la tarjeta ↻</span></div><div class="face back"><span class="tk">Límites</span><span class="st">Cómo te vas</span><p>“Digo lo que necesito con claridad y con amor, y elijo a qué le digo que sí.”</p><span class="hint">Así te vas ✓</span></div></div></div>
+      <div class="flip rv d1" tabindex="0" role="button" aria-label="Culpa: ver cómo te vas"><div class="flip-in"><div class="face front"><span class="tk">Culpa</span><span class="st">Cómo llegas</span><p>“Me siento culpable cuando descanso o hago algo para mí, como si no lo mereciera.”</p><span class="hint">Gira la tarjeta ↻</span></div><div class="face back"><span class="tk">Culpa</span><span class="st">Cómo te vas</span><p>“Descanso sin culpa, porque entiendo que cuidarme también es cuidar a los míos.”</p><span class="hint">Así te vas ✓</span></div></div></div>
+      <div class="flip rv d2" tabindex="0" role="button" aria-label="Propósito: ver cómo te vas"><div class="flip-in"><div class="face front"><span class="tk">Propósito</span><span class="st">Cómo llegas</span><p>“Sé que tengo algo más para dar, pero no sé por dónde empezar ni qué me detiene.”</p><span class="hint">Gira la tarjeta ↻</span></div><div class="face back"><span class="tk">Propósito</span><span class="st">Cómo te vas</span><p>“Reconozco mis dones, sé qué quiero construir y tengo un plan para dar el siguiente paso.”</p><span class="hint">Así te vas ✓</span></div></div></div>
     </div>
 
     <div class="wheel rv" id="rueda">
       <div>
         <span class="kicker">Tu Rueda de la Vida</span>
         <h3>Una foto de tu vida, <em>al llegar y al irte</em></h3>
-        <p>Es una herramienta sencilla con 10 áreas de tu vida. Al empezar calificas cada una del 1 al 10 y coloreas tu rueda. La vuelves a colorear al final y ves con tus propios ojos lo que cambió.</p>
+        <p>Es una herramienta sencilla con 11 áreas de tu vida, incluido tu negocio o tu proyecto. Al empezar calificas cada una del 1 al 10 y coloreas tu rueda. La vuelves a colorear al final y ves con tus propios ojos lo que cambió.</p>
         <div class="seg" role="group" aria-label="Ver la rueda"><button type="button" class="on" data-k="a">Al llegar</button><button type="button" data-k="b">Al irte</button></div>
         <div class="w-avg"><div>Promedio<b id="wAvg">4.0</b></div><div>Área más baja<b class="sm" id="wLow">Descanso</b></div></div>
         <span class="w-note">Ejemplo de una participante. Cada rueda es única.</span>
       </div>
-      <svg class="w-svg" id="wSvg" viewBox="0 0 360 360" role="img" aria-label="Rueda de la Vida con 10 áreas"></svg>
+      <svg class="w-svg" id="wSvg" viewBox="0 0 360 360" role="img" aria-label="Rueda de la Vida con 11 áreas"></svg>
     </div>
 
     <div class="cta-one rv"><a class="btn btn-gold" href="#empezar">Quiero conocer Evolución <span class="arrow">→</span></a></div>
@@ -522,7 +534,7 @@ footer:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:
         <li><span class="ix">06</span><b>Tu plan y tu certificado</b>Tu plan para seguir cuidándote y “Honro mi evolución”.</li>
       </ul>
       <details class="ins rv d1" id="inscribirme">
-        <summary><span class="pq">¿Ya decidiste?</span><span class="pl">Ver la inversión e inscribirme</span></summary>
+        <summary><span class="pq">¿Lista? Completa tu regalito</span><span class="ps">Ocho semanas que te regalas a ti misma</span><span class="pl">Ver la inversión e inscribirme</span></summary>
         <div class="ins-b">
           <div class="amt"><sup>$</sup><span class="js-precio">600</span></div>
           <div class="per">Programa completo · equivale a <span class="js-semana">$75</span> por semana</div>
@@ -580,22 +592,20 @@ footer:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:
       <div class="focus" role="radiogroup" aria-labelledby="focL" id="focus">
         <button type="button" class="fc" role="radio" aria-checked="true" data-v="mi bienestar emocional">
           <span class="fc-h"><i></i><span><b>Mi bienestar emocional</b><em>Cuidarme a mí para vincularme mejor con otros</em></span></span>
-          <ul><li>Reconocerte y escucharte</li><li>Cuidar tus emociones</li><li>Mejorar tu comunicación con los demás</li><li>Recordar que tu voz importa</li></ul>
+          <span class="fc-x"><span class="fc-p">Para ti, si sientes que das mucho a los demás y te queda poco para ti. Primero te cuidas a ti, y desde ahí te relacionas mejor con tu familia, tu pareja y tu trabajo.</span>
+          <ul><li>Reconocerte y escucharte</li><li>Cuidar tus emociones</li><li>Mejorar tu comunicación con los demás</li><li>Recordar que tu voz importa</li><li>Poner límites con amor</li><li>Descansar sin culpa</li></ul></span>
         </button>
         <button type="button" class="fc" role="radio" aria-checked="false" data-v="mi desarrollo personal y mi negocio">
           <span class="fc-h"><i></i><span><b>Mi desarrollo personal y mi negocio</b><em>Avanzar conmigo misma y con mi idea</em></span></span>
-          <ul><li>Manejar tus emociones</li><li>Salir del estancamiento</li><li>Identificar lo que frena tu idea de negocio</li><li>Seguir adelante contigo misma</li></ul>
+          <span class="fc-x"><span class="fc-p">Para ti, si tienes una idea o un negocio que no termina de despegar. Trabajamos lo emocional que te frena: el miedo, la duda y el cansancio, para que avances con claridad y constancia.</span>
+          <ul><li>Manejar tus emociones</li><li>Salir del estancamiento</li><li>Identificar lo que frena tu idea de negocio</li><li>Confiar en tus dones para emprender</li><li>Ordenar tus prioridades y tu tiempo</li><li>Seguir adelante contigo misma</li></ul></span>
         </button>
-      </div>
-      <span class="lbl" id="whenL">¿Cuándo te gustaría empezar?</span>
-      <div class="opts" role="radiogroup" aria-labelledby="whenL" id="when">
-        <button type="button" class="opt" role="radio" aria-checked="true" data-v="lo antes posible">Lo antes posible</button>
-        <button type="button" class="opt" role="radio" aria-checked="false" data-v="en las próximas semanas">En unas semanas</button>
       </div>
       <div class="send">
         <a class="btn btn-plum" id="sendWa" href="https://wa.me/12016799969" target="_blank" rel="noopener">Enviar por WhatsApp</a>
         <a class="btn btn-soft" id="sendMail" href="mailto:info@mindfulbymonica.com">Enviar por email</a>
       </div>
+      <a class="btn btn-gold f-ins js-ins" href="#inscribirme">Ya estoy lista · Inscribirme <span class="arrow">→</span></a>
     </form>
   </div>
 </section>
@@ -687,21 +697,21 @@ footer:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:
   if(!reduce)whenSeen($('#flips'),function(){timer=setTimeout(function(){wave(true,0)},900)});
 
   /* Rueda de la Vida */
-  var AR=['Salud','Emociones','Yo misma','Familia','Amistades','Trabajo','Recursos','Descanso','Crecimiento','Propósito'];
-  var VA=[5,3,3,6,4,5,5,2,4,3], VB=[7,8,8,8,7,7,6,7,8,9];
-  var COL=['#b256a7','#c76bbd','#8e3f8a','#C9A45C','#d9b66e','#a8843b','#75d375','#5fbf66','#3f9b45','#d9a3d2'];
-  var svg=$('#wSvg'), NS='http://www.w3.org/2000/svg', cx=180, cy=180, R=118, cur=VA.slice(), wedges=[];
+  var AR=['Salud','Emociones','Yo misma','Familia','Amistades','Trabajo','Mi negocio','Recursos','Descanso','Crecimiento','Propósito'];
+  var VA=[5,3,3,6,4,5,3,5,2,4,3], VB=[7,8,8,8,7,7,7,6,7,8,9];
+  var COL=['#b256a7','#c76bbd','#8e3f8a','#C9A45C','#d9b66e','#a8843b','#e0a96d','#75d375','#5fbf66','#3f9b45','#d9a3d2'];
+  var N=AR.length, svg=$('#wSvg'), NS='http://www.w3.org/2000/svg', cx=180, cy=180, R=118, cur=VA.slice(), wedges=[];
   function el(n,a){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);svg.appendChild(e);return e}
   for(var g=2;g<=10;g+=2)el('circle',{cx:cx,cy:cy,r:R*g/10,'class':'grid'});
   function pt(r,a){return [cx+r*Math.cos(a),cy+r*Math.sin(a)]}
   AR.forEach(function(n,i){
-    var a0=-Math.PI/2+i*2*Math.PI/10, am=a0+Math.PI/10;
+    var a0=-Math.PI/2+i*2*Math.PI/N, am=a0+Math.PI/N;
     wedges.push(el('path',{'class':'wedge',fill:COL[i],'fill-opacity':.82}));
     var p=pt(R+8,a0);el('line',{x1:cx,y1:cy,x2:p[0],y2:p[1],stroke:'#eadcea'});
     var t=pt(R+24,am), c=Math.cos(am);
     var tx=el('text',{x:t[0].toFixed(1),y:(t[1]+4).toFixed(1),'text-anchor':Math.abs(c)<.3?'middle':(c>0?'start':'end')});tx.textContent=n;
   });
-  function draw(v){wedges.forEach(function(w,i){var a0=-Math.PI/2+i*2*Math.PI/10+.015,a1=a0+2*Math.PI/10-.03,r=Math.max(.5,R*v[i]/10),p0=pt(r,a0),p1=pt(r,a1);
+  function draw(v){wedges.forEach(function(w,i){var a0=-Math.PI/2+i*2*Math.PI/N+.015,a1=a0+2*Math.PI/N-.03,r=Math.max(.5,R*v[i]/10),p0=pt(r,a0),p1=pt(r,a1);
     w.setAttribute('d','M'+cx+' '+cy+'L'+p0[0].toFixed(1)+' '+p0[1].toFixed(1)+'A'+r.toFixed(1)+' '+r.toFixed(1)+' 0 0 1 '+p1[0].toFixed(1)+' '+p1[1].toFixed(1)+'Z')})}
   function stats(v){var s=0,lo=0;v.forEach(function(x,i){s+=x;if(x<v[lo])lo=i});$('#wAvg').textContent=(s/v.length).toFixed(1);$('#wLow').textContent=AR[lo]}
   draw(cur);stats(VA);
@@ -750,8 +760,8 @@ footer:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:
 
   /* formulario: WhatsApp y email siempre listos */
   function radio(id){var os=$$('#'+id+' [role=radio]'),v=os[0].dataset.v;os.forEach(function(o){o.addEventListener('click',function(){os.forEach(function(x){x.setAttribute('aria-checked',String(x===o))});v=o.dataset.v;upd()})});return function(){return v}}
-  var focus=radio('focus'), when=radio('when');
-  function msg(){var n=($('#fName').value||'').trim();return 'Hola Mónica'+(n?', soy '+n:'')+'. Quiero mi llamada gratuita de Evolución. Me gustaría trabajar '+focus()+' y empezar '+when()+'.'}
+  var focus=radio('focus');
+  function msg(){var n=($('#fName').value||'').trim();return 'Hola Mónica'+(n?', soy '+n:'')+'. Quiero mi llamada gratuita de Evolución. Me gustaría trabajar '+focus()+''+'.'}
   function upd(){var m=msg();$('#sendWa').href=wa(m);$('#sendMail').href='mailto:'+MAIL+'?subject='+encodeURIComponent('Quiero conocer Evolución')+'&body='+encodeURIComponent(m+'\n\nMi WhatsApp: ')}
   $('#fName').addEventListener('input',upd);upd();
   $('#apply').addEventListener('submit',function(e){e.preventDefault();$('#sendWa').click()});
