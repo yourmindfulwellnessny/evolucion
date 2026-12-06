@@ -403,9 +403,78 @@ footer{background:var(--night);color:rgba(255,255,255,.78);padding:60px 0 110px;
 .pay-on{border:0!important;padding:0!important}
 .pay-on>summary::after,.pay-on>summary::before{display:none!important;content:none!important}
 .pay-on>summary:hover{background:rgba(255,255,255,.14)}
+/* ===== Programa del cuaderno Evolución: figuras y semanas (dic. 2026) ===== */
+.mwf{fill:none;stroke:var(--wine);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.tf{padding:64px 0;background:linear-gradient(180deg,#fff,var(--ivory))}
+.tf-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.tf-c{display:flex;flex-direction:column;justify-content:space-between;gap:18px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 20px 18px;min-height:210px;transition:transform .35s,box-shadow .35s,border-color .35s}
+.tf-c:hover,.tf-c:focus-visible{transform:translateY(-5px);border-color:var(--lav2);box-shadow:0 24px 40px -28px rgba(106,48,105,.6)}
+.tf-q{font:italic 500 1.32rem/1.25 var(--serif);color:var(--wine)}
+.tf-a{display:flex;align-items:center;gap:10px;padding-top:12px;border-top:1px solid var(--line)}
+.tf-a .mwf{width:52px;height:52px;flex:none;stroke-width:2.6;transition:transform .4s}
+.tf-c:hover .tf-a .mwf{transform:scale(1.12) translateY(-2px)}
+.tf-a b{display:block;font:700 .92rem/1.2 var(--sans);color:var(--wine)}
+.tf-a small{font:800 .66rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--lav)}
+.wt{text-align:center;padding:12px 8px 12px;font-size:1.05rem}
+.wt .mwf{display:block;width:58px;height:58px;stroke-width:2.2;margin:0 auto 4px;transition:transform .35s}
+.wt[aria-selected=true] .mwf{stroke:#fff;transform:scale(1.08)}
+.wt[aria-selected=true] .mwf *{fill-opacity:.35}
+.wp{grid-template-columns:230px 1fr;gap:36px;align-items:center}
+.wp-fig{position:relative;background:radial-gradient(circle at 50% 55%,#f6eef6 0,#fff 70%);border-radius:24px}
+.wp-fig .mwf{width:100%;height:auto;aspect-ratio:1}
+.wp.on .wp-fig .mwf{animation:mwin 1s ease both}
+@keyframes mwin{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
+.wp-n{position:absolute;left:12px;top:6px;font:600 2.6rem/1 var(--serif);background:linear-gradient(135deg,var(--lav),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.wp .door{margin:4px 0 16px;padding-left:16px;border-left:2px solid var(--gold);font:italic 500 1.35rem/1.35 var(--serif);color:var(--lav);max-width:620px}
+.wp-two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.wp-two p{font-size:.98rem;line-height:1.6}
+.wp-two b{color:var(--wine)}
+.wl{display:block;font:800 .66rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--wine2);margin-bottom:4px}
+.wpanels{min-height:420px}
+@media(max-width:900px){
+  .tf-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .tf-c{min-height:0;padding:16px 14px 14px}
+  .tf-q{font-size:1.12rem}
+  .wp{grid-template-columns:1fr;gap:14px}
+  .wp-fig{max-width:180px;margin:0 auto}
+  .wp-two{grid-template-columns:1fr;gap:10px}
+  .wp .door{font-size:1.18rem}
+  .wt{flex:0 0 118px}
+}
+@media(max-width:520px){.tf-q{font-size:1.02rem}.tf-c{gap:10px}.tf-a{flex-direction:column;align-items:flex-start;gap:4px}.tf-a .mwf{width:40px;height:40px}.tf-a b{font-size:.84rem}}
 </style>
 </head>
 <body>
+<svg id="mw-figs" xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+<defs>
+<g id="mwH"><path d="M91 40c-3-13 4-20 10-20 7 0 12 6 9 16"/><circle cx="100" cy="38" r="9" fill="#FDFBF8"/><path d="M92 42c-5 14-1 26 4 34"/><path d="M100 47v8"/></g>
+<g id="mwG"><path d="M92 58c-3 14 1 28-1 42-7 28-18 52-27 78 22 7 50 7 72-1-9-24-19-48-25-77-2-14 2-28-2-42-5-4-12-4-17 0z" fill="#EEE4F3"/><path d="M90 100c6 3 14 3 20 0" opacity=".6"/></g>
+</defs>
+<symbol id="f1" viewBox="0 0 200 200"><circle cx="138" cy="58" r="22" fill="#d9a3d2" fill-opacity=".3" stroke="none"/>
+<use href="#mwH"/><path d="M92 58c-3 14 1 28-1 40-14 18-36 40-50 64 40 10 84 10 120 0-14-24-36-46-50-64-2-12 2-26-2-40-5-4-12-4-17 0z" fill="#EEE4F3"/>
+<path d="M92 62c-6 10-6 20 2 24 4 2 8 0 10-4"/><circle cx="104" cy="80" r="2.6" fill="#b256a7" stroke="none"/><path d="M30 166h140" opacity=".5"/></symbol>
+<symbol id="f2" viewBox="0 0 200 200"><circle cx="64" cy="54" r="18" fill="#d9a3d2" fill-opacity=".3" stroke="none"/>
+<use href="#mwH"/><use href="#mwG"/><path d="M92 62c-6 10-6 20 2 24 4 2 8 0 10-4M108 62c6 10 6 20-2 24"/><circle cx="104" cy="80" r="2.6" fill="#b256a7" stroke="none"/>
+<circle cx="136" cy="44" r="4"/><circle cx="148" cy="26" r="7"/><circle cx="128" cy="22" r="2.5"/></symbol>
+<symbol id="f3" viewBox="0 0 200 200"><circle cx="140" cy="54" r="22" fill="#75d375" fill-opacity=".25" stroke="none"/>
+<use href="#mwH"/><use href="#mwG"/><path d="M92 62c-6 12-4 22 4 26M108 62c6 12 4 22-4 26"/>
+<path d="M92 82h16v7c0 5-3 8-8 8s-8-3-8-8z" fill="#FDFBF8"/><path d="M97 76c-2-3 2-5 0-8M103 76c-2-3 2-5 0-8" opacity=".7"/></symbol>
+<symbol id="f4" viewBox="0 0 200 200"><circle cx="100" cy="30" r="28" fill="#d9a3d2" fill-opacity=".28" stroke="none"/>
+<use href="#mwH"/><use href="#mwG"/><path d="M92 62c-5 16-6 30-5 44M108 62c5 16 6 30 5 44"/>
+<path d="M100 20V6M100 11c5-7 12-7 16-5-4 7-11 9-16 5zM100 14c-5-6-11-6-14-4 3 6 9 8 14 4z" stroke="#3f9b45"/></symbol>
+<symbol id="f5" viewBox="0 0 200 200"><path d="M56 180a78 78 0 0 1 0-150" stroke="#75d375" stroke-width="2" stroke-dasharray="3 7"/><path d="M144 180a78 78 0 0 0 0-150" stroke="#75d375" stroke-width="2" stroke-dasharray="3 7"/>
+<use href="#mwH"/><use href="#mwG"/><path d="M108 62c5 16 6 30 5 44"/><path d="M92 62c-10 6-20 8-32 6"/><path d="M60 68l-3-9M56 70l-4-6"/></symbol>
+<symbol id="f6" viewBox="0 0 200 200"><circle cx="58" cy="44" r="16" fill="#E7D3A6" fill-opacity=".5" stroke="none"/>
+<use href="#mwH"/><use href="#mwG"/><path d="M92 62c-8 10-14 18-26 20M108 62c8 10 14 18 26 20"/>
+<path d="M140 78c5-6 11-6 15-4-4 6-10 7-15 4zM150 56c4-5 9-6 12-4-3 5-8 6-12 4zM164 36c3-4 7-4 9-2-2 4-6 4-9 2z" fill="#b8eab8"/></symbol>
+<symbol id="f7" viewBox="0 0 200 200"><circle cx="100" cy="86" r="30" fill="#E7D3A6" fill-opacity=".55" stroke="none"/>
+<use href="#mwH"/><use href="#mwG"/><path d="M92 62c-6 12-4 22 4 26M108 62c6 12 4 22-4 26"/>
+<circle cx="100" cy="84" r="6" fill="#C9A45C" stroke="none"/><path d="M100 70v-6M88 76l-4-4M112 76l4-4" stroke="#C9A45C"/></symbol>
+<symbol id="f8" viewBox="0 0 200 200"><circle cx="100" cy="44" r="40" fill="#E7D3A6" fill-opacity=".45" stroke="none"/>
+<use href="#mwH"/><use href="#mwG"/><path d="M92 62c-12-6-20-18-26-32M108 62c12-6 20-18 26-32"/>
+<path d="M22 182c26-6 52-6 78 0s52 6 78 0" stroke="#75d375"/></symbol>
+</svg>
+
 <script>document.documentElement.classList.add('js')</script>
 
 <!-- NAV -->
@@ -444,8 +513,8 @@ footer{background:var(--night);color:rgba(255,255,255,.78);padding:60px 0 110px;
 </header>
 
 <div class="ribbon" aria-hidden="true"><div class="track">
-  <span>Claridad</span><span>Confianza</span><span>Propósito</span><span>Liderazgo</span><span>Visión</span><span>Acción</span><span>La felicidad depende de ti</span>
-  <span>Claridad</span><span>Confianza</span><span>Propósito</span><span>Liderazgo</span><span>Visión</span><span>Acción</span><span>La felicidad depende de ti</span>
+  <span>Calma</span><span>Energía</span><span>Límites con amor</span><span>Compasión</span><span>Mis dones</span><span>Propósito</span><span>La felicidad depende de ti</span>
+  <span>Calma</span><span>Energía</span><span>Límites con amor</span><span>Compasión</span><span>Mis dones</span><span>Propósito</span><span>La felicidad depende de ti</span>
 </div></div>
 
 <!-- ¿TE IDENTIFICAS? -->
@@ -526,16 +595,29 @@ footer{background:var(--night);color:rgba(255,255,255,.78);padding:60px 0 110px;
   </div>
 </section>
 
+<!-- LO QUE TRANSFORMAS -->
+<section class="tf" id="transforma">
+  <div class="wrap">
+    <div class="center">
+      <span class="kicker rv">Lo que vas a transformar</span>
+      <h2 class="rv d1">Eres fuerte. <em>Y también mereces cuidarte.</em></h2>
+      <p class="lead rv d2">Estas son las cargas que más escucho de las mujeres que acompaño. Toca la que hoy sientes tuya y descubre la semana en que la transformamos.</p>
+    </div>
+    <div class="tf-grid"><button type="button" class="tf-c rv d1" data-w="0"><span class="tf-q">“Hace mucho que nadie me pregunta cómo estoy yo… ni yo misma.”</span><span class="tf-a"><svg class="mwf" viewBox="0 0 200 200" aria-hidden="true"><use href="#f1"/></svg><span><b>Vuelves a escucharte</b><small>Semana 1 →</small></span></span></button><button type="button" class="tf-c rv d2" data-w="1"><span class="tf-q">“A veces exploto o me apago, y después me siento mal.”</span><span class="tf-a"><svg class="mwf" viewBox="0 0 200 200" aria-hidden="true"><use href="#f2"/></svg><span><b>Entiendes lo que sientes</b><small>Semana 2 →</small></span></span></button><button type="button" class="tf-c rv d3" data-w="2"><span class="tf-q">“Llego a casa sin nada que dar.”</span><span class="tf-a"><svg class="mwf" viewBox="0 0 200 200" aria-hidden="true"><use href="#f3"/></svg><span><b>Recuperas tu energía</b><small>Semana 3 →</small></span></span></button><button type="button" class="tf-c rv d1" data-w="3"><span class="tf-q">“Mi voz interior es la más dura conmigo.”</span><span class="tf-a"><svg class="mwf" viewBox="0 0 200 200" aria-hidden="true"><use href="#f4"/></svg><span><b>Te hablas con cariño</b><small>Semana 4 →</small></span></span></button><button type="button" class="tf-c rv d2" data-w="4"><span class="tf-q">“Digo que sí cuando quiero decir que no.”</span><span class="tf-a"><svg class="mwf" viewBox="0 0 200 200" aria-hidden="true"><use href="#f5"/></svg><span><b>Pones límites con amor</b><small>Semana 5 →</small></span></span></button><button type="button" class="tf-c rv d3" data-w="5"><span class="tf-q">“Cargo una culpa que no me deja avanzar.”</span><span class="tf-a"><svg class="mwf" viewBox="0 0 200 200" aria-hidden="true"><use href="#f6"/></svg><span><b>Sueltas lo que no era tuyo</b><small>Semana 6 →</small></span></span></button><button type="button" class="tf-c rv d1" data-w="6"><span class="tf-q">“Ya no sé para qué soy buena.”</span><span class="tf-a"><svg class="mwf" viewBox="0 0 200 200" aria-hidden="true"><use href="#f7"/></svg><span><b>Reconoces tus dones</b><small>Semana 7 →</small></span></span></button><button type="button" class="tf-c rv d2" data-w="7"><span class="tf-q">“Siento que la vida se me pasa sin un propósito.”</span><span class="tf-a"><svg class="mwf" viewBox="0 0 200 200" aria-hidden="true"><use href="#f8"/></svg><span><b>Encuentras tu propósito</b><small>Semana 8 →</small></span></span></button></div>
+  </div>
+</section>
+
 <!-- VIAJE -->
 <section class="journey" id="viaje">
   <div class="wrap">
     <div class="center">
       <span class="kicker rv">Tu viaje semana a semana</span>
-      <h2 class="rv d1">8 semanas, <em>3 fases</em></h2>
-      <div class="ph-legend rv d2"><span class="p1">Claridad · sem. 1–3</span><span class="p2">Confianza · sem. 4–6</span><span class="p3">Propósito · sem. 7–8</span></div>
+      <h2 class="rv d1">8 semanas para <em>volver a ti</em></h2>
+      <p class="lead rv d2">Ocho encuentros de 60 minutos, uno por semana, con tu cuaderno Evolución. Entre encuentros, prácticas cortas que caben en tu día y un mensaje mío a mitad de semana.</p>
+      <div class="ph-legend rv d2"><span class="p1">Volver a mí · sem. 1–3</span><span class="p2">Sanar y fortalecer · sem. 4–6</span><span class="p3">Florecer con propósito · sem. 7–8</span></div>
     </div>
-    <div class="wtabs rv" role="tablist" aria-label="Semanas" id="wtabs"><button type="button" role="tab" class="wt p1" aria-selected="true" data-i="0"><small>Semana 1</small>Mi punto de partida</button><button type="button" role="tab" class="wt p1" aria-selected="false" data-i="1"><small>Semana 2</small>Mi visión</button><button type="button" role="tab" class="wt p1" aria-selected="false" data-i="2"><small>Semana 3</small>Mis objetivos</button><button type="button" role="tab" class="wt p2" aria-selected="false" data-i="3"><small>Semana 4</small>Mi mentalidad</button><button type="button" role="tab" class="wt p2" aria-selected="false" data-i="4"><small>Semana 5</small>Estrategia para mi proyecto</button><button type="button" role="tab" class="wt p2" aria-selected="false" data-i="5"><small>Semana 6</small>Liderazgo y comunicación</button><button type="button" role="tab" class="wt p3" aria-selected="false" data-i="6"><small>Semana 7</small>Hábitos que me sostienen</button><button type="button" role="tab" class="wt p3" aria-selected="false" data-i="7"><small>Semana 8</small>Celebro y sigo creciendo</button></div>
-    <div class="wpanels rv d1" id="wpanels"><article class="wp on" role="tabpanel"><div class="wp-num">01</div><div><div class="wk-meta">Fase 1 · Claridad <span class="pill garden">Presencial o virtual</span></div><h3>Mi punto de partida</h3><p class="d">Miramos tu vida con la Rueda de la Vida, tu historia y tus fortalezas. Eliges tu ruta: personal, profesional o de proyecto.</p><p class="take"><b>Te llevas:</b> Tu plan inicial personalizado.</p><p class="sig">Aquí abres la puerta a tu evolución.</p></div></article><article class="wp" role="tabpanel"><div class="wp-num">02</div><div><div class="wk-meta">Fase 1 · Claridad <span class="pill">Virtual</span></div><h3>Mi visión</h3><p class="d">Descubres tus 5 valores, imaginas un día de tu vida dentro de un año y te escribes una carta desde tu futuro.</p><p class="take"><b>Te llevas:</b> Tu visión a un año y tu filtro para decidir.</p><p class="sig">Aquí te atreves a imaginar.</p></div></article><article class="wp" role="tabpanel"><div class="wp-num">03</div><div><div class="wk-meta">Fase 1 · Claridad <span class="pill">Virtual</span></div><h3>Mis objetivos</h3><p class="d">Convertimos tu visión en dos metas para los próximos 90 días: una personal y una de tu proyecto o carrera.</p><p class="take"><b>Te llevas:</b> Dos metas medibles y tus primeros pasos.</p><p class="sig">Aquí tu sueño se pone fecha.</p></div></article><article class="wp" role="tabpanel"><div class="wp-num">04</div><div><div class="wk-meta">Fase 2 · Confianza <span class="pill">Virtual</span></div><h3>Mi mentalidad</h3><p class="d">Transformamos las creencias que te frenan en creencias que te impulsan, escritas por ti.</p><p class="take"><b>Te llevas:</b> Tus creencias nuevas y tu frase ancla.</p><p class="sig">Aquí eliges qué creer de ti.</p></div></article><article class="wp" role="tabpanel"><div class="wp-num">05</div><div><div class="wk-meta">Fase 2 · Confianza <span class="pill garden">Presencial o virtual</span></div><h3>Estrategia para mi proyecto</h3><p class="d">Dibujamos el mapa de tu proyecto, tu carrera o tu nueva etapa: qué ofreces, qué ya tienes y qué te falta.</p><p class="take"><b>Te llevas:</b> Tu plan de 30 días y tu primer paso en 48 horas.</p><p class="sig">Aquí tu idea empieza a caminar.</p></div></article><article class="wp" role="tabpanel"><div class="wp-num">06</div><div><div class="wk-meta">Fase 2 · Confianza <span class="pill">Virtual</span></div><h3>Liderazgo y comunicación</h3><p class="d">Practicas decir que no sin culpa, pedir lo que necesitas y presentarte con seguridad.</p><p class="take"><b>Te llevas:</b> Tu presentación de 30 segundos y tus frases para poner límites.</p><p class="sig">Aquí encuentras tu voz.</p></div></article><article class="wp" role="tabpanel"><div class="wp-num">07</div><div><div class="wk-meta">Fase 3 · Propósito <span class="pill">Virtual</span></div><h3>Hábitos que me sostienen</h3><p class="d">Diseñamos tu rutina mínima para los días difíciles y un plan para los obstáculos.</p><p class="take"><b>Te llevas:</b> Una rutina realista y espacio para ti en tu agenda.</p><p class="sig">Aquí aprendes a sostenerte.</p></div></article><article class="wp" role="tabpanel"><div class="wp-num">08</div><div><div class="wk-meta">Fase 3 · Propósito <span class="pill garden">Presencial o virtual</span></div><h3>Celebro y sigo creciendo</h3><p class="d">Comparas tu Rueda de la Vida de la semana 1 con la de hoy y cerramos con el ritual “Sembrar mi evolución”.</p><p class="take"><b>Te llevas:</b> Tu plan de 90 días y una carta para tu futuro.</p><p class="sig">Aquí celebras a la mujer en la que te convertiste.</p></div></article><div class="wbar"><i id="wbar"></i></div></div>
+    <div class="wtabs rv" role="tablist" aria-label="Semanas" id="wtabs"><button type="button" role="tab" class="wt p1" aria-selected="true" data-i="0"><svg class="mwf" viewBox="0 0 200 200" aria-hidden="true"><use href="#f1"/></svg><small>Semana 1</small>Conocerme</button><button type="button" role="tab" class="wt p1" aria-selected="false" data-i="1"><svg class="mwf" viewBox="0 0 200 200" aria-hidden="true"><use href="#f2"/></svg><small>Semana 2</small>Mis emociones</button><button type="button" role="tab" class="wt p1" aria-selected="false" data-i="2"><svg class="mwf" viewBox="0 0 200 200" aria-hidden="true"><use href="#f3"/></svg><small>Semana 3</small>Mi energía</button><button type="button" role="tab" class="wt p2" aria-selected="false" data-i="3"><svg class="mwf" viewBox="0 0 200 200" aria-hidden="true"><use href="#f4"/></svg><small>Semana 4</small>Mis pensamientos</button><button type="button" role="tab" class="wt p2" aria-selected="false" data-i="4"><svg class="mwf" viewBox="0 0 200 200" aria-hidden="true"><use href="#f5"/></svg><small>Semana 5</small>Mis límites</button><button type="button" role="tab" class="wt p2" aria-selected="false" data-i="5"><svg class="mwf" viewBox="0 0 200 200" aria-hidden="true"><use href="#f6"/></svg><small>Semana 6</small>Soltar la culpa</button><button type="button" role="tab" class="wt p3" aria-selected="false" data-i="6"><svg class="mwf" viewBox="0 0 200 200" aria-hidden="true"><use href="#f7"/></svg><small>Semana 7</small>Mis dones</button><button type="button" role="tab" class="wt p3" aria-selected="false" data-i="7"><svg class="mwf" viewBox="0 0 200 200" aria-hidden="true"><use href="#f8"/></svg><small>Semana 8</small>Mi propósito</button></div>
+    <div class="wpanels rv d1" id="wpanels"><article class="wp on" role="tabpanel"><div class="wp-fig"><svg class="mwf" viewBox="0 0 200 200" role="img" aria-label="Ilustración de la semana 1"><use href="#f1"/></svg><span class="wp-n">01</span></div><div><div class="wk-meta">Fase 1 · Volver a mí <span class="pill garden">Presencial o virtual</span></div><h3>Conocerme y escucharme</h3><blockquote class="door">Ya di el paso más importante: decidir cuidarme.</blockquote><div class="wp-two"><div><span class="wl">En nuestro encuentro</span><p><b>Cómo llego hoy.</b> Miramos con calma cómo estás, qué te pesa y qué te gustaría sentir en ti y en tu hogar. Completas tu Radiografía de Vida y tu Rueda de la Vida.</p></div><div><span class="wl">Durante la semana · 5 a 15 min</span><p><b>Tres momentos para mí.</b> Tres pausas de cinco minutos solo para ti, y una línea antes de dormir sobre cómo te sentiste.</p></div></div><p class="take"><b>Te llevas:</b> Tu punto de partida, tus tres metas y la parte de ti que quieres despertar.</p></div></article><article class="wp" role="tabpanel"><div class="wp-fig"><svg class="mwf" viewBox="0 0 200 200" role="img" aria-label="Ilustración de la semana 2"><use href="#f2"/></svg><span class="wp-n">02</span></div><div><div class="wk-meta">Fase 1 · Volver a mí <span class="pill">Virtual</span></div><h3>Reconocer mis emociones</h3><blockquote class="door">Mis emociones no son mis enemigas. Son mensajeras que me cuentan lo que necesito.</blockquote><div class="wp-two"><div><span class="wl">En nuestro encuentro</span><p><b>Dónde vive el estrés en mi cuerpo.</b> Descubres dónde guardas la tensión, le pones nombre a lo que sientes y aprendes tu respiración de calma.</p></div><div><span class="wl">Durante la semana · 5 a 15 min</span><p><b>Mi diario de emociones.</b> Observas qué pasó, qué sentiste, dónde lo sentiste y qué necesitabas, sin juzgarte.</p></div></div><p class="take"><b>Te llevas:</b> Una respiración que te devuelve la calma en un minuto y las señales que tu cuerpo te da antes de explotar o apagarte.</p></div></article><article class="wp" role="tabpanel"><div class="wp-fig"><svg class="mwf" viewBox="0 0 200 200" role="img" aria-label="Ilustración de la semana 3"><use href="#f3"/></svg><span class="wp-n">03</span></div><div><div class="wk-meta">Fase 1 · Volver a mí <span class="pill">Virtual</span></div><h3>Cuidar mi energía</h3><blockquote class="door">No puedo dar desde un vaso vacío. Cuidarme también es cuidar a los míos.</blockquote><div class="wp-two"><div><span class="wl">En nuestro encuentro</span><p><b>Mi batería y mi ritual de llegada.</b> Miras cómo se mueve tu energía en el día y diseñas un ritual de tres a cinco minutos para dejar el trabajo atrás antes de llegar a casa.</p></div><div><span class="wl">Durante la semana · 5 a 15 min</span><p><b>Mi menú de autocuidado.</b> Opciones de 5 minutos, 15 minutos y una hora, para elegir una cada día y marcarla en tu calendario.</p></div></div><p class="take"><b>Te llevas:</b> Tu ritual de llegada a casa y permiso para recargarte sin culpa.</p></div></article><article class="wp" role="tabpanel"><div class="wp-fig"><svg class="mwf" viewBox="0 0 200 200" role="img" aria-label="Ilustración de la semana 4"><use href="#f4"/></svg><span class="wp-n">04</span></div><div><div class="wk-meta">Fase 2 · Sanar y fortalecer <span class="pill">Virtual</span></div><h3>Pensamientos que me sostienen</h3><blockquote class="door">No puedo controlar cada pensamiento que llega, pero sí elegir cuál riego.</blockquote><div class="wp-two"><div><span class="wl">En nuestro encuentro</span><p><b>Atrapar, revisar y cambiar.</b> Tomas el pensamiento que más te pesa, lo revisas con preguntas honestas y creas una versión más justa y amable.</p></div><div><span class="wl">Durante la semana · 5 a 15 min</span><p><b>Mis tres cosas buenas.</b> Cada noche anotas tres cosas buenas del día y lo que tú hiciste para que pasaran.</p></div></div><p class="take"><b>Te llevas:</b> Tus tarjetas de pensamientos amables para el espejo, la cartera o la mesa de noche.</p></div></article><article class="wp" role="tabpanel"><div class="wp-fig"><svg class="mwf" viewBox="0 0 200 200" role="img" aria-label="Ilustración de la semana 5"><use href="#f5"/></svg><span class="wp-n">05</span></div><div><div class="wk-meta">Fase 2 · Sanar y fortalecer <span class="pill garden">Presencial o virtual</span></div><h3>Escuchar, expresar y poner límites</h3><blockquote class="door">Poner límites es una forma de amar: me cuida a mí y cuida nuestra relación.</blockquote><div class="wp-two"><div><span class="wl">En nuestro encuentro</span><p><b>Mis círculos de límites.</b> Aclaras qué necesitas cuidar con cada persona: tu tiempo, tu descanso, tu espacio, tus emociones y tu dinero. Eliges un límite pequeño para practicar.</p></div><div><span class="wl">Durante la semana · 5 a 15 min</span><p><b>Mi conversación con amor.</b> Preparas esa conversación pendiente con una guía sencilla para hablar en primera persona y escuchar hasta el final.</p></div></div><p class="take"><b>Te llevas:</b> Frases para ganar tiempo, decir que no sin herir y pedir lo que necesitas.</p></div></article><article class="wp" role="tabpanel"><div class="wp-fig"><svg class="mwf" viewBox="0 0 200 200" role="img" aria-label="Ilustración de la semana 6"><use href="#f6"/></svg><span class="wp-n">06</span></div><div><div class="wk-meta">Fase 2 · Sanar y fortalecer <span class="pill">Virtual</span></div><h3>Soltar la culpa y sanar</h3><blockquote class="door">Me libero de cargar lo que no era mío. Me quedo con el amor y lo aprendido.</blockquote><div class="wp-two"><div><span class="wl">En nuestro encuentro</span><p><b>Lo que estaba en mis manos.</b> Separas, con honestidad y sin juzgarte, lo que dependía de ti y lo que no. Y descubres qué sí puedes hacer hoy.</p></div><div><span class="wl">Durante la semana · 5 a 15 min</span><p><b>Carta de mí para mí.</b> Te escribes como le escribirías a alguien que amas, y cierras con una frase de paz para ti.</p></div></div><p class="take"><b>Te llevas:</b> Más paz contigo misma y una frase propia para soltar la culpa.</p></div></article><article class="wp" role="tabpanel"><div class="wp-fig"><svg class="mwf" viewBox="0 0 200 200" role="img" aria-label="Ilustración de la semana 7"><use href="#f7"/></svg><span class="wp-n">07</span></div><div><div class="wk-meta">Fase 3 · Florecer con propósito <span class="pill">Virtual</span></div><h3>Mis dones y talentos</h3><blockquote class="door">Tengo dones que el mundo necesita. Hoy los reconozco y los honro.</blockquote><div class="wp-two"><div><span class="wl">En nuestro encuentro</span><p><b>Mi cuaderno de evidencias.</b> Reúnes momentos en los que resolviste, ayudaste o disfrutaste, y reconoces las habilidades que usaste. Vuelves a colorear tu Rueda de la Vida.</p></div><div><span class="wl">Durante la semana · 5 a 15 min</span><p><b>Lo que otros ven en mí.</b> Preguntas a dos personas de confianza qué haces bien, y escuchas sin discutir.</p></div></div><p class="take"><b>Te llevas:</b> Tus tres dones más claros y uno que quieres usar más en tu vida.</p></div></article><article class="wp" role="tabpanel"><div class="wp-fig"><svg class="mwf" viewBox="0 0 200 200" role="img" aria-label="Ilustración de la semana 8"><use href="#f8"/></svg><span class="wp-n">08</span></div><div><div class="wk-meta">Fase 3 · Florecer con propósito <span class="pill garden">Presencial o virtual</span></div><h3>Mi propósito y mi plan</h3><blockquote class="door">Suelto lo que fui, celebro en quién me convertí y avanzo con propósito.</blockquote><div class="wp-two"><div><span class="wl">En nuestro encuentro</span><p><b>Mi mapa de propósito.</b> Unimos lo que valoras, tus dones y lo que quieres aportar en una frase de propósito escrita por ti. Comparas tu Rueda de la Vida del inicio con la de hoy.</p></div><div><span class="wl">Durante la semana · 5 a 15 min</span><p><b>Mi plan para seguir cuidándome.</b> Tu ritual diario, tu señal de alarma, tu límite, tu frase y a quién pedir apoyo, con una revisión a los 30 días.</p></div></div><p class="take"><b>Te llevas:</b> Tu plan personal, una carta a tu yo de dentro de un año y tu certificado “Honro mi evolución”.</p></div></article><div class="wbar"><i id="wbar"></i></div></div>
     <div class="mid-cta rv"><a class="btn btn-wine" href="#empezar">Quiero empezar mi semana 1 <span class="arrow">→</span></a></div>
   </div>
 </section>
@@ -774,13 +856,16 @@ footer{background:var(--night);color:rgba(255,255,255,.78);padding:60px 0 110px;
   autoBA=setInterval(function(){setBA(cur==='before'?'after':'before')},6000);
 
   // viaje: pestañas con avance automático
-  var wt=$$('#wtabs .wt'), wp=$$('#wpanels .wp'), wbar=$('#wbar'), wi=0, wTimer, wStart, wStop=false, DUR=6000;
+  var wt=$$('#wtabs .wt'), wp=$$('#wpanels .wp'), wbar=$('#wbar'), wi=0, wTimer, wStart, wStop=false, DUR=9000;
   function wset(n,user){wi=(n+8)%8;wt.forEach(function(b,k){b.setAttribute('aria-selected',String(k===wi))});wp.forEach(function(p,k){p.classList.toggle('on',k===wi)});
     if(user||window.innerWidth>900){var tb=$('#wtabs');tb.scrollTo({left:wt[wi].offsetLeft-24,behavior:'smooth'})}
     if(user){wStop=true;wbar.style.width='100%'}else{wStart=Date.now()}}
   wt.forEach(function(b,k){b.addEventListener('click',function(){wset(k,true)})});
   function wtick(){if(wStop)return;var p=(Date.now()-wStart)/DUR;if(p>=1){wset(wi+1)}else wbar.style.width=(p*100)+'%';wTimer=requestAnimationFrame(wtick)}
   if('IntersectionObserver' in window){var jio=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!wStop&&!wTimer){wStart=Date.now();wtick()}},{threshold:.35});jio.observe($('#wpanels'))}
+
+  // tarjetas: abren su semana en el viaje
+  $$('.tf-c').forEach(function(c){c.addEventListener('click',function(){var k=+c.dataset.w;wset(k,true);$('#viaje').scrollIntoView({behavior:'smooth'})})});
 
   // rueda de la vida
   var areas=['Salud','Carrera','Finanzas','Familia','Pareja','Amistades','Crecimiento','Diversión'], W={1:[5,4,4,6,5,4,3,3],8:[7,8,6,8,7,6,9,7]};
