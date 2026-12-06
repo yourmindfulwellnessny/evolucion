@@ -274,6 +274,48 @@ footer{padding:48px 0 30px;font-size:.9rem}
   .tr-b{font-size:1.22rem}
 }
 
+
+/* Navegación por temas, beneficio visible y envío por WhatsApp o email */
+.nav-tag{display:flex;flex-direction:column;line-height:1.15;text-decoration:none;color:#fff;margin-right:auto}
+.nav-tag b{font:600 1.35rem var(--serif);letter-spacing:.06em}
+.nav-tag span{font:700 .72rem var(--sans);letter-spacing:.06em;color:var(--gold2)}
+.nav-links a.nav-tag{font:inherit;letter-spacing:0;text-transform:none;color:#fff}
+.nav-links .btn{margin-left:0!important}
+.btn-ghostn{border-color:rgba(255,255,255,.5);color:#fff;padding:13px 20px;font-size:.7rem}
+.btn-ghostn:hover{background:rgba(255,255,255,.12)}
+.qnav{max-height:0;overflow:hidden;transition:max-height .4s ease;border-top:1px solid rgba(255,255,255,0)}
+.nav.deep .qnav{max-height:60px;border-top-color:rgba(255,255,255,.12)}
+.qn-in{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:9px 0}
+.qn-in::-webkit-scrollbar{display:none}
+.qn-in a{flex:none;font:700 .8rem var(--sans);color:rgba(255,255,255,.82);text-decoration:none;padding:7px 14px;border-radius:999px;transition:background .25s,color .25s}
+.qn-in a:hover{color:#fff;background:rgba(255,255,255,.1)}
+.qn-in a.on{background:#fff;color:var(--plum)}
+[id]{scroll-margin-top:132px}
+.hero-links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:.92rem}
+.hero-links a{color:rgba(255,255,255,.85);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+.hero-links a:hover{color:#fff}
+.hero .alt-mail{color:rgba(255,255,255,.85)}
+.cta-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 14px;margin-top:6px}
+.alt-mail{font:700 .9rem var(--sans);color:var(--plum2);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px}
+.alt-mail:hover{color:var(--lav)}
+.cta-row .alt-mail{flex-basis:100%;text-align:center;border:0;text-decoration:underline;text-underline-offset:3px}
+.dlg-mail{display:block;text-align:center;margin-top:10px;border:0;text-decoration:underline;text-underline-offset:3px}
+.send{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.send .btn{width:100%;margin:0;padding:15px 10px;letter-spacing:.06em;white-space:nowrap}
+.btn-wa{background:var(--plum2);color:#fff}
+.btn-wa:hover{background:var(--plum)}
+.apply .apply-ins{margin-top:14px}
+.mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mbar .btn{padding:15px 10px;font-size:.72rem}
+@media(max-width:900px){
+  .nav-tag b{font-size:1.15rem}.nav-tag span{font-size:.64rem}
+  .btn-ghostn{display:none}
+  .nav .btn-gold{padding:11px 16px}
+  [id]{scroll-margin-top:118px}
+}
+@media(max-width:900px){.nav-links a.nav-tag{display:flex!important}}
+@media(max-width:420px){.nav-tag span{display:none}}
+
 /* barra móvil */
 .mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;transform:translateY(140%);transition:transform .4s}
 .mbar.show{transform:none}
@@ -316,18 +358,25 @@ footer{padding:48px 0 30px;font-size:.9rem}
 <nav class="nav" id="nav" aria-label="Principal">
   <div class="wrap">
     <div class="nav-links">
-      <a href="#para-quien">Para quién es</a>
-      <a href="#semanas">Las 8 semanas</a>
-      <a href="#monica">Con Mónica</a>
-      <a href="#preguntas">Preguntas</a>
-      <a class="btn btn-gold" href="#empezar">Llamada gratuita</a>
+      <a class="nav-tag" href="#top"><b>Evolución</b><span>8 semanas para volver a ti</span></a>
+      <a class="btn btn-ghostn" href="#empezar">Llamada gratuita</a>
+      <a class="btn btn-gold" href="inscripcion.html">Inscribirme</a>
     </div>
     <a class="brand" href="https://www.mindfulbymonica.com/"><img src="assets/logo-claro.png" alt="Mindful Wellness" width="120" height="50"></a>
   </div>
+  <div class="qnav" id="qnav" aria-label="Temas de la página"><div class="wrap"><div class="qn-in">
+    <a href="#para-quien">Para quién es</a>
+    <a href="#llegas-y-te-vas">Cómo llegas y cómo te vas</a>
+    <a href="#semanas">Las 8 semanas</a>
+    <a href="#monica">Con Mónica</a>
+    <a href="#incluye">Qué incluye</a>
+    <a href="#preguntas">Preguntas</a>
+    <a href="#empezar">Llamada gratuita</a>
+  </div></div></div>
 </nav>
 
 <!-- 1. PORTADA -->
-<header class="hero dark">
+<header class="hero dark" id="top">
   <div class="wrap hero-grid">
     <div>
       <span class="kicker rv">Mentoría individual de 8 semanas · Bienestar emocional y propósito</span>
@@ -335,8 +384,9 @@ footer{padding:48px 0 30px;font-size:.9rem}
       <p class="sub rv d2">Si llevas tiempo cuidando de todos y te cuesta encontrar un momento para ti, Evolución te acompaña a escuchar lo que sientes, expresar lo que necesitas y crear un plan para seguir cuidándote.</p>
       <div class="hero-ctas rv d3">
         <a class="btn btn-gold" href="#empezar">Quiero conocer Evolución <span class="arrow">→</span></a>
-        <a class="btn btn-line" href="#semanas">Ver las 8 semanas</a>
+        <a class="btn btn-line" href="inscripcion.html">Inscribirme</a>
       </div>
+      <div class="hero-links rv d3"><a href="#semanas">Ver las 8 semanas ↓</a><a class="alt-mail" href="mailto:info@mindfulbymonica.com?subject=Quiero%20conocer%20Evoluci%C3%B3n&amp;body=Hola%20M%C3%B3nica%2C%20quiero%20conocer%20Evoluci%C3%B3n%20y%20agendar%20mi%20llamada%20gratuita%20de%2020%20minutos.%0A%0AMi%20nombre%3A%0AMi%20WhatsApp%3A%0A">o envíame un email →</a></div>
     </div>
     <figure class="hero-ph rv d1"><img src="assets/evolucion-01-conocerme-y-escucharme.webp" width="768" height="512" alt="Mujer que se toma una pausa para escribir en su cuaderno." fetchpriority="high" decoding="async"></figure>
   </div>
@@ -350,12 +400,12 @@ footer{padding:48px 0 30px;font-size:.9rem}
       <h2 class="rv d1">Para la mujer que cuida de todos <em>y quiere volver a cuidarse</em></h2>
       <p class="lead rv d2">Así llegas a Evolución, y así te vas después de 8 semanas.</p>
     </div>
-    <div class="trans">
+    <div class="trans" id="llegas-y-te-vas">
       <div class="tr-head rv" aria-hidden="true"><span></span><b class="ha">Cómo llegas</b><span></span><b class="hb">Cómo te vas</b></div>
       <ul class="tr-list"><li class="tr rv d1"><span class="tr-k">Energía</span><p class="tr-a"><small>Llegas</small>Llegas a casa cansada y sin nada que dar.</p><span class="tr-ar" aria-hidden="true"></span><p class="tr-b"><small>Te vas</small>Llegas a casa con energía y un ritual que te recarga.</p></li><li class="tr rv d2"><span class="tr-k">Emociones</span><p class="tr-a"><small>Llegas</small>Explotas o te apagas, y después te sientes mal.</p><span class="tr-ar" aria-hidden="true"></span><p class="tr-b"><small>Te vas</small>Entiendes lo que sientes y sabes volver a la calma.</p></li><li class="tr rv d3"><span class="tr-k">Tu voz interior</span><p class="tr-a"><small>Llegas</small>Te hablas con dureza.</p><span class="tr-ar" aria-hidden="true"></span><p class="tr-b"><small>Te vas</small>Te hablas con cariño y con verdad.</p></li><li class="tr rv d1"><span class="tr-k">Límites</span><p class="tr-a"><small>Llegas</small>Dices que sí cuando quieres decir que no.</p><span class="tr-ar" aria-hidden="true"></span><p class="tr-b"><small>Te vas</small>Dices lo que necesitas, con claridad y con amor.</p></li><li class="tr rv d2"><span class="tr-k">Culpa</span><p class="tr-a"><small>Llegas</small>Cargas culpas que no te dejan avanzar.</p><span class="tr-ar" aria-hidden="true"></span><p class="tr-b"><small>Te vas</small>Sueltas lo que no era tuyo y haces las paces contigo.</p></li><li class="tr rv d3"><span class="tr-k">Propósito</span><p class="tr-a"><small>Llegas</small>Sientes que perdiste de vista quién eres.</p><span class="tr-ar" aria-hidden="true"></span><p class="tr-b"><small>Te vas</small>Reconoces tus dones y sales con un plan propio.</p></li></ul>
     </div>
     <p class="tr-note rv">Lo ves con tus propios ojos: tu Rueda de la Vida del inicio, al lado de la del cierre.</p>
-    <div class="center rv"><a class="btn btn-gold" href="#empezar">Quiero conocer Evolución <span class="arrow">→</span></a></div>
+    <div class="cta-row rv"><a class="btn btn-gold" href="#empezar">Quiero conocer Evolución <span class="arrow">→</span></a><a class="btn btn-soft" href="inscripcion.html">Inscribirme</a><a class="alt-mail" href="mailto:info@mindfulbymonica.com?subject=Quiero%20conocer%20Evoluci%C3%B3n&amp;body=Hola%20M%C3%B3nica%2C%20quiero%20conocer%20Evoluci%C3%B3n%20y%20agendar%20mi%20llamada%20gratuita%20de%2020%20minutos.%0A%0AMi%20nombre%3A%0AMi%20WhatsApp%3A%0A">o envíame un email →</a></div>
   </div>
 </section>
 
@@ -401,7 +451,7 @@ footer{padding:48px 0 30px;font-size:.9rem}
       </div>
     </div>
 
-    <div class="weeks-cta rv"><a class="btn btn-plum" href="#empezar">Quiero empezar mi semana 1 <span class="arrow">→</span></a></div>
+    <div class="cta-row weeks-cta rv"><a class="btn btn-plum" href="#empezar">Quiero empezar mi semana 1 <span class="arrow">→</span></a><a class="btn btn-soft" href="inscripcion.html">Inscribirme</a><a class="alt-mail" href="mailto:info@mindfulbymonica.com?subject=Quiero%20empezar%20Evoluci%C3%B3n&amp;body=Hola%20M%C3%B3nica%2C%20quiero%20empezar%20mi%20semana%201%20de%20Evoluci%C3%B3n.%0A%0AMi%20nombre%3A%0AMi%20WhatsApp%3A%0A">o envíame un email →</a></div>
   </div>
 </section>
 
@@ -418,7 +468,7 @@ footer{padding:48px 0 30px;font-size:.9rem}
         <div><dt>Te llevas</dt><dd class="take" id="dlgK"></dd></div>
       </dl>
       <span class="mode" id="dlgM"></span>
-      <a class="btn btn-plum dlg-cta" href="#empezar" id="dlgGo">Quiero vivir esta semana <span class="arrow">→</span></a>
+      <a class="btn btn-plum dlg-cta" href="#empezar" id="dlgGo">Quiero vivir esta semana <span class="arrow">→</span></a><a class="alt-mail dlg-mail" id="dlgMail" href="mailto:info@mindfulbymonica.com">o envíame un email →</a>
       <div class="dlg-nav"><button type="button" id="dlgPrev">← Anterior</button><button type="button" id="dlgNext">Siguiente →</button></div>
     </div>
   </div>
@@ -522,8 +572,13 @@ footer{padding:48px 0 30px;font-size:.9rem}
         <button type="button" class="opt" role="radio" aria-checked="true" data-v="lo antes posible">Lo antes posible</button>
         <button type="button" class="opt" role="radio" aria-checked="false" data-v="en enero 2027">En enero 2027</button>
       </div>
-      <button class="btn btn-plum" type="submit">Quiero mi llamada gratuita <span class="arrow">→</span></button>
-      <small>Sin compromiso · Se abre WhatsApp con tu mensaje listo</small>
+      <span class="lbl">Envíame tu mensaje</span>
+      <div class="send">
+        <a class="btn btn-wa" id="sendWa" href="https://wa.me/12016799969?text=Hola%20M%C3%B3nica.%20Quiero%20mi%20llamada%20gratuita%20de%20Evoluci%C3%B3n." target="_blank" rel="noopener">Por WhatsApp</a>
+        <a class="btn btn-soft" id="sendMail" href="mailto:info@mindfulbymonica.com?subject=Quiero%20conocer%20Evoluci%C3%B3n&amp;body=Hola%20M%C3%B3nica%2C%20quiero%20conocer%20Evoluci%C3%B3n%20y%20agendar%20mi%20llamada%20gratuita%20de%2020%20minutos.%0A%0AMi%20nombre%3A%0AMi%20WhatsApp%3A%0A">Por email</a>
+      </div>
+      <small>Sin compromiso · Tu mensaje sale listo, solo lo envías · WhatsApp 201-679-9969 · info@mindfulbymonica.com</small>
+      <a class="btn btn-gold apply-ins" href="inscripcion.html">Ya decidí · Inscribirme <span class="arrow">→</span></a>
     </form>
   </div>
 </section>
@@ -543,7 +598,7 @@ footer{padding:48px 0 30px;font-size:.9rem}
   </div>
 </footer>
 
-<div class="mbar" id="mbar"><a class="btn btn-gold" href="#empezar">Quiero conocer Evolución</a></div>
+<div class="mbar" id="mbar"><a class="btn btn-plum" href="#empezar">Llamada gratuita</a><a class="btn btn-gold" href="inscripcion.html">Inscribirme</a></div>
 
 <script src="config.js"></script>
 <script>
@@ -563,7 +618,11 @@ footer{padding:48px 0 30px;font-size:.9rem}
   // menú sólido y barra móvil
   var nav=$('#nav'), mbar=$('#mbar'), fin=$('#empezar');
   function onScroll(){var y=window.scrollY;nav.classList.toggle('solid',y>40);var r=fin.getBoundingClientRect();mbar.classList.toggle('show',y>window.innerHeight*.8&&r.top>window.innerHeight)}
-  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  var qa=$$('#qnav a'), qs=qa.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))});
+  function spy(){var y=window.innerHeight*.35,k=-1;qs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<y)k=i});
+    qa.forEach(function(a,i){var on=i===k;if(on!==a.classList.contains('on')){a.classList.toggle('on',on);if(on){var box=$('.qn-in');box.scrollTo({left:a.offsetLeft-box.offsetLeft-20,behavior:'smooth'})}}});
+    nav.classList.toggle('deep',window.scrollY>window.innerHeight*.6)}
+  window.addEventListener('scroll',function(){onScroll();spy()},{passive:true});onScroll();spy();
 
   // aparecer al bajar
   if('IntersectionObserver' in window){
@@ -590,6 +649,7 @@ footer{padding:48px 0 30px;font-size:.9rem}
     $('#dlgE').innerHTML=w[3]; $('#dlgP').innerHTML=w[4]; $('#dlgK').textContent=w[5];
     $('#dlgM').textContent=w[6]?'Presencial en El Jardín o virtual':'Virtual';
     $('#dlgPrev').disabled=i===0; $('#dlgNext').disabled=i===7;
+    $('#dlgMail').href='mailto:info@mindfulbymonica.com?subject='+encodeURIComponent('Quiero vivir Evolución')+'&body='+encodeURIComponent('Hola Mónica, me interesa Evolución, en especial la semana '+(i+1)+': '+w[1]+'.\n\nMi nombre:\nMi WhatsApp:\n');
   }
   cards.forEach(function(c,i){c.addEventListener('click',function(){fill(i);if(dlg.showModal){dlg.showModal()}else{dlg.setAttribute('open','')}})});
   $('#dlgX').addEventListener('click',function(){dlg.close()});
@@ -598,15 +658,15 @@ footer{padding:48px 0 30px;font-size:.9rem}
   dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
   $('#dlgGo').addEventListener('click',function(){dlg.close()});
 
-  // formulario → WhatsApp
-  function radio(id){var os=$$('#'+id+' .opt'),v=os[0].dataset.v;os.forEach(function(o){o.addEventListener('click',function(){os.forEach(function(x){x.setAttribute('aria-checked',String(x===o))});v=o.dataset.v})});return function(){return v}}
+  // formulario → enlaces de WhatsApp y email siempre listos
+  function radio(id){var os=$$('#'+id+' .opt'),v=os[0].dataset.v;os.forEach(function(o){o.addEventListener('click',function(){os.forEach(function(x){x.setAttribute('aria-checked',String(x===o))});v=o.dataset.v;upd()})});return function(){return v}}
   var care=radio('care'), when=radio('when');
-  $('#apply').addEventListener('submit',function(e){
-    e.preventDefault();
-    var n=($('#fName').value||'').trim();
-    var msg='Hola Mónica'+(n?', soy '+n:'')+'. Quiero mi llamada gratuita de Evolución. Me gustaría cuidar primero '+care()+' y empezar '+when()+'.';
-    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');
-  });
+  function msgTxt(){var n=($('#fName').value||'').trim();return 'Hola Mónica'+(n?', soy '+n:'')+'. Quiero mi llamada gratuita de Evolución. Me gustaría cuidar primero '+care()+' y empezar '+when()+'.'}
+  function upd(){var m=msgTxt();
+    $('#sendWa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(m);
+    $('#sendMail').href='mailto:info@mindfulbymonica.com?subject='+encodeURIComponent('Quiero conocer Evolución')+'&body='+encodeURIComponent(m+'\n\nMi WhatsApp: ')}
+  $('#fName').addEventListener('input',upd); upd();
+  $('#apply').addEventListener('submit',function(e){e.preventDefault();$('#sendWa').click()});
 })();
 </script>
 </body>
