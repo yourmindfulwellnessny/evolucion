@@ -47,8 +47,7 @@ const sid = new URLSearchParams(location.search).get("session_id") || "";
 const ref = sid ? sid.slice(-8).toUpperCase() : "";
 if (ref) document.getElementById("ref").textContent = "Inscripción #" + ref;
 if (CONFIG.sheetUrl && sid) { try { fetch(CONFIG.sheetUrl + "?action=sync&programa=evolucion&session_id=" + encodeURIComponent(sid), { mode: "no-cors", keepalive: true }).catch(() => {}); } catch (_) {} }
-let cup=null; try{cup=JSON.parse(localStorage.getItem("evoCupon")||"null")}catch(_){}
-const msg = `Hola Mónica. Acabo de pagar con tarjeta mi inscripción en Evolución.` + (ref ? ` Pago #${ref}.` : "") + (cup ? `\nCupón: ${cup.codigo}\nNombre: ${cup.nombre}\nEmail: ${cup.email}\nWhatsApp: ${cup.whatsapp}\nFormato: ${cup.formato}\nInicio: ${cup.inicio}` : `\nMi nombre es:`) + `\nQuiero agendar mi primer encuentro.`;
+const msg = `Hola Monica 💜 Acabo de pagar con tarjeta mi inscripción en Evolución.` + (ref ? ` Inscripción #${ref}.` : "") + `\nMi nombre es:\nQuiero agendar mi primera sesión.`;
 const url = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(msg);
 document.getElementById("wa").href = url;
 let n = 8;

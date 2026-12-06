@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Evolución · Mentoría individual de 8 semanas · Mindful Wellness</title>
-<meta name="description" content="Evolución: mentoría individual de 8 semanas en bienestar emocional y propósito con Mónica Villalba. Para la mujer que cuida de todos y quiere volver a cuidarse. Virtual o en El Jardín, Wallington NJ.">
+<meta name="description" content="Evolución: mentoría individual de 8 semanas en bienestar emocional y propósito con Mónica Villalba. Para la mujer que cuida de todos y quiere volver a cuidarse. Virtual o presencial en El Jardín, Wallington NJ.">
 <meta property="og:title" content="Evolución · Ya di el paso más importante: decidir cuidarme">
 <meta property="og:description" content="Mentoría individual de 8 semanas en bienestar emocional y propósito. Empieza con una llamada gratuita de 20 minutos.">
 <meta property="og:image" content="https://www.mindfulbymonica.com/evolucion/assets/evolucion-01-conocerme-y-escucharme.webp">
@@ -22,452 +22,370 @@
 </script>
 <style>
 :root{
-  --plum:#4a1a45; --plum2:#6a3069; --wine:#6a3069; --wine2:#8e3f8a;
-  --lav:#b256a7; --lav2:#d9a3d2; --lilac:#f4ecf3; --mint:#75d375; --mint2:#b8eab8;
-  --gold:#C9A45C; --gold2:#E7D3A6; --ivory:#FDFBF8; --cream:#f9f4ee;
-  --ink:#2a1a26; --muted:#665763; --line:#ece2da;
-  --serif:"Cormorant Garamond",Georgia,serif;
-  --sans:"Nunito Sans",system-ui,-apple-system,sans-serif;
-  --max:1160px;
+  --plum:#4a1a45;--plum2:#6a3069;--wine2:#8e3f8a;--lav:#b256a7;--lav2:#d9a3d2;--lilac:#f4ecf3;
+  --mint:#75d375;--mint2:#b8eab8;--mintd:#3f9b45;--gold:#C9A45C;--gold2:#E7D3A6;--goldd:#a8843b;
+  --ivory:#FDFBF8;--cream:#f9f4ee;--ink:#2a1a26;--muted:#665763;--line:#ece2da;
+  --serif:"Cormorant Garamond",Georgia,serif;--sans:"Nunito Sans",system-ui,-apple-system,sans-serif;
+  --max:1180px;
   --dark:radial-gradient(70% 95% at 0% 100%,rgba(178,86,167,.6),transparent 66%),radial-gradient(50% 70% at 100% 0%,rgba(117,211,117,.14),transparent 62%),linear-gradient(135deg,#4a1a45 0%,#6a3069 55%,#5b2a5c 100%);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
-body{background:var(--ivory);color:var(--ink);font:400 17.5px/1.7 var(--sans);-webkit-font-smoothing:antialiased;hyphens:none}
+body{background:var(--ivory);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;hyphens:none}
 img{max-width:100%;display:block}
 a{color:inherit}
 button{font:inherit;cursor:pointer;color:inherit;background:none;border:0}
-[id]{scroll-margin-top:84px}
+[id]{scroll-margin-top:118px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.05;letter-spacing:-.01em;color:var(--plum);text-wrap:balance}
-h2{font-size:clamp(2.1rem,4vw,3.2rem)}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.06;letter-spacing:-.01em;color:var(--plum);text-wrap:balance}
+h2{font-size:clamp(2rem,3.8vw,3rem)}
 h2 em,h3 em{font-style:italic;font-weight:500;color:var(--lav)}
 p{text-wrap:pretty}
 .kicker{display:inline-flex;align-items:center;gap:12px;font:800 .72rem/1.3 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--wine2)}
 .kicker:before{content:"";width:30px;height:1px;background:var(--gold);flex:none}
 .center{text-align:center}.center .kicker{justify-content:center}
-.lead{font-size:1.1rem;color:var(--muted);max-width:620px;margin-top:12px}
+.lead{font-size:1.08rem;color:var(--muted);max-width:640px;margin-top:10px}
 .center .lead{margin-inline:auto}
 .dark{background:var(--dark);color:#fff}
 .dark h2,.dark h3{color:#fff}.dark h2 em{color:var(--gold2)}.dark .kicker{color:var(--mint2)}.dark .kicker:before{background:var(--mint)}
 .dark .lead{color:rgba(255,255,255,.82)}
-.sec{padding:84px 0}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 30px;border-radius:999px;font:800 .8rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:1.5px solid transparent;transition:transform .25s,background .25s,box-shadow .25s,color .25s;text-align:center}
+section{padding:60px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:999px;font:800 .78rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:1.5px solid transparent;transition:transform .25s,background .25s,box-shadow .25s;text-align:center}
 .btn:hover{transform:translateY(-2px)}
 .btn-gold{background:linear-gradient(135deg,#dcbb74,var(--gold));color:var(--plum);box-shadow:0 14px 30px -14px rgba(201,164,92,.9)}
 .btn-plum{background:var(--plum2);color:#fff;box-shadow:0 14px 30px -16px rgba(106,48,105,.9)}
 .btn-plum:hover{background:var(--plum)}
 .btn-line{border-color:rgba(255,255,255,.5);color:#fff}
 .btn-line:hover{background:rgba(255,255,255,.1)}
-.btn-soft{border-color:var(--lav2);color:var(--plum2)}
+.btn-soft{border-color:var(--lav2);color:var(--plum2);background:#fff}
 .btn-soft:hover{background:var(--lilac)}
 .arrow{transition:transform .25s}.btn:hover .arrow{transform:translateX(4px)}
+.cta-one{text-align:center;margin-top:30px}
 
-/* revelar */
+/* aparecer */
 .js .rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
 .js .rv.in{opacity:1;transform:none}
 .d1{transition-delay:.08s!important}.d2{transition-delay:.16s!important}.d3{transition-delay:.24s!important}
-@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
-/* NAV: enlaces a la izquierda, logo a la derecha */
-.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,box-shadow .35s,padding .35s;padding:14px 0}
-.nav.solid{background:rgba(74,26,69,.95);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 10px 30px -18px rgba(0,0,0,.5);padding:8px 0}
-.nav .wrap{display:flex;align-items:center;gap:26px}
-.nav-links{display:flex;align-items:center;gap:26px;flex:1}
-.nav-links a:not(.btn){font:800 .72rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.86);text-decoration:none}
-.nav-links a:not(.btn):hover{color:#fff}
-.nav-links .btn{margin-left:auto;padding:13px 22px;font-size:.7rem}
-.brand img{height:50px;width:auto}
-@media(max-width:900px){.nav-links a:not(.btn){display:none}.nav .wrap{gap:12px}}
-@media(max-width:420px){.brand img{height:40px}.nav-links .btn{padding:11px 14px;font-size:.64rem;letter-spacing:.08em}}
+/* MENÚ */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,box-shadow .35s}
+.nav.solid{background:rgba(74,26,69,.95);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 10px 30px -18px rgba(0,0,0,.5)}
+.nav-row{display:flex;align-items:center;gap:20px;padding:12px 24px}
+.nav-tag{display:flex;flex-direction:column;line-height:1.15;text-decoration:none;color:#fff;margin-right:auto}
+.nav-tag b{font:600 1.35rem var(--serif);letter-spacing:.06em}
+.nav-tag span{font:700 .72rem var(--sans);letter-spacing:.06em;color:var(--gold2)}
+.nav-row .btn{padding:12px 20px;font-size:.7rem}
+.brand img{height:48px;width:auto}
+.qnav{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.nav.deep .qnav{max-height:60px;border-top:1px solid rgba(255,255,255,.12)}
+.qn-in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:8px 0}
+.qn-in::-webkit-scrollbar{display:none}
+.qn-in a{flex:none;font:700 .8rem var(--sans);color:rgba(255,255,255,.82);text-decoration:none;padding:7px 14px;border-radius:999px;transition:background .25s,color .25s}
+.qn-in a:hover{color:#fff;background:rgba(255,255,255,.1)}
+.qn-in a.on{background:#fff;color:var(--plum)}
 
-/* HERO */
-.hero{padding:132px 0 76px}
-.hero-grid{display:grid;grid-template-columns:1.02fr 1fr;gap:60px;align-items:center}
-.hero .kicker{color:var(--mint2)}
-.hero h1{margin-top:18px;color:#fff}
+/* PORTADA */
+.hero{padding:118px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center}
+.hero h1{margin-top:16px;color:#fff}
 .pname{display:block;font-size:clamp(3rem,5.6vw,4.6rem);font-weight:500;letter-spacing:.09em;line-height:1}
-.hl{display:block;margin-top:16px;font-style:italic;font-weight:500;font-size:clamp(1.6rem,2.7vw,2.25rem);line-height:1.15;color:var(--gold2);letter-spacing:0}
-.hero p.sub{margin:20px 0 26px;font-size:1.1rem;line-height:1.65;color:rgba(255,255,255,.88);max-width:540px}
+.hl{display:block;margin-top:14px;font-style:italic;font-weight:500;font-size:clamp(1.6rem,2.7vw,2.2rem);line-height:1.15;color:var(--gold2);letter-spacing:0}
+.hero p.sub{margin:18px 0 24px;font-size:1.08rem;color:rgba(255,255,255,.88);max-width:540px}
 .hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
 .hero-ph{margin:0;border-radius:22px;overflow:hidden;aspect-ratio:3/2;outline:1px solid rgba(231,211,166,.4);outline-offset:10px;box-shadow:0 40px 70px -40px rgba(0,0,0,.7)}
-.hero-ph img,.wk-ph img,.dlg-ph img{width:100%;height:100%;object-fit:cover}
+.hero-ph img{width:100%;height:100%;object-fit:cover;animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.07)}}
+.marq{overflow:hidden;background:var(--plum);border-top:1px solid rgba(231,211,166,.25);padding:13px 0}
+.mq-t{display:flex;width:max-content;animation:mq 38s linear infinite}
+.mq-t span{font:italic 500 1.25rem var(--serif);color:var(--gold2);padding:0 24px;display:flex;align-items:center;gap:24px;white-space:nowrap}
+.mq-t span:after{content:"";width:6px;height:6px;border-radius:50%;background:var(--mint)}
+@keyframes mq{to{transform:translateX(-50%)}}
 
-/* PARA TI */
-.forher{padding:80px 0 72px}
-.fh-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
-.fh-list{list-style:none;border-top:1px solid var(--line)}
-.fh-list li{display:flex;gap:18px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line);font:italic 500 1.42rem/1.3 var(--serif);color:var(--plum)}
-.fh-list li span{font:800 .7rem var(--sans);letter-spacing:.16em;color:var(--gold);flex:none;font-style:normal}
-.fh-ans{margin-top:22px;font-size:1.08rem;color:var(--muted)}
-.fh-ans b{color:var(--plum2)}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px;border:1px solid var(--line);border-radius:22px;background:#fff;overflow:hidden}
-.fact{padding:24px 22px;border-left:1px solid var(--line)}
-.fact:first-child{border-left:0}
-.fact b{display:block;font:600 2.6rem/1 var(--serif);color:var(--lav)}
-.fact span{display:block;margin-top:8px;font-size:.94rem;line-height:1.45;color:var(--muted)}
+/* PARA QUIÉN · TARJETAS QUE GIRAN */
+.forher{background:radial-gradient(40% 50% at 95% 10%,rgba(217,163,210,.25),transparent 70%),radial-gradient(35% 45% at 0% 90%,rgba(184,234,184,.22),transparent 70%),var(--ivory)}
+.flips{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.flip{perspective:1100px;height:230px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.flip-in{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.3,.7,.2,1)}
+.flip.on .flip-in{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:20px;padding:22px 22px 18px;display:flex;flex-direction:column}
+.front{background:#fff;border:1px solid var(--line);box-shadow:0 18px 34px -30px rgba(74,26,69,.5)}
+.back{transform:rotateY(180deg);background:var(--dark);color:#fff;box-shadow:0 24px 40px -26px rgba(74,26,69,.8)}
+.face .tk{font:800 .66rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.face .st{margin-top:12px;font:800 .66rem var(--sans);letter-spacing:.16em;text-transform:uppercase}
+.front .st{color:var(--muted)}.back .st{color:var(--mint2)}
+.face p{margin-top:6px;font:500 1.42rem/1.25 var(--serif);flex:1}
+.front p{color:var(--muted);font-style:italic}
+.back p{color:#fff}
+.face .hint{font:700 .74rem var(--sans);color:var(--lav)}
+.back .hint{color:var(--gold2)}
+.flip:nth-child(3n+2) .back{background:linear-gradient(135deg,#6a3069,#8e3f8a)}
+.flip:nth-child(3n) .back{background:linear-gradient(135deg,#5b2a5c,#4a1a45)}
+
+/* RUEDA DE LA VIDA */
+.wheel{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center;margin-top:44px;background:#fff;border:1px solid var(--line);border-radius:26px;padding:34px 38px}
+.wheel h3{font-size:2.1rem;margin:10px 0 8px}
+.wheel p{color:var(--muted);font-size:1rem}
+.seg{display:inline-grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:20px;background:var(--lilac);padding:5px;border-radius:999px}
+.seg button{padding:10px 20px;border-radius:999px;font:800 .74rem var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--plum2);transition:background .3s,color .3s}
+.seg button.on{background:var(--plum2);color:#fff}
+.w-note{display:block;margin-top:12px;font-size:.82rem;color:var(--muted)}
+.w-avg{display:flex;gap:26px;margin-top:18px}
+.w-avg div{font:800 .66rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.w-avg b{display:block;font:600 2.4rem/1 var(--serif);color:var(--lav);letter-spacing:0}
+.w-avg b.sm{font-size:1.5rem;padding-top:8px}
+.w-svg{width:100%;max-width:460px;margin:0 auto;overflow:visible;display:block}
+.w-svg text{font:700 11px var(--sans);fill:var(--plum2)}
+.w-svg .grid{fill:none;stroke:#eadcea}
+.w-svg .wedge{stroke:#fff;stroke-width:1.5}
 
 /* SEMANAS */
-.weeks{padding:84px 0;background:linear-gradient(180deg,#fff,var(--lilac))}
-.stage{display:grid;grid-template-columns:240px 1fr;gap:36px;margin-top:52px;align-items:start}
-.stage+.stage{margin-top:44px;padding-top:44px;border-top:1px solid #e6d8e4}
-.st-head small{display:block;font:800 .7rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-.st-head h3{font-size:2rem;margin:8px 0 10px}
-.st-head p{font-size:.98rem;color:var(--muted)}
-.st-head .wks{display:inline-block;margin-top:12px;font:700 .78rem var(--sans);color:var(--wine2);background:#fff;border:1px solid #e6d8e4;border-radius:999px;padding:6px 12px}
-.st-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.wk{text-align:left;background:#fff;border-radius:18px;overflow:hidden;border:1px solid #eee3ec;transition:transform .35s,box-shadow .35s;display:flex;flex-direction:column}
+.weeks{background:radial-gradient(45% 40% at 100% 0%,rgba(231,211,166,.35),transparent 70%),linear-gradient(180deg,#fff,var(--lilac))}
+.path{position:relative;margin-top:34px}
+.path:before{content:"";position:absolute;left:11px;top:10px;bottom:10px;width:2px;background:linear-gradient(180deg,var(--lav),var(--gold),var(--mint));border-radius:2px}
+.stage{display:grid;grid-template-columns:230px 1fr;gap:30px;position:relative;padding-left:42px}
+.stage+.stage{margin-top:30px}
+.stage:before{content:"";position:absolute;left:4px;top:6px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--lav)}
+.ph2:before{border-color:var(--gold)}.ph3:before{border-color:var(--mint)}
+.st-n{display:block;font:600 3rem/1 var(--serif);background:linear-gradient(135deg,var(--lav),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.ph2 .st-n{background-image:linear-gradient(135deg,var(--gold),var(--goldd))}.ph3 .st-n{background-image:linear-gradient(135deg,var(--mint),var(--mintd))}
+.st-head small{display:block;font:800 .68rem var(--sans);letter-spacing:.2em;text-transform:uppercase;margin-top:4px}
+.ph1 small,.ph1 .wk-tx small{color:var(--lav)}.ph2 small,.ph2 .wk-tx small{color:var(--goldd)}.ph3 small,.ph3 .wk-tx small{color:var(--mintd)}
+.st-head h3{font-size:1.9rem;margin:6px 0 8px}
+.st-head p{font-size:.96rem;color:var(--muted)}
+.st-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.wk{text-align:left;background:#fff;border-radius:18px;overflow:hidden;border:1px solid #eee3ec;display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s}
+.ph1 .wk{border-top:3px solid var(--lav)}.ph2 .wk{border-top:3px solid var(--gold)}.ph3 .wk{border-top:3px solid var(--mint)}
 .wk:hover,.wk:focus-visible{transform:translateY(-4px);box-shadow:0 26px 40px -30px rgba(74,26,69,.6)}
-.wk:focus-visible{outline:2px solid var(--lav);outline-offset:3px}
 .wk-ph{aspect-ratio:3/2;overflow:hidden;background:#efe6ee}
-.wk-ph img{transition:transform .8s ease}
-.wk:hover .wk-ph img{transform:scale(1.04)}
-.wk-tx{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
-.wk-tx small{font:800 .66rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--lav)}
-.wk-tx h4{font:600 1.42rem/1.12 var(--serif);color:var(--plum);margin:6px 0 6px}
-.wk-tx p{font-size:.95rem;line-height:1.5;color:var(--muted);flex:1}
-.wk-tx .more{margin-top:12px;font:800 .7rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--plum2)}
-.wk.close-tile{justify-content:center;padding:28px 24px;background:var(--plum2);color:#fff;border:0}
-.close-tile small{font:800 .66rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mint2)}
-.close-tile h4{font:italic 500 1.6rem/1.2 var(--serif);margin:10px 0}
-.close-tile p{font-size:.95rem;color:rgba(255,255,255,.84)}
-.weeks-cta{margin-top:48px;text-align:center}
+.wk-ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.wk:hover .wk-ph img{transform:scale(1.05)}
+.wk-tx{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.wk-tx small{font:800 .64rem var(--sans);letter-spacing:.18em;text-transform:uppercase}
+.wk-tx h4{font:600 1.36rem/1.12 var(--serif);margin:5px 0}
+.wk-tx p{font-size:.93rem;line-height:1.5;color:var(--muted);flex:1}
+.wk-tx .more{margin-top:10px;font:800 .68rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--plum2)}
+.close-tile{justify-content:center;padding:26px 22px;background:var(--plum2);color:#fff;border:0!important}
+.close-tile small{font:800 .64rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mint2)!important}
+.close-tile h4{font:italic 500 1.55rem/1.2 var(--serif);color:#fff;margin:10px 0}
+.close-tile p{font-size:.94rem;color:rgba(255,255,255,.84)}
 
-/* DIÁLOGO DE SEMANA */
-dialog.dlg{border:0;padding:0;border-radius:24px;max-width:860px;width:calc(100% - 32px);background:#fff;color:var(--ink);box-shadow:0 50px 100px -40px rgba(0,0,0,.6)}
+/* DETALLE DE SEMANA */
+dialog.dlg{border:0;padding:0;border-radius:24px;max-width:860px;width:calc(100% - 28px);background:#fff;color:var(--ink);box-shadow:0 50px 100px -40px rgba(0,0,0,.6);margin:auto}
 dialog.dlg::backdrop{background:rgba(42,16,40,.55);backdrop-filter:blur(3px)}
 dialog.dlg[open]{animation:pop .35s ease}
 @keyframes pop{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .dlg-in{display:grid;grid-template-columns:1fr 1.1fr}
-.dlg-ph{aspect-ratio:auto;min-height:100%;background:#efe6ee}
-.dlg-tx{padding:34px 34px 30px}
+.dlg-ph{margin:0;background:#efe6ee}
+.dlg-ph img{width:100%;height:100%;object-fit:cover}
+.dlg-tx{padding:30px 30px 24px}
 .dlg-tx small{font:800 .68rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--lav)}
-.dlg-tx h3{font-size:2.1rem;margin:8px 0 10px}
-.dlg-tx blockquote{font:italic 500 1.25rem/1.35 var(--serif);color:var(--lav);border-left:2px solid var(--gold);padding-left:14px;margin-bottom:16px}
+.dlg-tx h3{font-size:2rem;margin:8px 0 10px}
+.dlg-tx blockquote{font:italic 500 1.22rem/1.35 var(--serif);color:var(--lav);border-left:2px solid var(--gold);padding-left:14px;margin-bottom:14px}
 .dlg-tx dl{display:grid;gap:12px}
-.dlg-tx dt{font:800 .66rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--wine2)}
-.dlg-tx dd{font-size:.97rem;line-height:1.55}
+.dlg-tx dt{font:800 .64rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--wine2)}
+.dlg-tx dd{font-size:.96rem;line-height:1.55}
 .dlg-tx dd.take{background:#f2faf2;border-left:3px solid var(--mint);border-radius:0 10px 10px 0;padding:10px 14px}
-.dlg-tx .mode{display:inline-block;margin-top:14px;font:800 .66rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#2f7a35;background:#e8f7e8;border-radius:999px;padding:6px 12px}
-.dlg-x{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.92);font-size:1.4rem;line-height:1;color:var(--plum);box-shadow:0 4px 14px rgba(0,0,0,.15)}
-.dlg-nav{display:flex;justify-content:space-between;gap:10px;margin-top:20px}
-.dlg-nav button{font:800 .7rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--plum2);padding:8px 0}
+.dlg-link{margin-top:14px;font-size:.88rem;color:var(--muted);font-style:italic}
+.dlg-x{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.94);font-size:1.4rem;line-height:1;color:var(--plum);box-shadow:0 4px 14px rgba(0,0,0,.15)}
+.dlg-nav{display:flex;justify-content:space-between;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.dlg-nav button{font:800 .7rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--plum2);padding:6px 0}
 .dlg-nav button:disabled{opacity:.3;cursor:default}
 
-/* RESULTADOS */
-.result{padding:84px 0}
-.res-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}
-.res-list{list-style:none;counter-reset:r}
-.res-list li{counter-increment:r;display:flex;gap:20px;align-items:baseline;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.16);font:500 1.45rem/1.3 var(--serif)}
-.res-list li:before{content:"0" counter(r);font:800 .72rem var(--sans);letter-spacing:.16em;color:var(--gold2);flex:none}
-.res-list li:last-child{border-bottom:0}
-.result .btn{margin-top:28px}
-
-/* MÓNICA */
-.monica{padding:84px 0}
-.mo-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}
-.mo-ph{margin:0;position:relative;border-radius:22px;overflow:hidden;aspect-ratio:875/925;background:radial-gradient(circle at 50% 40%,#e9cfe6,#c98fc2)}
-.mo-ph img{width:100%;height:100%;object-fit:cover;object-position:center 12%}
-.mo-tx p{margin-top:14px;font-size:1.06rem;color:var(--muted)}
-.mo-quote{margin-top:22px;font:italic 500 1.5rem/1.3 var(--serif);color:var(--lav)}
-.creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.creds span{font:700 .76rem var(--sans);color:var(--plum2);border:1px solid #e6d8e4;border-radius:999px;padding:7px 13px;background:#fff}
-.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
-.vq{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 24px 20px}
-.vq p{font:italic 500 1.2rem/1.4 var(--serif);color:var(--plum)}
-.vq cite{display:block;margin-top:14px;font:800 .7rem var(--sans);font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--wine2)}
+/* TESTIMONIOS */
+.voices-s{padding:50px 0;background:#fff}
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.vq{background:var(--ivory);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;transition:transform .35s,box-shadow .35s}
+.vq:hover{transform:translateY(-4px);box-shadow:0 24px 40px -30px rgba(74,26,69,.5)}
+.vq p{font:italic 500 1.18rem/1.4 var(--serif);color:var(--plum)}
+.vq cite{display:block;margin-top:12px;font:800 .68rem var(--sans);font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--wine2)}
 .vq cite span{display:block;font:600 .8rem var(--sans);letter-spacing:0;text-transform:none;color:var(--muted);margin-top:2px}
 
-/* INCLUYE + INVERSIÓN */
-.incl{padding:84px 0;background:var(--cream)}
-.in-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:start;margin-top:40px}
-.in-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.in-list li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;font-size:.98rem;line-height:1.45}
-.in-list b{display:block;font:600 1.22rem/1.2 var(--serif);color:var(--plum);margin-bottom:4px}
-.pay-on{border-radius:22px;overflow:hidden}
-.pay-on>summary{list-style:none;cursor:pointer;display:block;text-align:center;padding:34px 26px;border-radius:22px;background:var(--dark);color:#fff;font:italic 500 1.6rem/1.2 var(--serif);transition:transform .25s}
-.pay-on>summary:hover{transform:translateY(-2px)}
-.pay-on>summary::-webkit-details-marker{display:none}
-.pay-on>summary span{display:block;margin-top:10px;font:800 .72rem var(--sans);font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2)}
-.pay-on[open]>summary{display:none}
-.price{background:var(--dark);color:#fff;border-radius:22px;padding:34px 30px;text-align:center}
-.price small{font:800 .7rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mint2)}
-.amt{font:600 4.4rem/1 var(--serif);margin:12px 0 4px}
+/* QUÉ INCLUYE · reflector por tarjeta */
+.incl{background:var(--dark);color:#fff}
+.incl h2{color:#fff}.incl h2 em{color:var(--gold2)}.incl .kicker{color:var(--mint2)}.incl .kicker:before{background:var(--mint)}
+.in-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:start;margin-top:28px}
+.in-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.in-list li{--t:178,86,167;position:relative;border-radius:18px;padding:18px 18px 16px 20px;background:rgba(var(--t),.12);border:1px solid rgba(var(--t),.3);color:rgba(255,255,255,.78);transition:background .6s,border-color .6s,transform .6s,box-shadow .6s,color .6s;cursor:default;overflow:hidden}
+.in-list li:nth-child(2){--t:201,164,92}.in-list li:nth-child(3){--t:117,211,117}.in-list li:nth-child(4){--t:217,163,210}.in-list li:nth-child(5){--t:231,211,166}.in-list li:nth-child(6){--t:184,234,184}
+.in-list .ix{display:block;font:600 1.6rem/1 var(--serif);color:rgb(var(--t));margin-bottom:6px;transition:transform .6s;transform-origin:left}
+.in-list b{display:block;font:600 1.2rem/1.2 var(--serif);color:#fff;margin-bottom:4px}
+.in-list li.spot{background:rgba(var(--t),.32);border-color:rgb(var(--t));color:#fff;transform:translateY(-4px) scale(1.02);box-shadow:0 20px 40px -20px rgba(var(--t),.7)}
+.in-list li.spot .ix{transform:scale(1.3)}
+.in-list li:after{content:"";position:absolute;left:20px;right:20px;bottom:0;height:3px;border-radius:3px;background:rgb(var(--t));transform:scaleX(0);transform-origin:left}
+.in-list li.spot:after{animation:bar 2.6s linear forwards}
+@keyframes bar{to{transform:scaleX(1)}}
+.ins{border-radius:22px;background:var(--ivory);color:var(--ink);overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.ins>summary{list-style:none;cursor:pointer;padding:30px 24px;text-align:center}
+.ins>summary::-webkit-details-marker{display:none}
+.ins .pq{display:block;font:italic 500 1.75rem/1.2 var(--serif);color:var(--plum)}
+.ins .pl{display:inline-block;margin-top:12px;font:800 .72rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--plum2);padding:12px 18px;border-radius:999px}
+.ins[open] .pl{display:none}
+.ins[open]>summary{padding-bottom:10px}
+.ins:not([open]){animation:pulse 3.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(231,211,166,0)}50%{box-shadow:0 0 0 8px rgba(231,211,166,.2)}}
+.ins-b{padding:0 24px 24px;text-align:center;animation:pop .4s ease}
+.amt{font:600 3.8rem/1 var(--serif);color:var(--plum)}
 .amt sup{font-size:.45em;vertical-align:top;margin-right:4px}
-.per{color:rgba(255,255,255,.8);font-size:.95rem}
-.price .btn{width:100%;margin-top:14px}
-.price .btn:first-of-type{margin-top:24px}
-.price p.pay{margin-top:14px;font-size:.84rem;color:rgba(255,255,255,.75)}
-.cuotas{display:none;margin-top:4px;color:var(--gold2);font-size:.95rem}
+.per{color:var(--muted);font-size:.92rem;margin-top:4px}
+.cuo-seg{display:none;grid-template-columns:1fr 1fr;gap:4px;margin:14px 0 0;background:var(--lilac);padding:4px;border-radius:999px}
+.cuo-seg button{padding:9px;border-radius:999px;font:700 .82rem var(--sans);color:var(--plum2)}
+.cuo-seg button.on{background:var(--plum2);color:#fff}
+.ins .btn{width:100%;margin-top:16px}
+.zel{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);text-align:left}
+.zel>b{display:block;font:800 .7rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--wine2);margin-bottom:8px}
+.zel-r{display:grid;grid-template-columns:86px 1fr;gap:12px;align-items:center}
+.zel-r img{border-radius:10px;border:1px solid var(--line)}
+.zel-r p{font-size:.88rem;line-height:1.45;color:var(--muted)}
+.zel-r p strong{color:var(--plum)}
+.zel .btn{margin-top:12px}
 
 /* PREGUNTAS */
-.faq{padding:84px 0}
-.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
 .faq details{border-bottom:1px solid var(--line)}
 .faq details:first-child{border-top:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font:600 1.35rem/1.25 var(--serif);color:var(--plum)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font:600 1.3rem/1.25 var(--serif);color:var(--plum)}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary:after{content:"+";font:400 1.6rem/1 var(--sans);color:var(--lav);transition:transform .3s}
 .faq details[open] summary:after{transform:rotate(45deg)}
-.faq details p{padding:0 0 20px;color:var(--muted);font-size:1rem}
+.faq details p{padding:0 0 18px;color:var(--muted);font-size:1rem}
 .faq .lead a{color:var(--plum2);font-weight:700}
 
 /* EMPEZAR */
-.final{padding:88px 0}
-.fi-grid{display:grid;grid-template-columns:1fr .95fr;gap:60px;align-items:center}
-.steps{list-style:none;margin-top:28px;display:grid;gap:16px}
+.fi-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
+.steps{list-style:none;margin-top:24px;display:grid;gap:14px}
 .steps li{display:flex;gap:16px;align-items:flex-start}
 .steps b{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--gold2);display:grid;place-items:center;font:600 1.1rem var(--serif);color:var(--gold2)}
 .steps span{color:rgba(255,255,255,.88)}
-.steps span strong{display:block;color:#fff}
-.season{display:inline-block;margin-top:26px;font:800 .72rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--plum);background:var(--mint2);border-radius:999px;padding:8px 14px}
-.apply{background:var(--ivory);color:var(--ink);border-radius:24px;padding:34px;box-shadow:0 40px 80px -30px rgba(0,0,0,.55)}
-.apply h3{font-size:2rem;color:var(--plum)!important}
-.apply>p{color:var(--muted);font-size:.96rem;margin:6px 0 4px}
-.apply label,.apply .lbl{display:block;font:800 .68rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--wine2);margin:18px 0 8px}
-.apply input{width:100%;padding:14px 16px;border-radius:12px;border:1.5px solid var(--line);font:inherit;font-size:1rem;background:#fff}
+.steps strong{display:block;color:#fff}
+.apply{background:var(--ivory);color:var(--ink);border-radius:24px;padding:30px;box-shadow:0 40px 80px -30px rgba(0,0,0,.55)}
+.apply h3{font-size:1.9rem;color:var(--plum)!important}
+.apply>p{color:var(--muted);font-size:.95rem;margin:4px 0 2px}
+.apply label,.apply .lbl{display:block;font:800 .66rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--wine2);margin:16px 0 8px}
+.apply input{width:100%;padding:13px 15px;border-radius:12px;border:1.5px solid var(--line);font:inherit;font-size:1rem;background:#fff}
 .apply input:focus{outline:none;border-color:var(--lav)}
+.focus{display:grid;gap:10px}
+.fc{display:block;width:100%;text-align:left;border:1.5px solid var(--line);border-radius:16px;background:#fff;padding:14px 16px;transition:border-color .3s,background .3s,box-shadow .3s}
+.fc-h{display:flex;align-items:center;gap:12px}
+.fc-h i{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid var(--lav2);transition:all .3s}
+.fc[aria-checked=true] .fc-h i{border-color:var(--lav);background:radial-gradient(circle,var(--lav) 45%,transparent 50%)}
+.fc-h b{display:block;font:600 1.22rem/1.2 var(--serif);color:var(--plum)}
+.fc-h em{display:block;font-style:normal;font-size:.85rem;color:var(--muted)}
+.fc ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;max-height:0;overflow:hidden;opacity:0;transition:max-height .5s ease,opacity .5s ease,margin .5s}
+.fc li{font-size:.88rem;color:var(--plum2);padding-left:14px;position:relative}
+.fc li:before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--mint)}
+.fc[aria-checked=true]{border-color:var(--lav);background:linear-gradient(135deg,#fff,var(--lilac));box-shadow:0 18px 30px -24px rgba(74,26,69,.6)}
+.fc[aria-checked=true] ul{max-height:220px;opacity:1;margin-top:12px}
 .opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.opt{padding:12px 12px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font:700 .9rem var(--sans);color:var(--plum);text-align:center;transition:all .2s}
+.opt{padding:12px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font:700 .9rem var(--sans);color:var(--plum);transition:all .2s}
 .opt[aria-checked=true]{border-color:var(--lav);background:var(--lilac)}
-.apply .btn{width:100%;margin-top:24px}
-.apply small{display:block;text-align:center;margin-top:12px;color:var(--muted);font-size:.84rem}
+.send{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.send .btn{width:100%;padding:15px 8px;letter-spacing:.06em;white-space:nowrap}
+.apply small{display:block;text-align:center;margin-top:10px;color:var(--muted);font-size:.82rem}
 
 /* PIE */
-footer{padding:48px 0 30px;font-size:.9rem}
-.f-grid{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+footer{padding:40px 0 26px;font-size:.9rem}
+.f-grid{display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap}
 .f-brand img{height:52px;width:auto}
 .f-brand small{display:block;margin-top:10px;font:italic 500 1.1rem/1.35 var(--serif);color:var(--gold2)}
 .f-links{display:flex;flex-wrap:wrap;gap:10px 22px}
 .f-links a{color:rgba(255,255,255,.85);text-decoration:none}
 .f-links a:hover{color:#fff}
-.f-copy{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.6);font-size:.8rem}
+.f-copy{margin-top:24px;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.6);font-size:.8rem}
 
 
-/* PARA QUIÉN ES · LLEGAS / TE VAS */
-.trans{margin-top:44px;max-width:1000px;margin-inline:auto}
-.tr-head{display:grid;grid-template-columns:150px 1fr 56px 1fr;gap:0 18px;padding:0 24px 12px}
-.tr-head b{font:800 .72rem var(--sans);letter-spacing:.2em;text-transform:uppercase}
-.tr-head .ha{color:var(--muted)}.tr-head .hb{color:var(--lav)}
-.tr-list{list-style:none;display:grid;gap:10px}
-.tr{display:grid;grid-template-columns:150px 1fr 56px 1fr;gap:0 18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 24px;transition:box-shadow .35s,border-color .35s,transform .35s}
-.tr:hover{border-color:var(--lav2);box-shadow:0 22px 36px -30px rgba(74,26,69,.6);transform:translateY(-2px)}
-.tr-k{font:800 .7rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
-.tr p small{display:none}
-.tr-a{color:var(--muted);font-size:1rem;line-height:1.45}
-.tr-b{font:600 1.3rem/1.25 var(--serif);color:var(--plum)}
-.tr-ar{position:relative;height:2px;background:linear-gradient(90deg,var(--line),var(--lav));transform-origin:left;transform:scaleX(0);transition:transform .9s ease .3s}
-.tr-ar:after{content:"";position:absolute;right:-1px;top:-4px;border:5px solid transparent;border-left:7px solid var(--lav);border-right:0}
-.tr.in .tr-ar{transform:scaleX(1)}
-.tr .tr-b{opacity:.15;transition:opacity .8s ease .6s}
-.tr.in .tr-b{opacity:1}
-.tr-note{margin:26px auto 22px;text-align:center;font:italic 500 1.25rem var(--serif);color:var(--lav);max-width:620px}
-.weeks .facts{margin-top:40px}
-.dlg-cta{margin-top:20px;width:100%}
-@media(max-width:900px){
-  .tr-head{display:none}
-  .tr{grid-template-columns:1fr;gap:6px;padding:18px 20px}
-  .tr p small{display:block;font:800 .64rem var(--sans);letter-spacing:.18em;text-transform:uppercase;margin-bottom:2px}
-  .tr-a small{color:var(--muted)}.tr-b small{color:var(--lav)}
-  .tr-ar{width:34px;height:2px;margin:6px 0}
-  .tr-k{margin-bottom:4px}
-  .tr-b{font-size:1.22rem}
-}
-
-
-/* Navegación por temas, beneficio visible y envío por WhatsApp o email */
-.nav-tag{display:flex;flex-direction:column;line-height:1.15;text-decoration:none;color:#fff;margin-right:auto}
-.nav-tag b{font:600 1.35rem var(--serif);letter-spacing:.06em}
-.nav-tag span{font:700 .72rem var(--sans);letter-spacing:.06em;color:var(--gold2)}
-.nav-links a.nav-tag{font:inherit;letter-spacing:0;text-transform:none;color:#fff}
-.nav-links .btn{margin-left:0!important}
-.btn-ghostn{border-color:rgba(255,255,255,.5);color:#fff;padding:13px 20px;font-size:.7rem}
-.btn-ghostn:hover{background:rgba(255,255,255,.12)}
-.qnav{max-height:0;overflow:hidden;transition:max-height .4s ease;border-top:1px solid rgba(255,255,255,0)}
-.nav.deep .qnav{max-height:60px;border-top-color:rgba(255,255,255,.12)}
-.qn-in{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:9px 0}
-.qn-in::-webkit-scrollbar{display:none}
-.qn-in a{flex:none;font:700 .8rem var(--sans);color:rgba(255,255,255,.82);text-decoration:none;padding:7px 14px;border-radius:999px;transition:background .25s,color .25s}
-.qn-in a:hover{color:#fff;background:rgba(255,255,255,.1)}
-.qn-in a.on{background:#fff;color:var(--plum)}
-[id]{scroll-margin-top:132px}
-.hero-links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:.92rem}
-.hero-links a{color:rgba(255,255,255,.85);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
-.hero-links a:hover{color:#fff}
-.hero .alt-mail{color:rgba(255,255,255,.85)}
-.cta-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 14px;margin-top:6px}
-.alt-mail{font:700 .9rem var(--sans);color:var(--plum2);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px}
-.alt-mail:hover{color:var(--lav)}
-.cta-row .alt-mail{flex-basis:100%;text-align:center;border:0;text-decoration:underline;text-underline-offset:3px}
-.dlg-mail{display:block;text-align:center;margin-top:10px;border:0;text-decoration:underline;text-underline-offset:3px}
-.send{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.send .btn{width:100%;margin:0;padding:15px 10px;letter-spacing:.06em;white-space:nowrap}
-.btn-wa{background:var(--plum2);color:#fff}
-.btn-wa:hover{background:var(--plum)}
-.apply .apply-ins{margin-top:14px}
-.mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.mbar .btn{padding:15px 10px;font-size:.72rem}
-@media(max-width:900px){
-  .nav-tag b{font-size:1.15rem}.nav-tag span{font-size:.64rem}
-  .btn-ghostn{display:none}
-  .nav .btn-gold{padding:11px 16px}
-  [id]{scroll-margin-top:118px}
-}
-@media(max-width:900px){.nav-links a.nav-tag{display:flex!important}}
-@media(max-width:420px){.nav-tag span{display:none}}
-
-
-/* ===== Ritmo y movimiento (dic. 2026) ===== */
-.forher,.weeks,.monica,.incl,.faq{padding:64px 0}
-.final{padding:68px 0}
-.hero{padding:120px 0 64px}
-.trans{margin-top:34px}
-.stage{margin-top:40px}.stage+.stage{margin-top:30px;padding-top:30px}
-.weeks-cta{margin-top:36px}
-.voices{margin-top:40px}
-/* franja que se mueve */
-.marq{overflow:hidden;background:var(--plum);border-top:1px solid rgba(231,211,166,.25);padding:14px 0}
-.mq-t{display:flex;gap:0;width:max-content;animation:mq 38s linear infinite}
-.mq-t span{font:italic 500 1.3rem var(--serif);color:var(--gold2);padding:0 26px;display:flex;align-items:center;gap:26px;white-space:nowrap}
-.mq-t span:after{content:"";width:6px;height:6px;border-radius:50%;background:var(--mint)}
-@keyframes mq{to{transform:translateX(-50%)}}
-/* foto de portada con movimiento suave */
-.hero-ph img{animation:kb 18s ease-in-out infinite alternate}
-@keyframes kb{from{transform:scale(1)}to{transform:scale(1.07)}}
-/* fondos con profundidad */
-.forher{background:radial-gradient(40% 50% at 95% 10%,rgba(217,163,210,.25),transparent 70%),radial-gradient(35% 45% at 0% 90%,rgba(184,234,184,.25),transparent 70%),var(--ivory)}
-.weeks{background:radial-gradient(45% 40% at 100% 0%,rgba(231,211,166,.35),transparent 70%),linear-gradient(180deg,#fff,var(--lilac))}
-.monica{background:radial-gradient(40% 60% at 0% 30%,rgba(217,163,210,.3),transparent 70%),#fff}
-/* etapas con color propio */
-.st-head{position:relative}
-.st-n{display:block;font:600 3.4rem/1 var(--serif);background:linear-gradient(135deg,var(--lav),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:4px}
-.st-head>*:not(.st-n){position:relative}
-.ph1 .wk{border-top:3px solid var(--lav)}.ph2 .wk{border-top:3px solid var(--gold)}.ph3 .wk:not(.close-tile){border-top:3px solid var(--mint)}
-.ph1 .st-head small,.ph1 .wk-tx small{color:var(--lav)}.ph2 .st-head small,.ph2 .wk-tx small{color:#a8843b}.ph3 .st-head small,.ph3 .wk-tx small{color:#3f9b45}
-.ph2 .st-n{background-image:linear-gradient(135deg,var(--gold),#a8843b)}.ph3 .st-n{background-image:linear-gradient(135deg,var(--mint),#3f9b45)}
-.wk .more .arrow,.wk-tx .more{transition:letter-spacing .3s}
-.wk:hover .more{letter-spacing:.2em}
-/* llegas/te vas: filas que se iluminan al pasar */
-.tr:nth-child(even){background:#fffdfb}
-.tr.in .tr-b{animation:glow 1.2s ease .7s both}
-@keyframes glow{from{color:var(--muted)}to{color:var(--plum)}}
-/* testimonios */
-.vq{transition:transform .35s,box-shadow .35s}
-.vq:hover{transform:translateY(-4px);box-shadow:0 24px 40px -30px rgba(74,26,69,.5)}
-/* QUÉ INCLUYE en lavanda oscuro */
-.incl{background:var(--dark);color:#fff}
-.incl h2{color:#fff}.incl h2 em{color:var(--gold2)}
-.incl .kicker{color:var(--mint2)}.incl .kicker:before{background:var(--mint)}
-.in-grid{margin-top:30px}
-.in-list li{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:rgba(255,255,255,.85);transition:background .3s,transform .3s}
-.in-list li:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
-.in-list b{color:var(--gold2)}
-.pay-on>summary{background:var(--ivory);color:var(--plum)}
-.pay-on>summary span{color:var(--lav)}
-.price{background:var(--ivory);color:var(--ink)}
-.price small{color:var(--lav)}
-.amt{color:var(--plum)}
-.per,.price p.pay{color:var(--muted)}
-.price .btn-soft{margin-top:10px}
-@media(max-width:900px){
-  .forher,.weeks,.monica,.incl,.faq{padding:48px 0}
-  .final{padding:52px 0}
-  .hero{padding:96px 0 44px}
-  .st-n{font-size:2.6rem}
-  .mq-t span{font-size:1.1rem;padding:0 18px;gap:18px}
-}
-@media(prefers-reduced-motion:reduce){.mq-t,.hero-ph img{animation:none}}
-
-
-/* QUÉ INCLUYE: tarjetas con movimiento */
-.in-list li{position:relative;overflow:hidden;padding:20px 20px 18px 22px;opacity:0;translate:0 26px;scale:.96;transition:opacity .7s ease,translate .7s cubic-bezier(.2,.8,.2,1),scale .7s ease,transform .35s ease,background .35s,border-color .35s,box-shadow .35s}
-.in-list.in li{opacity:1;translate:0 0;scale:1;animation:flt 6s ease-in-out infinite}
-.in-list.in li:nth-child(1){transition-delay:.05s;animation-delay:.8s}
-.in-list.in li:nth-child(2){transition-delay:.15s;animation-delay:1.6s}
-.in-list.in li:nth-child(3){transition-delay:.25s;animation-delay:2.4s}
-.in-list.in li:nth-child(4){transition-delay:.35s;animation-delay:3.2s}
-.in-list.in li:nth-child(5){transition-delay:.45s;animation-delay:4s}
-.in-list.in li:nth-child(6){transition-delay:.55s;animation-delay:4.8s}
-@keyframes flt{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-.in-list li:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--gold2),var(--lav2));transform:scaleY(.25);transform-origin:top;transition:transform .5s ease}
-.in-list li:after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.16),transparent);transform:skewX(-18deg);animation:shine 7s ease-in-out infinite}
-.in-list li:nth-child(2):after{animation-delay:1.1s}.in-list li:nth-child(3):after{animation-delay:2.2s}.in-list li:nth-child(4):after{animation-delay:3.3s}.in-list li:nth-child(5):after{animation-delay:4.4s}.in-list li:nth-child(6):after{animation-delay:5.5s}
-@keyframes shine{0%,70%{left:-60%}100%{left:130%}}
-.in-list li:hover{animation-play-state:paused;transform:translateY(-6px);background:rgba(255,255,255,.14);border-color:rgba(231,211,166,.55);box-shadow:0 26px 40px -24px rgba(0,0,0,.55),0 0 0 1px rgba(231,211,166,.2)}
-.in-list li:hover:before{transform:scaleY(1)}
-.in-list li b{transition:letter-spacing .35s}
-.in-list li:hover b{letter-spacing:.01em}
-.pay-on>summary{animation:pulse 3.2s ease-in-out infinite}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(231,211,166,.0)}50%{box-shadow:0 0 0 8px rgba(231,211,166,.18)}}
-@media(prefers-reduced-motion:reduce){.in-list li,.in-list.in li{opacity:1;translate:none;scale:none;animation:none}.in-list li:after,.pay-on>summary{animation:none}}
-
-
-.pay-link{display:block;text-align:center;text-decoration:none;padding:34px 26px;border-radius:22px;background:var(--ivory);color:var(--plum);animation:pulse 3.2s ease-in-out infinite;transition:transform .3s}
-.pay-link:hover{transform:translateY(-4px)}
-.pay-link .pq{display:block;font:italic 500 1.7rem/1.2 var(--serif)}
-.pay-link .pl{display:block;margin-top:10px;font:800 .74rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--lav)}
-.pay-link small{display:block;margin-top:8px;font-size:.85rem;color:var(--muted)}
+/* pie con contactos y redes */
+footer{position:relative;overflow:hidden}
+footer:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,var(--gold2),var(--mint),var(--lav2),transparent);background-size:200% 100%;animation:flow 8s linear infinite}
+@keyframes flow{to{background-position:-200% 0}}
+.f-grid{display:grid!important;grid-template-columns:1fr 1.1fr 1fr;gap:34px;align-items:center}
+.f-contact{list-style:none;display:grid;gap:12px}
+.f-contact a,.f-contact .nolink{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff}
+.f-contact em{display:block;font:800 .62rem var(--sans);font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2)}
+.ci{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(231,211,166,.35);color:var(--gold2);transition:background .3s,color .3s,transform .3s}
+.ci svg{width:20px;height:20px}
+.f-contact a:hover .ci{background:var(--gold2);color:var(--plum);transform:scale(1.08) rotate(-6deg)}
+.f-lbl{display:block;font:800 .66rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mint2);margin-bottom:12px}
+.f-soc{display:flex;gap:10px;flex-wrap:wrap}
+.f-soc a{--c:#fff;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.06);transition:transform .35s cubic-bezier(.3,1.6,.5,1),background .3s,border-color .3s,box-shadow .3s;animation:bob 5s ease-in-out infinite}
+.f-soc a:nth-child(2){animation-delay:.5s}.f-soc a:nth-child(3){animation-delay:1s}.f-soc a:nth-child(4){animation-delay:1.5s}.f-soc a:nth-child(5){animation-delay:2s}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -4px}}
+.f-soc svg{width:21px;height:21px}
+.s-ig{--c:#d6249f}.s-fb{--c:#1877f2}.s-yt{--c:#ff0000}.s-in{--c:#0a66c2}.s-wa{--c:#25d366}
+.f-soc a:hover{background:var(--c);border-color:var(--c);transform:translateY(-5px) scale(1.1);box-shadow:0 12px 24px -10px var(--c)}
+.f-web{display:inline-block;margin-top:14px;color:rgba(255,255,255,.85);text-decoration:none;font-weight:700;font-size:.9rem;border-bottom:1px solid rgba(231,211,166,.4)}
+.f-web:hover{color:#fff}
+@media(max-width:900px){.f-grid{grid-template-columns:1fr;gap:26px}footer{padding-bottom:92px}}
+@media(prefers-reduced-motion:reduce){.f-soc a,footer:before{animation:none}}
 
 /* barra móvil */
-.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;transform:translateY(140%);transition:transform .4s}
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:8px;transform:translateY(140%);transition:transform .4s}
 .mbar.show{transform:none}
-.mbar .btn{width:100%}
+.mbar .btn{padding:15px 8px;font-size:.72rem}
 @media(min-width:901px){.mbar{display:none}}
 
-/* RESPONSIVE */
 @media(max-width:980px){
-  .stage{grid-template-columns:1fr;gap:18px}
-  .st-cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -24px;padding:4px 24px 14px;scrollbar-width:none}
+  .stage{grid-template-columns:1fr;gap:14px}
+  .st-cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-right:-24px;padding:4px 24px 12px 0;scrollbar-width:none}
   .st-cards::-webkit-scrollbar{display:none}
-  .st-cards>*{flex:0 0 74%;max-width:320px;scroll-snap-align:start}
+  .st-cards>*{flex:0 0 74%;max-width:300px;scroll-snap-align:start}
 }
 @media(max-width:900px){
-  .sec,.forher,.weeks,.result,.monica,.incl,.faq,.final{padding:60px 0}
-  .hero{padding:104px 0 52px}
-  .hero-grid,.fh-grid,.res-grid,.mo-grid,.in-grid,.faq-grid,.fi-grid{grid-template-columns:1fr;gap:34px}
+  section{padding:46px 0}
+  .hero{padding:96px 0 42px}
+  .hero-grid,.wheel,.in-grid,.faq-grid,.fi-grid{grid-template-columns:1fr;gap:28px}
   .hero-ph{outline-offset:6px}
-  .facts{grid-template-columns:1fr 1fr;margin-top:40px}
-  .fact:nth-child(3){border-left:0}
-  .fact:nth-child(n+3){border-top:1px solid var(--line)}
-  .fh-list li{font-size:1.26rem}
-  .res-list li{font-size:1.28rem}
-  .mo-ph{max-width:340px}
-  .voices{grid-template-columns:1fr;gap:12px;margin-top:40px}
-  .in-list{grid-template-columns:1fr}
+  .nav-row{gap:12px;padding:10px 16px}
+  .nav-row .btn{padding:11px 14px;font-size:.64rem;white-space:nowrap;letter-spacing:.08em}
+  .nav-tag b{font-size:1.15rem}.nav-tag span{font-size:.64rem}
+  .brand img{height:40px}
+  [id]{scroll-margin-top:110px}
+  .flips{grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+  .flip{height:210px}
+  .face{padding:16px 14px 14px;border-radius:16px}
+  .face p{font-size:1.12rem}
+  .face .hint{font-size:.68rem}
+  .wheel{padding:24px 18px;margin-top:32px;border-radius:20px}
+  .wheel h3{font-size:1.7rem}
+  .in-list{gap:10px}
+  .in-list li{padding:14px 12px 12px 14px;font-size:.86rem}
+  .in-list b{font-size:1.05rem}
+  .voices{grid-template-columns:1fr;gap:10px}
   .dlg-in{grid-template-columns:1fr}
-  .dlg-ph{aspect-ratio:3/2;min-height:0}
-  .dlg-tx{padding:24px 22px 22px}
-  .dlg-tx h3{font-size:1.75rem}
-  .apply{padding:26px 20px}
-  .stage{margin-top:36px}
+  .dlg-ph{aspect-ratio:3/2}
+  .dlg-tx{padding:22px 20px 18px}
+  .dlg-tx h3{font-size:1.7rem}
+  .apply{padding:24px 18px}
+  .fc ul{grid-template-columns:1fr}
+  .mq-t span{font-size:1.08rem;padding:0 18px;gap:18px}
+  .path:before{left:9px}
+  .stage{padding-left:34px}
+  .stage:before{left:2px}
 }
-@media(max-width:420px){.opts{grid-template-columns:1fr 1fr}.pname{letter-spacing:.06em}}
+@media(max-width:400px){.nav-tag span{display:none}.flip{height:220px}.face p{font-size:1.05rem}}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.mq-t,.hero-ph img,.ins:not([open]){animation:none}.flip-in{transition:none}}
 </style>
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
 
 <nav class="nav" id="nav" aria-label="Principal">
-  <div class="wrap">
-    <div class="nav-links">
-      <a class="nav-tag" href="#top"><b>Evolución</b><span>8 semanas para volver a ti</span></a>
-      <a class="btn btn-ghostn" href="#empezar">Llamada gratuita</a>
-      <a class="btn btn-gold" href="inscripcion.html">Inscribirme</a>
-    </div>
-    <a class="brand" href="https://www.mindfulbymonica.com/"><img src="assets/logo-claro.png" alt="Mindful Wellness" width="120" height="50"></a>
+  <div class="nav-row" style="max-width:var(--max);margin:0 auto">
+    <a class="nav-tag" href="#top"><b>Evolución</b><span>8 semanas para volver a ti</span></a>
+    <a class="btn btn-gold" href="#empezar">Llamada gratuita</a>
+    <a class="brand" href="https://www.mindfulbymonica.com/"><img src="assets/logo-claro.png" alt="Mindful Wellness" width="115" height="48"></a>
   </div>
-  <div class="qnav" id="qnav" aria-label="Temas de la página"><div class="wrap"><div class="qn-in">
+  <div class="qnav" id="qnav"><div class="wrap"><div class="qn-in">
     <a href="#para-quien">Para quién es</a>
-    <a href="#llegas-y-te-vas">Cómo llegas y cómo te vas</a>
+    <a href="#rueda">Tu Rueda de la Vida</a>
     <a href="#semanas">Las 8 semanas</a>
-    <a href="#monica">Con Mónica</a>
+    <a href="#testimonios">Testimonios</a>
     <a href="#incluye">Qué incluye</a>
     <a href="#preguntas">Preguntas</a>
     <a href="#empezar">Llamada gratuita</a>
   </div></div></div>
 </nav>
 
-<!-- 1. PORTADA -->
+<!-- PORTADA -->
 <header class="hero dark" id="top">
   <div class="wrap hero-grid">
     <div>
@@ -476,9 +394,8 @@ footer{padding:48px 0 30px;font-size:.9rem}
       <p class="sub rv d2">Si llevas tiempo cuidando de todos y te cuesta encontrar un momento para ti, Evolución te acompaña a escuchar lo que sientes, expresar lo que necesitas y crear un plan para seguir cuidándote.</p>
       <div class="hero-ctas rv d3">
         <a class="btn btn-gold" href="#empezar">Quiero conocer Evolución <span class="arrow">→</span></a>
-        <a class="btn btn-line" href="inscripcion.html">Inscribirme</a>
+        <a class="btn btn-line" href="#semanas">Ver las 8 semanas</a>
       </div>
-      <div class="hero-links rv d3"><a href="#semanas">Ver las 8 semanas ↓</a><a class="alt-mail" href="mailto:info@mindfulbymonica.com?subject=Quiero%20conocer%20Evoluci%C3%B3n&amp;body=Hola%20M%C3%B3nica%2C%20quiero%20conocer%20Evoluci%C3%B3n%20y%20agendar%20mi%20llamada%20gratuita%20de%2020%20minutos.%0A%0AMi%20nombre%3A%0AMi%20WhatsApp%3A%0A">o envíame un email →</a></div>
     </div>
     <figure class="hero-ph rv d1"><img src="assets/evolucion-01-conocerme-y-escucharme.webp" width="768" height="512" alt="Mujer que se toma una pausa para escribir en su cuaderno." fetchpriority="high" decoding="async"></figure>
   </div>
@@ -489,66 +406,79 @@ footer{padding:48px 0 30px;font-size:.9rem}
   <span>Calma</span><span>Energía</span><span>Límites con amor</span><span>Compasión</span><span>Mis dones</span><span>Propósito</span><span>Volver a mí</span>
 </div></div>
 
-<!-- 2. PARA QUIÉN ES · CÓMO LLEGAS Y CÓMO TE VAS -->
+<!-- PARA QUIÉN ES · CÓMO LLEGAS Y CÓMO TE VAS -->
 <section class="forher" id="para-quien">
   <div class="wrap">
     <div class="center">
       <span class="kicker rv">Para quién es</span>
       <h2 class="rv d1">Para la mujer que cuida de todos <em>y quiere volver a cuidarse</em></h2>
-      <p class="lead rv d2">Así llegas a Evolución, y así te vas después de 8 semanas.</p>
+      <p class="lead rv d2">Cada tarjeta muestra cómo llegas. Gírala y mira cómo te vas después de 8 semanas.</p>
     </div>
-    <div class="trans" id="llegas-y-te-vas">
-      <div class="tr-head rv" aria-hidden="true"><span></span><b class="ha">Cómo llegas</b><span></span><b class="hb">Cómo te vas</b></div>
-      <ul class="tr-list"><li class="tr rv d1"><span class="tr-k">Energía</span><p class="tr-a"><small>Llegas</small>Llegas a casa cansada y sin nada que dar.</p><span class="tr-ar" aria-hidden="true"></span><p class="tr-b"><small>Te vas</small>Llegas a casa con energía y un ritual que te recarga.</p></li><li class="tr rv d2"><span class="tr-k">Emociones</span><p class="tr-a"><small>Llegas</small>Explotas o te apagas, y después te sientes mal.</p><span class="tr-ar" aria-hidden="true"></span><p class="tr-b"><small>Te vas</small>Entiendes lo que sientes y sabes volver a la calma.</p></li><li class="tr rv d3"><span class="tr-k">Tu voz interior</span><p class="tr-a"><small>Llegas</small>Te hablas con dureza.</p><span class="tr-ar" aria-hidden="true"></span><p class="tr-b"><small>Te vas</small>Te hablas con cariño y con verdad.</p></li><li class="tr rv d1"><span class="tr-k">Límites</span><p class="tr-a"><small>Llegas</small>Dices que sí cuando quieres decir que no.</p><span class="tr-ar" aria-hidden="true"></span><p class="tr-b"><small>Te vas</small>Dices lo que necesitas, con claridad y con amor.</p></li><li class="tr rv d2"><span class="tr-k">Culpa</span><p class="tr-a"><small>Llegas</small>Cargas culpas que no te dejan avanzar.</p><span class="tr-ar" aria-hidden="true"></span><p class="tr-b"><small>Te vas</small>Sueltas lo que no era tuyo y haces las paces contigo.</p></li><li class="tr rv d3"><span class="tr-k">Propósito</span><p class="tr-a"><small>Llegas</small>Sientes que perdiste de vista quién eres.</p><span class="tr-ar" aria-hidden="true"></span><p class="tr-b"><small>Te vas</small>Reconoces tus dones y sales con un plan propio.</p></li></ul>
+    <div class="flips" id="flips">
+      <div class="flip rv" tabindex="0" role="button" aria-label="Energía: ver cómo te vas"><div class="flip-in"><div class="face front"><span class="tk">Energía</span><span class="st">Cómo llegas</span><p>Llegas a casa cansada y sin nada que dar.</p><span class="hint">Gira la tarjeta ↻</span></div><div class="face back"><span class="tk">Energía</span><span class="st">Cómo te vas</span><p>Llegas a casa con energía y un ritual que te recarga.</p><span class="hint">Así te vas ✓</span></div></div></div>
+      <div class="flip rv d1" tabindex="0" role="button" aria-label="Emociones: ver cómo te vas"><div class="flip-in"><div class="face front"><span class="tk">Emociones</span><span class="st">Cómo llegas</span><p>Explotas o te apagas, y después te sientes mal.</p><span class="hint">Gira la tarjeta ↻</span></div><div class="face back"><span class="tk">Emociones</span><span class="st">Cómo te vas</span><p>Entiendes lo que sientes y sabes volver a la calma.</p><span class="hint">Así te vas ✓</span></div></div></div>
+      <div class="flip rv d2" tabindex="0" role="button" aria-label="Tu voz interior: ver cómo te vas"><div class="flip-in"><div class="face front"><span class="tk">Tu voz interior</span><span class="st">Cómo llegas</span><p>Te hablas con dureza.</p><span class="hint">Gira la tarjeta ↻</span></div><div class="face back"><span class="tk">Tu voz interior</span><span class="st">Cómo te vas</span><p>Te hablas con cariño y con verdad.</p><span class="hint">Así te vas ✓</span></div></div></div>
+      <div class="flip rv" tabindex="0" role="button" aria-label="Límites: ver cómo te vas"><div class="flip-in"><div class="face front"><span class="tk">Límites</span><span class="st">Cómo llegas</span><p>Dices que sí cuando quieres decir que no.</p><span class="hint">Gira la tarjeta ↻</span></div><div class="face back"><span class="tk">Límites</span><span class="st">Cómo te vas</span><p>Dices lo que necesitas, con claridad y con amor.</p><span class="hint">Así te vas ✓</span></div></div></div>
+      <div class="flip rv d1" tabindex="0" role="button" aria-label="Culpa: ver cómo te vas"><div class="flip-in"><div class="face front"><span class="tk">Culpa</span><span class="st">Cómo llegas</span><p>Cargas culpas que no te dejan avanzar.</p><span class="hint">Gira la tarjeta ↻</span></div><div class="face back"><span class="tk">Culpa</span><span class="st">Cómo te vas</span><p>Sueltas lo que no era tuyo y haces las paces contigo.</p><span class="hint">Así te vas ✓</span></div></div></div>
+      <div class="flip rv d2" tabindex="0" role="button" aria-label="Propósito: ver cómo te vas"><div class="flip-in"><div class="face front"><span class="tk">Propósito</span><span class="st">Cómo llegas</span><p>Sientes que perdiste de vista quién eres.</p><span class="hint">Gira la tarjeta ↻</span></div><div class="face back"><span class="tk">Propósito</span><span class="st">Cómo te vas</span><p>Reconoces tus dones y sales con un plan propio.</p><span class="hint">Así te vas ✓</span></div></div></div>
     </div>
-    <p class="tr-note rv">Lo ves con tus propios ojos: tu Rueda de la Vida del inicio, al lado de la del cierre.</p>
-    <div class="cta-row rv"><a class="btn btn-gold" href="#empezar">Quiero conocer Evolución <span class="arrow">→</span></a><a class="btn btn-soft" href="inscripcion.html">Inscribirme</a><a class="alt-mail" href="mailto:info@mindfulbymonica.com?subject=Quiero%20conocer%20Evoluci%C3%B3n&amp;body=Hola%20M%C3%B3nica%2C%20quiero%20conocer%20Evoluci%C3%B3n%20y%20agendar%20mi%20llamada%20gratuita%20de%2020%20minutos.%0A%0AMi%20nombre%3A%0AMi%20WhatsApp%3A%0A">o envíame un email →</a></div>
+
+    <div class="wheel rv" id="rueda">
+      <div>
+        <span class="kicker">Tu Rueda de la Vida</span>
+        <h3>Una foto de tu vida, <em>al llegar y al irte</em></h3>
+        <p>Es una herramienta sencilla con 10 áreas de tu vida. Al empezar calificas cada una del 1 al 10 y coloreas tu rueda. La vuelves a colorear al final y ves con tus propios ojos lo que cambió.</p>
+        <div class="seg" role="group" aria-label="Ver la rueda"><button type="button" class="on" data-k="a">Al llegar</button><button type="button" data-k="b">Al irte</button></div>
+        <div class="w-avg"><div>Promedio<b id="wAvg">4.0</b></div><div>Área más baja<b class="sm" id="wLow">Descanso</b></div></div>
+        <span class="w-note">Ejemplo de una participante. Cada rueda es única.</span>
+      </div>
+      <svg class="w-svg" id="wSvg" viewBox="0 0 360 360" role="img" aria-label="Rueda de la Vida con 10 áreas"></svg>
+    </div>
+
+    <div class="cta-one rv"><a class="btn btn-gold" href="#empezar">Quiero conocer Evolución <span class="arrow">→</span></a></div>
   </div>
 </section>
 
-<!-- 3. LAS 8 SEMANAS -->
+<!-- LAS 8 SEMANAS -->
 <section class="weeks" id="semanas">
   <div class="wrap">
     <div class="center">
       <span class="kicker rv">Cómo funciona</span>
-      <h2 class="rv d1">8 semanas, <em>3 etapas</em></h2>
-      <p class="lead rv d2">Un encuentro contigo cada semana y prácticas cortas que caben en tu día. Toca cada semana para ver lo que vivimos juntas.</p>
+      <h2 class="rv d1">8 semanas, <em>un solo camino</em></h2>
+      <p class="lead rv d2">Cada semana prepara la siguiente: primero vuelves a ti, después sanas y te fortaleces, y al final floreces con propósito. Toca una semana para ver lo que vivimos juntas.</p>
     </div>
-
-    <div class="stage ph1">
-      <div class="st-head rv"><span class="st-n" aria-hidden="true">01</span><small>Etapa 1</small><h3>Volver a mí</h3><p>Te escuchas, entiendes lo que sientes y recuperas tu energía.</p><span class="wks">Semanas 1 a 3</span></div>
-      <div class="st-cards">
-        <button class="wk rv" type="button" data-w="0"><div class="wk-ph"><img src="assets/evolucion-01-conocerme-y-escucharme.webp" width="768" height="512" alt="Mujer que se toma una pausa para escribir en su cuaderno." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 1</small><h4>Conocerme y escucharme</h4><p>Miras con calma dónde estás y qué quieres sentir.</p><span class="more">Ver la semana →</span></div></button>
-        <button class="wk rv d1" type="button" data-w="1"><div class="wk-ph"><img src="assets/evolucion-02-reconocer-mis-emociones.webp" width="768" height="512" alt="Mujer que respira con los ojos cerrados y una mano sobre el pecho." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 2</small><h4>Reconocer mis emociones</h4><p>Le pones nombre a lo que sientes y aprendes a calmarte.</p><span class="more">Ver la semana →</span></div></button>
-        <button class="wk rv d2" type="button" data-w="2"><div class="wk-ph"><img src="assets/evolucion-03-cuidar-mi-energia.webp" width="768" height="512" alt="Mujer junto a la ventana de su casa, con un vaso de agua, después de dejar su bolso." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 3</small><h4>Cuidar mi energía</h4><p>Creas tu ritual para llegar a casa con energía.</p><span class="more">Ver la semana →</span></div></button>
+    <div class="path">
+      <div class="stage ph1">
+        <div class="st-head rv"><span class="st-n">01</span><small>Etapa 1 · Semanas 1 a 3</small><h3>Volver a mí</h3><p>Te escuchas, entiendes lo que sientes y recuperas tu energía.</p></div>
+        <div class="st-cards">
+          <button class="wk rv" type="button" data-w="0"><div class="wk-ph"><img src="assets/evolucion-01-conocerme-y-escucharme.webp" width="768" height="512" alt="Mujer que se toma una pausa para escribir en su cuaderno." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 1</small><h4>Conocerme y escucharme</h4><p>Miras con calma dónde estás y qué quieres sentir.</p><span class="more">Ver la semana →</span></div></button>
+          <button class="wk rv d1" type="button" data-w="1"><div class="wk-ph"><img src="assets/evolucion-02-reconocer-mis-emociones.webp" width="768" height="512" alt="Mujer que respira con los ojos cerrados y una mano sobre el pecho." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 2</small><h4>Reconocer mis emociones</h4><p>Le pones nombre a lo que sientes y aprendes a calmarte.</p><span class="more">Ver la semana →</span></div></button>
+          <button class="wk rv d2" type="button" data-w="2"><div class="wk-ph"><img src="assets/evolucion-03-cuidar-mi-energia.webp" width="768" height="512" alt="Mujer junto a la ventana de su casa, con un vaso de agua, después de dejar su bolso." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 3</small><h4>Cuidar mi energía</h4><p>Creas tu ritual para llegar a casa con energía.</p><span class="more">Ver la semana →</span></div></button>
+        </div>
+      </div>
+      <div class="stage ph2">
+        <div class="st-head rv"><span class="st-n">02</span><small>Etapa 2 · Semanas 4 a 6</small><h3>Sanar y fortalecer</h3><p>Te hablas con cariño, pones límites con amor y sueltas la culpa.</p></div>
+        <div class="st-cards">
+          <button class="wk rv" type="button" data-w="3"><div class="wk-ph"><img src="assets/evolucion-04-pensamientos-que-me-sostienen.webp" width="768" height="512" alt="Mujer que escribe en una tarjeta bajo la luz de una lámpara." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 4</small><h4>Pensamientos que me sostienen</h4><p>Cambias la voz que te juzga por una que te cuida.</p><span class="more">Ver la semana →</span></div></button>
+          <button class="wk rv d1" type="button" data-w="4"><div class="wk-ph"><img src="assets/evolucion-05-poner-limites.webp" width="768" height="512" alt="Mujer que conversa con otra persona y se expresa con un gesto tranquilo." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 5</small><h4>Escuchar, expresar y poner límites</h4><p>Dices lo que necesitas sin herir y sin callarte.</p><span class="more">Ver la semana →</span></div></button>
+          <button class="wk rv d2" type="button" data-w="5"><div class="wk-ph"><img src="assets/evolucion-06-soltar-la-culpa.webp" width="768" height="512" alt="Mujer que dobla una carta junto a una ventana en un día de lluvia." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 6</small><h4>Soltar la culpa y sanar</h4><p>Sueltas lo que no era tuyo y haces las paces contigo.</p><span class="more">Ver la semana →</span></div></button>
+        </div>
+      </div>
+      <div class="stage ph3">
+        <div class="st-head rv"><span class="st-n">03</span><small>Etapa 3 · Semanas 7 y 8</small><h3>Florecer con propósito</h3><p>Reconoces tus dones y sales con tu propio plan.</p></div>
+        <div class="st-cards">
+          <button class="wk rv" type="button" data-w="6"><div class="wk-ph"><img src="assets/evolucion-07-mis-dones-y-talentos.webp" width="768" height="512" alt="Mujer que sonríe mientras comparte su cuaderno con una amiga en una terraza." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 7</small><h4>Mis dones y talentos</h4><p>Reconoces lo que haces bien y lo que te hace sentir viva.</p><span class="more">Ver la semana →</span></div></button>
+          <button class="wk rv d1" type="button" data-w="7"><div class="wk-ph"><img src="assets/evolucion-08-mi-proposito-y-mi-plan.webp" width="768" height="512" alt="Mujer que mira hacia la cámara junto a su plan abierto y una carta sellada." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 8</small><h4>Mi propósito y mi plan</h4><p>Sales con tu frase de propósito y tu plan para seguir.</p><span class="more">Ver la semana →</span></div></button>
+          <div class="wk close-tile rv d2"><small>Al cerrar</small><h4>Honro mi evolución</h4><p>Una carta a tu yo de dentro de un año y tu certificado, para celebrar todo el camino.</p></div>
+        </div>
       </div>
     </div>
-
-    <div class="stage ph2">
-      <div class="st-head rv"><span class="st-n" aria-hidden="true">02</span><small>Etapa 2</small><h3>Sanar y fortalecer</h3><p>Te hablas con cariño, pones límites con amor y sueltas la culpa.</p><span class="wks">Semanas 4 a 6</span></div>
-      <div class="st-cards">
-        <button class="wk rv" type="button" data-w="3"><div class="wk-ph"><img src="assets/evolucion-04-pensamientos-que-me-sostienen.webp" width="768" height="512" alt="Mujer que escribe en una tarjeta bajo la luz de una lámpara." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 4</small><h4>Pensamientos que me sostienen</h4><p>Cambias la voz que te juzga por una que te cuida.</p><span class="more">Ver la semana →</span></div></button>
-        <button class="wk rv d1" type="button" data-w="4"><div class="wk-ph"><img src="assets/evolucion-05-poner-limites.webp" width="768" height="512" alt="Mujer que conversa con otra persona y se expresa con un gesto tranquilo." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 5</small><h4>Escuchar, expresar y poner límites</h4><p>Dices lo que necesitas sin herir y sin callarte.</p><span class="more">Ver la semana →</span></div></button>
-        <button class="wk rv d2" type="button" data-w="5"><div class="wk-ph"><img src="assets/evolucion-06-soltar-la-culpa.webp" width="768" height="512" alt="Mujer que dobla una carta junto a una ventana en un día de lluvia." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 6</small><h4>Soltar la culpa y sanar</h4><p>Sueltas lo que no era tuyo y haces las paces contigo.</p><span class="more">Ver la semana →</span></div></button>
-      </div>
-    </div>
-
-    <div class="stage ph3">
-      <div class="st-head rv"><span class="st-n" aria-hidden="true">03</span><small>Etapa 3</small><h3>Florecer con propósito</h3><p>Reconoces tus dones y sales con tu propio plan.</p><span class="wks">Semanas 7 y 8</span></div>
-      <div class="st-cards">
-        <button class="wk rv" type="button" data-w="6"><div class="wk-ph"><img src="assets/evolucion-07-mis-dones-y-talentos.webp" width="768" height="512" alt="Mujer que sonríe mientras comparte su cuaderno con una amiga en una terraza." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 7</small><h4>Mis dones y talentos</h4><p>Reconoces lo que haces bien y lo que te hace sentir viva.</p><span class="more">Ver la semana →</span></div></button>
-        <button class="wk rv d1" type="button" data-w="7"><div class="wk-ph"><img src="assets/evolucion-08-mi-proposito-y-mi-plan.webp" width="768" height="512" alt="Mujer que mira hacia la cámara junto a su plan abierto y una carta sellada." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 8</small><h4>Mi propósito y mi plan</h4><p>Sales con tu frase de propósito y tu plan para seguir.</p><span class="more">Ver la semana →</span></div></button>
-        <div class="wk close-tile rv d2"><small>Al cerrar</small><h4>Honro mi evolución</h4><p>Una carta a tu yo de dentro de un año y tu certificado, para celebrar todo lo que caminaste.</p></div>
-      </div>
-    </div>
-
-    <div class="cta-row weeks-cta rv"><a class="btn btn-plum" href="#empezar">Quiero empezar mi semana 1 <span class="arrow">→</span></a><a class="btn btn-soft" href="inscripcion.html">Inscribirme</a><a class="alt-mail" href="mailto:info@mindfulbymonica.com?subject=Quiero%20empezar%20Evoluci%C3%B3n&amp;body=Hola%20M%C3%B3nica%2C%20quiero%20empezar%20mi%20semana%201%20de%20Evoluci%C3%B3n.%0A%0AMi%20nombre%3A%0AMi%20WhatsApp%3A%0A">o envíame un email →</a></div>
   </div>
 </section>
 
 <dialog class="dlg" id="dlg" aria-labelledby="dlgT">
   <div class="dlg-in">
-    <figure class="dlg-ph"><img id="dlgImg" src="" alt="" width="768" height="512"></figure>
+    <figure class="dlg-ph"><img id="dlgImg" src="assets/evolucion-01-conocerme-y-escucharme.webp" alt="" width="768" height="512"></figure>
     <div class="dlg-tx">
       <small id="dlgS"></small>
       <h3 id="dlgT"></h3>
@@ -558,26 +488,17 @@ footer{padding:48px 0 30px;font-size:.9rem}
         <div><dt>Durante la semana · 5 a 15 min</dt><dd id="dlgP"></dd></div>
         <div><dt>Te llevas</dt><dd class="take" id="dlgK"></dd></div>
       </dl>
-      <a class="btn btn-plum dlg-cta" href="#empezar" id="dlgGo">Quiero vivir esta semana <span class="arrow">→</span></a><a class="alt-mail dlg-mail" id="dlgMail" href="mailto:info@mindfulbymonica.com">o envíame un email →</a>
-      <div class="dlg-nav"><button type="button" id="dlgPrev">← Anterior</button><button type="button" id="dlgNext">Siguiente →</button></div>
+      <p class="dlg-link" id="dlgL"></p>
+      <div class="dlg-nav"><button type="button" id="dlgPrev">← Semana anterior</button><button type="button" id="dlgNext">Semana siguiente →</button></div>
     </div>
   </div>
   <button class="dlg-x" type="button" id="dlgX" aria-label="Cerrar">×</button>
 </dialog>
 
-<!-- 5. CON MÓNICA -->
-<section class="monica" id="monica">
+<!-- TESTIMONIOS -->
+<section class="voices-s" id="testimonios">
   <div class="wrap">
-    <div class="mo-grid">
-      <figure class="mo-ph rv"><img src="assets/monica-retrato.webp" width="875" height="925" alt="Mónica Villalba, fundadora de Mindful Wellness" loading="lazy" decoding="async"></figure>
-      <div class="mo-tx">
-        <span class="kicker rv">Tu mentora</span>
-        <h2 class="rv d1">Camino a tu lado, <em>sin juicio</em></h2>
-        <p class="rv d2">Soy Mónica Villalba, Health &amp; Wellness Coach certificada, con más de 25 años acompañando a mujeres y comunidades. Sé lo que es empezar de nuevo en otro país y en otro idioma. Por eso acompaño con calidez, con método y con mucho respeto por tu historia.</p>
-        <p class="mo-quote rv d2">“La felicidad está al alcance de tus manos. La felicidad depende de ti.”</p>
-        <div class="creds rv d3"><span>Health &amp; Wellness Coach certificada</span><span>25+ años acompañando</span><span>Fundadora de Mindful Wellness</span><span>Español · English</span></div>
-      </div>
-    </div>
+    <div class="center"><span class="kicker rv">Testimonios</span></div>
     <div class="voices">
       <blockquote class="vq rv"><p>“Aprendí a enfocar mis habilidades en lo que realmente quiero. Fue un dinero y un tiempo muy bien invertidos.”</p><cite>Carolina<span>Programa Evolución · 2026</span></cite></blockquote>
       <blockquote class="vq rv d1"><p>“Te hace sentir bienvenida y escuchada sin juzgarte. Puede leer más allá de las palabras y llegar a la raíz.”</p><cite>Lynda Lawrence<span>Cofundadora, Yoga Share</span></cite></blockquote>
@@ -586,26 +507,40 @@ footer{padding:48px 0 30px;font-size:.9rem}
   </div>
 </section>
 
-<!-- 6. QUÉ INCLUYE -->
+<!-- QUÉ INCLUYE + INSCRIPCIÓN -->
 <section class="incl" id="incluye">
   <div class="wrap">
     <span class="kicker rv">Qué incluye</span>
     <h2 class="rv d1">Todo para que <em>no camines sola</em></h2>
     <div class="in-grid">
-      <ul class="in-list rv">
-        <li><b>8 encuentros individuales</b>De 60 minutos, uno por semana, solo tú y yo.</li>
-        <li><b>Virtual o presencial</b>Desde tu casa o en El Jardín, en Wallington NJ, como prefieras.</li>
-        <li><b>Tu cuaderno Evolución</b>Para escribir a mano, capítulo a capítulo.</li>
-        <li><b>Un mensaje a mitad de semana</b>Para que no sueltes el hilo.</li>
-        <li><b>Tu Rueda de la Vida</b>Al inicio, en la semana 7 y al cierre, para ver tu avance.</li>
-        <li><b>Tu plan y tu certificado</b>Tu plan para seguir cuidándote y “Honro mi evolución”.</li>
+      <ul class="in-list rv" id="inList">
+        <li><span class="ix">01</span><b>8 encuentros individuales</b>De 60 minutos, uno por semana, solo tú y yo.</li>
+        <li><span class="ix">02</span><b>Virtual o presencial</b>Desde tu casa o en El Jardín, en Wallington NJ, como prefieras.</li>
+        <li><span class="ix">03</span><b>Tu cuaderno Evolución</b>Para escribir a mano, capítulo a capítulo.</li>
+        <li><span class="ix">04</span><b>Un mensaje a mitad de semana</b>Para que no sueltes el hilo.</li>
+        <li><span class="ix">05</span><b>Tu Rueda de la Vida</b>Al llegar y al irte, para ver tu avance.</li>
+        <li><span class="ix">06</span><b>Tu plan y tu certificado</b>Tu plan para seguir cuidándote y “Honro mi evolución”.</li>
       </ul>
-      <a class="pay-on pay-link rv d1" href="inscripcion.html"><span class="pq">¿Ya decidiste?</span><span class="pl">Llena tu cupón de inscripción →</span><small>Después eliges cómo pagar: tarjeta o Zelle</small></a>
+      <details class="ins rv d1" id="inscribirme">
+        <summary><span class="pq">¿Ya decidiste?</span><span class="pl">Ver la inversión e inscribirme</span></summary>
+        <div class="ins-b">
+          <div class="amt"><sup>$</sup><span class="js-precio">600</span></div>
+          <div class="per">Programa completo · equivale a <span class="js-semana">$75</span> por semana</div>
+          <div class="cuo-seg" id="cuoSeg"><button type="button" class="on" data-v="completo">Pago completo</button><button type="button" data-v="cuotas" id="cuoBtn">Cuotas</button></div>
+          <a class="btn btn-gold" id="btnCard" href="#" target="_blank" rel="noopener">Pagar con tarjeta <span class="arrow">→</span></a>
+          <div class="zel">
+            <b>O paga por Zelle</b>
+            <div class="zel-r"><img src="assets/zelle-qr.jpg" alt="Código QR de Zelle de Mindful Wellness &amp; Coaching LLC" width="86" height="86" loading="lazy">
+              <p>Envía <strong class="js-monto">$600</strong> a <strong class="js-zn">Mindful Wellness &amp; Coaching LLC</strong> al <strong class="js-zt">201-679-9969</strong>.</p></div>
+            <a class="btn btn-soft" id="btnZelle" href="#" target="_blank" rel="noopener">Ya pagué por Zelle · Avisarle</a>
+          </div>
+        </div>
+      </details>
     </div>
   </div>
 </section>
 
-<!-- 7. PREGUNTAS -->
+<!-- PREGUNTAS -->
 <section class="faq" id="preguntas">
   <div class="wrap faq-grid">
     <div>
@@ -614,7 +549,7 @@ footer{padding:48px 0 30px;font-size:.9rem}
       <p class="lead rv d2">¿Otra duda? Escríbeme por <a href="https://wa.me/12016799969" target="_blank" rel="noopener">WhatsApp</a> y te respondo personalmente.</p>
     </div>
     <div class="rv d1">
-      <details><summary>¿Cómo sé si Evolución es para mí?</summary><p>Para eso es la llamada gratuita de 20 minutos. Me cuentas cómo estás y qué quieres sentir, y te digo con honestidad si este programa te sirve.</p></details>
+      <details><summary>¿Cómo sé si Evolución es para mí?</summary><p>Para eso es la llamada gratuita de 20 minutos. Me cuentas cómo estás y qué quieres trabajar, y te digo con honestidad si este programa te sirve.</p></details>
       <details><summary>¿Cuánto tiempo necesito a la semana?</summary><p>Un encuentro de 60 minutos y prácticas cortas de 5 a 15 minutos que caben en tu día.</p></details>
       <details><summary>¿Es virtual o presencial?</summary><p>Como prefieras. Los encuentros pueden ser virtuales o presenciales en El Jardín, en Wallington NJ, y puedes combinar los dos.</p></details>
       <details><summary>¿Es terapia?</summary><p>No. Evolución es mentoría y coaching: miramos hacia adelante y construimos. Si en el camino aparece algo que necesita atención terapéutica, te ayudo a encontrar el apoyo adecuado.</p></details>
@@ -624,43 +559,43 @@ footer{padding:48px 0 30px;font-size:.9rem}
   </div>
 </section>
 
-<!-- 8. EMPEZAR -->
+<!-- EMPEZAR -->
 <section class="final dark" id="empezar">
   <div class="wrap fi-grid">
     <div>
       <span class="kicker rv">Tu siguiente paso</span>
       <h2 class="rv d1">Tu evolución empieza <em>con una conversación</em></h2>
       <ol class="steps rv d2">
-        <li><b>1</b><span><strong>Llamada gratuita de 20 minutos</strong>Me cuentas cómo estás y qué quieres sentir.</span></li>
-        <li><b>2</b><span><strong>Vemos si Evolución es para ti</strong>Si lo es, te explico todo y reservas tu lugar.</span></li>
-        <li><b>3</b><span><strong>Empiezas tu semana 1</strong>Virtual o presencial, como prefieras.</span></li>
+        <li><b>1</b><span><strong>Llamada gratuita de 20 minutos</strong>Me cuentas cómo estás y qué quieres trabajar.</span></li>
+        <li><b>2</b><span><strong>Vemos si Evolución es para ti</strong>Si lo es, te explico todo y te inscribes.</span></li>
+        <li><b>3</b><span><strong>Empezamos tu camino</strong>Virtual o presencial, como prefieras.</span></li>
       </ol>
-      <span class="season rv d3">Nueva temporada · enero 2027 · cupos limitados</span>
     </div>
     <form class="apply rv d1" id="apply" novalidate>
       <h3>Reserva tu llamada gratuita</h3>
-      <p>Te escribo yo misma por WhatsApp para elegir el día y la hora.</p>
+      <p>Te respondo yo misma para elegir el día y la hora.</p>
       <label for="fName">Tu nombre</label>
       <input id="fName" name="nombre" autocomplete="given-name" placeholder="¿Cómo te llamas?">
-      <span class="lbl" id="fCareL">¿Qué quieres cuidar primero?</span>
-      <div class="opts" role="radiogroup" aria-labelledby="fCareL" id="care">
-        <button type="button" class="opt" role="radio" aria-checked="true" data-v="mi calma">Mi calma</button>
-        <button type="button" class="opt" role="radio" aria-checked="false" data-v="mi energía">Mi energía</button>
-        <button type="button" class="opt" role="radio" aria-checked="false" data-v="mis límites">Mis límites</button>
-        <button type="button" class="opt" role="radio" aria-checked="false" data-v="mi propósito">Mi propósito</button>
+      <span class="lbl" id="focL">¿Qué quieres trabajar en Evolución?</span>
+      <div class="focus" role="radiogroup" aria-labelledby="focL" id="focus">
+        <button type="button" class="fc" role="radio" aria-checked="true" data-v="mi bienestar emocional">
+          <span class="fc-h"><i></i><span><b>Mi bienestar emocional</b><em>Cuidarme a mí para vincularme mejor con otros</em></span></span>
+          <ul><li>Reconocerte y escucharte</li><li>Cuidar tus emociones</li><li>Mejorar tu comunicación con los demás</li><li>Recordar que tu voz importa</li></ul>
+        </button>
+        <button type="button" class="fc" role="radio" aria-checked="false" data-v="mi desarrollo personal y mi negocio">
+          <span class="fc-h"><i></i><span><b>Mi desarrollo personal y mi negocio</b><em>Avanzar conmigo misma y con mi idea</em></span></span>
+          <ul><li>Manejar tus emociones</li><li>Salir del estancamiento</li><li>Identificar lo que frena tu idea de negocio</li><li>Seguir adelante contigo misma</li></ul>
+        </button>
       </div>
-      <span class="lbl" id="fWhenL">¿Cuándo te gustaría empezar?</span>
-      <div class="opts" role="radiogroup" aria-labelledby="fWhenL" id="when">
+      <span class="lbl" id="whenL">¿Cuándo te gustaría empezar?</span>
+      <div class="opts" role="radiogroup" aria-labelledby="whenL" id="when">
         <button type="button" class="opt" role="radio" aria-checked="true" data-v="lo antes posible">Lo antes posible</button>
-        <button type="button" class="opt" role="radio" aria-checked="false" data-v="en enero 2027">En enero 2027</button>
+        <button type="button" class="opt" role="radio" aria-checked="false" data-v="en las próximas semanas">En unas semanas</button>
       </div>
-      <span class="lbl">Envíame tu mensaje</span>
       <div class="send">
-        <a class="btn btn-wa" id="sendWa" href="https://wa.me/12016799969?text=Hola%20M%C3%B3nica.%20Quiero%20mi%20llamada%20gratuita%20de%20Evoluci%C3%B3n." target="_blank" rel="noopener">Por WhatsApp</a>
-        <a class="btn btn-soft" id="sendMail" href="mailto:info@mindfulbymonica.com?subject=Quiero%20conocer%20Evoluci%C3%B3n&amp;body=Hola%20M%C3%B3nica%2C%20quiero%20conocer%20Evoluci%C3%B3n%20y%20agendar%20mi%20llamada%20gratuita%20de%2020%20minutos.%0A%0AMi%20nombre%3A%0AMi%20WhatsApp%3A%0A">Por email</a>
+        <a class="btn btn-plum" id="sendWa" href="https://wa.me/12016799969" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+        <a class="btn btn-soft" id="sendMail" href="mailto:info@mindfulbymonica.com">Enviar por email</a>
       </div>
-      <small>Sin compromiso · Tu mensaje sale listo, solo lo envías · WhatsApp 201-679-9969 · info@mindfulbymonica.com</small>
-      <a class="btn btn-gold apply-ins" href="inscripcion.html">Ya decidí · Inscribirme <span class="arrow">→</span></a>
     </form>
   </div>
 </section>
@@ -669,84 +604,156 @@ footer{padding:48px 0 30px;font-size:.9rem}
   <div class="wrap">
     <div class="f-grid">
       <div class="f-brand"><img src="assets/logo-claro.png" alt="Mindful Wellness" width="125" height="52" loading="lazy"><small>La felicidad está al alcance de tus manos.<br>La felicidad depende de ti.</small></div>
-      <div class="f-links">
-        <a href="https://wa.me/12016799969" target="_blank" rel="noopener">WhatsApp 201-679-9969</a>
-        <a href="mailto:info@mindfulbymonica.com">info@mindfulbymonica.com</a>
-        <a href="https://instagram.com/mindfulwellnessnyc" target="_blank" rel="noopener">@mindfulwellnessnyc</a>
-        <a href="https://www.mindfulbymonica.com/">mindfulbymonica.com</a>
+      <ul class="f-contact">
+        <li><a href="https://wa.me/12016799969" target="_blank" rel="noopener"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z" fill="currentColor"/></svg></span><span><em>WhatsApp</em>201-679-9969</span></a></li>
+        <li><a href="mailto:info@mindfulbymonica.com"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><em>Email</em>info@mindfulbymonica.com</span></a></li>
+        <li><span class="nolink"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></span><span><em>El Jardín</em>Wallington, New Jersey</span></span></li>
+      </ul>
+      <div class="f-soc-w">
+        <span class="f-lbl">Sígueme</span>
+        <div class="f-soc">
+          <a class="s-ig" href="https://www.instagram.com/mindfulwellnessnyc" target="_blank" rel="noopener" aria-label="Instagram @mindfulwellnessnyc"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a>
+          <a class="s-fb" href="https://www.facebook.com/mindfulwellnessnyc" target="_blank" rel="noopener" aria-label="Facebook Mindful Wellness"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z" fill="currentColor"/></svg></a>
+          <a class="s-yt" href="https://www.youtube.com/@mindfulwellnessnyc" target="_blank" rel="noopener" aria-label="YouTube Mindful Wellness"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.5 2.5 0 0 0-1.8 1.8A26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z" fill="currentColor"/></svg></a>
+          <a class="s-in" href="https://www.linkedin.com/in/monica-villalba-navarrete-6a691b116" target="_blank" rel="noopener" aria-label="LinkedIn de Mónica Villalba"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.9 8.8H3.7V20h3.2zM5.3 3.8a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8zM20.3 13.6c0-3-1.6-5-4.4-5a3.8 3.8 0 0 0-3.4 1.9V8.8H9.4V20h3.2v-5.6c0-1.5.3-2.9 2.1-2.9s1.9 1.7 1.9 3V20h3.2z" fill="currentColor"/></svg></a>
+          <a class="s-wa" href="https://wa.me/12016799969" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z" fill="currentColor"/></svg></a>
+        </div>
+        <a class="f-web" href="https://www.mindfulbymonica.com/">mindfulbymonica.com →</a>
       </div>
     </div>
     <div class="f-copy">© 2026 Mindful Wellness &amp; Coaching LLC · Wallington, NJ</div>
   </div>
 </footer>
 
-<div class="mbar" id="mbar"><a class="btn btn-plum" href="#empezar">Llamada gratuita</a><a class="btn btn-gold" href="inscripcion.html">Inscribirme</a></div>
+<div class="mbar" id="mbar"><a class="btn btn-plum" href="#empezar">Llamada gratuita</a><a class="btn btn-gold js-ins" href="#inscribirme">Inscribirme</a></div>
 
 <script src="config.js"></script>
 <script>
 (function(){
-  var C=window.CONFIG||{}, WA=C.whatsapp||"12016799969";
+  var C=window.CONFIG||{}, WA=C.whatsapp||"12016799969", MAIL="info@mindfulbymonica.com";
   var $=function(s){return document.querySelector(s)}, $$=function(s){return [].slice.call(document.querySelectorAll(s))};
   var money=function(n){return '$'+Number(n).toLocaleString('en-US')};
+  var wa=function(m){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(m)};
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // precio desde config.js (solo visible al pedirlo)
-  var precio=C.precio||600, cu=C.cuotas||{};
+  /* precio e inscripción */
+  var precio=C.precio||600, cu=C.cuotas||{}, plan='completo';
   $$('.js-precio').forEach(function(e){e.textContent=Number(precio).toLocaleString('en-US')});
   $$('.js-semana').forEach(function(e){e.textContent=money(Math.round(precio/8))});
+  if(C.zelle){$$('.js-zn').forEach(function(e){e.textContent=C.zelle.nombre});$$('.js-zt').forEach(function(e){e.textContent=C.zelle.numero})}
   var faq='El programa completo es de '+money(precio)+' por las 8 semanas';
-  if(cu.activo){faq+=', o en '+cu.numero+' cuotas de '+money(cu.monto)}
+  if(cu.activo){faq+=', o en '+cu.numero+' cuotas de '+money(cu.monto);$('#cuoSeg').style.display='grid';$('#cuoBtn').textContent=cu.numero+' cuotas de '+money(cu.monto)}
   $('#faqPrecio').textContent=faq+'. Puedes pagar con tarjeta o por Zelle, y si prefieres lo conversamos primero en tu llamada gratuita.';
-
-  // menú sólido y barra móvil
-  var nav=$('#nav'), mbar=$('#mbar'), fin=$('#empezar');
-  function onScroll(){var y=window.scrollY;nav.classList.toggle('solid',y>40);var r=fin.getBoundingClientRect();mbar.classList.toggle('show',y>window.innerHeight*.8&&r.top>window.innerHeight)}
-  var qa=$$('#qnav a'), qs=qa.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))});
-  function spy(){var y=window.innerHeight*.35,k=-1;qs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<y)k=i});
-    qa.forEach(function(a,i){var on=i===k;if(on!==a.classList.contains('on')){a.classList.toggle('on',on);if(on){var box=$('.qn-in');box.scrollTo({left:a.offsetLeft-box.offsetLeft-20,behavior:'smooth'})}}});
-    nav.classList.toggle('deep',window.scrollY>window.innerHeight*.6)}
-  window.addEventListener('scroll',function(){onScroll();spy()},{passive:true});onScroll();spy();
-
-  // aparecer al bajar
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
-    $$('.rv').forEach(function(el){io.observe(el)});
-  } else {$$('.rv').forEach(function(el){el.classList.add('in')})}
-
-  // detalle de cada semana
-  var W=[
-   ['Etapa 1 · Volver a mí','Conocerme y escucharme','Ya di el paso más importante: decidir cuidarme.','<b>Cómo llego hoy.</b> Miramos con calma cómo estás, qué te pesa y qué te gustaría sentir en ti y en tu hogar. Completas tu Radiografía de Vida y tu Rueda de la Vida.','<b>Tres momentos para mí.</b> Tres pausas de cinco minutos solo para ti, y una línea antes de dormir sobre cómo te sentiste.','Tu punto de partida, tus tres metas y la parte de ti que quieres despertar.',1],
-   ['Etapa 1 · Volver a mí','Reconocer mis emociones','Mis emociones no son mis enemigas. Son mensajeras que me cuentan lo que necesito.','<b>Dónde vive el estrés en mi cuerpo.</b> Descubres dónde guardas la tensión, le pones nombre a lo que sientes y aprendes tu respiración de calma.','<b>Mi diario de emociones.</b> Observas qué pasó, qué sentiste, dónde lo sentiste y qué necesitabas, sin juzgarte.','Una respiración que te devuelve la calma en un minuto y las señales que tu cuerpo te da antes de explotar o apagarte.',0],
-   ['Etapa 1 · Volver a mí','Cuidar mi energía','No puedo dar desde un vaso vacío. Cuidarme también es cuidar a los míos.','<b>Mi batería y mi ritual de llegada.</b> Miras cómo se mueve tu energía en el día y diseñas un ritual de tres a cinco minutos para dejar el trabajo atrás antes de llegar a casa.','<b>Mi menú de autocuidado.</b> Opciones de 5 minutos, 15 minutos y una hora, para elegir una cada día.','Tu ritual de llegada a casa y permiso para recargarte sin culpa.',0],
-   ['Etapa 2 · Sanar y fortalecer','Pensamientos que me sostienen','No puedo controlar cada pensamiento que llega, pero sí elegir cuál riego.','<b>Atrapar, revisar y cambiar.</b> Tomas el pensamiento que más te pesa, lo revisas con preguntas honestas y creas una versión más justa y amable.','<b>Mis tres cosas buenas.</b> Cada noche anotas tres cosas buenas del día y lo que tú hiciste para que pasaran.','Tus tarjetas de pensamientos amables para el espejo, la cartera o la mesa de noche.',0],
-   ['Etapa 2 · Sanar y fortalecer','Escuchar, expresar y poner límites','Poner límites es una forma de amar: me cuida a mí y cuida nuestra relación.','<b>Mis círculos de límites.</b> Aclaras qué necesitas cuidar con cada persona: tu tiempo, tu descanso, tu espacio, tus emociones y tu dinero.','<b>Mi conversación con amor.</b> Preparas esa conversación pendiente con una guía sencilla para hablar en primera persona y escuchar hasta el final.','Frases para ganar tiempo, decir que no sin herir y pedir lo que necesitas.',1],
-   ['Etapa 2 · Sanar y fortalecer','Soltar la culpa y sanar','Me libero de cargar lo que no era mío. Me quedo con el amor y lo aprendido.','<b>Lo que estaba en mis manos.</b> Separas, con honestidad y sin juzgarte, lo que dependía de ti y lo que no, y descubres qué sí puedes hacer hoy.','<b>Carta de mí para mí.</b> Te escribes como le escribirías a alguien que amas, y cierras con una frase de paz para ti.','Más paz contigo misma y una frase propia para soltar la culpa.',0],
-   ['Etapa 3 · Florecer con propósito','Mis dones y talentos','Tengo dones que el mundo necesita. Hoy los reconozco y los honro.','<b>Mi cuaderno de evidencias.</b> Reúnes momentos en los que resolviste, ayudaste o disfrutaste, y reconoces las habilidades que usaste.','<b>Lo que otros ven en mí.</b> Preguntas a dos personas de confianza qué haces bien, y escuchas sin discutir.','Tus tres dones más claros y uno que quieres usar más en tu vida.',0],
-   ['Etapa 3 · Florecer con propósito','Mi propósito y mi plan','Suelto lo que fui, celebro en quién me convertí y avanzo con propósito.','<b>Mi mapa de propósito.</b> Unimos lo que valoras, tus dones y lo que quieres aportar en una frase de propósito escrita por ti, y comparas tu Rueda de la Vida del inicio con la de hoy.','<b>Mi plan para seguir cuidándome.</b> Tu ritual diario, tu señal de alarma, tu límite, tu frase y a quién pedir apoyo, con una revisión a los 30 días.','Tu plan personal, una carta a tu yo de dentro de un año y tu certificado “Honro mi evolución”.',1]
-  ];
-  var cards=$$('.wk[data-w]'), dlg=$('#dlg'), cur=0;
-  function fill(i){
-    cur=i; var w=W[i], im=cards[i].querySelector('img');
-    $('#dlgImg').src=im.getAttribute('src'); $('#dlgImg').alt=im.alt;
-    $('#dlgS').textContent='Semana '+(i+1)+' · '+w[0]; $('#dlgT').textContent=w[1]; $('#dlgQ').textContent=w[2];
-    $('#dlgE').innerHTML=w[3]; $('#dlgP').innerHTML=w[4]; $('#dlgK').textContent=w[5];
-    $('#dlgPrev').disabled=i===0; $('#dlgNext').disabled=i===7;
-    $('#dlgMail').href='mailto:info@mindfulbymonica.com?subject='+encodeURIComponent('Quiero vivir Evolución')+'&body='+encodeURIComponent('Hola Mónica, me interesa Evolución, en especial la semana '+(i+1)+': '+w[1]+'.\n\nMi nombre:\nMi WhatsApp:\n');
+  var planTxt=function(){return plan==='cuotas'?cu.numero+' cuotas de '+money(cu.monto):'pago completo de '+money(precio)};
+  function payRefresh(){
+    var link=(C.stripe||{})[plan];
+    $('#btnCard').href=link||wa('Hola Mónica. Quiero inscribirme en Evolución ('+planTxt()+') y pagar con tarjeta.');
+    $$('.js-monto').forEach(function(e){e.textContent=plan==='cuotas'?money(cu.monto):money(precio)});
+    $('#btnZelle').href=wa('Hola Mónica. Acabo de pagar por Zelle mi inscripción en Evolución ('+planTxt()+').\nMi nombre:\nTe adjunto el comprobante.');
   }
-  cards.forEach(function(c,i){c.addEventListener('click',function(){fill(i);if(dlg.showModal){dlg.showModal()}else{dlg.setAttribute('open','')}})});
-  $('#dlgX').addEventListener('click',function(){dlg.close()});
-  $('#dlgPrev').addEventListener('click',function(){if(cur>0)fill(cur-1)});
-  $('#dlgNext').addEventListener('click',function(){if(cur<7)fill(cur+1)});
-  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
-  $('#dlgGo').addEventListener('click',function(){dlg.close()});
+  $$('#cuoSeg button').forEach(function(b){b.addEventListener('click',function(){$$('#cuoSeg button').forEach(function(x){x.classList.toggle('on',x===b)});plan=b.dataset.v;payRefresh()})});
+  payRefresh();
+  function openIns(){$('#inscribirme').open=true}
+  $$('.js-ins').forEach(function(a){a.addEventListener('click',openIns)});
+  if(location.hash==='#inscribirme')openIns();
 
-  // formulario → enlaces de WhatsApp y email siempre listos
-  function radio(id){var os=$$('#'+id+' .opt'),v=os[0].dataset.v;os.forEach(function(o){o.addEventListener('click',function(){os.forEach(function(x){x.setAttribute('aria-checked',String(x===o))});v=o.dataset.v;upd()})});return function(){return v}}
-  var care=radio('care'), when=radio('when');
-  function msgTxt(){var n=($('#fName').value||'').trim();return 'Hola Mónica'+(n?', soy '+n:'')+'. Quiero mi llamada gratuita de Evolución. Me gustaría cuidar primero '+care()+' y empezar '+when()+'.'}
-  function upd(){var m=msgTxt();
-    $('#sendWa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(m);
-    $('#sendMail').href='mailto:info@mindfulbymonica.com?subject='+encodeURIComponent('Quiero conocer Evolución')+'&body='+encodeURIComponent(m+'\n\nMi WhatsApp: ')}
-  $('#fName').addEventListener('input',upd); upd();
+  /* menú, temas y barra móvil */
+  var nav=$('#nav'), mbar=$('#mbar');
+  var qa=$$('#qnav a'), qs=qa.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))});
+  function inView(el){var r=el.getBoundingClientRect();return r.top<innerHeight*.9&&r.bottom>innerHeight*.1}
+  function onScroll(){
+    var y=scrollY;nav.classList.toggle('solid',y>30);nav.classList.toggle('deep',y>innerHeight*.6);
+    mbar.classList.toggle('show',y>innerHeight*.8&&!inView($('#incluye'))&&!inView($('#empezar')));
+    var lim=innerHeight*.35,k=-1;qs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<lim)k=i});
+    qa.forEach(function(a,i){var on=i===k;if(on!==a.classList.contains('on')){a.classList.toggle('on',on);if(on){var box=$('.qn-in');box.scrollTo({left:a.offsetLeft-box.offsetLeft-20,behavior:'smooth'})}}});
+  }
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  /* aparecer */
+  var hasIO='IntersectionObserver' in window;
+  var io=hasIO?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'}):null;
+  $$('.rv').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+  function whenSeen(el,fn){if(!hasIO){fn();return}var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){o.disconnect();fn()}})},{threshold:.3});o.observe(el)}
+
+  /* tarjetas que giran */
+  var flips=$$('.flip'), touched=false, timer=null;
+  flips.forEach(function(f){
+    function t(){touched=true;clearTimeout(timer);f.classList.toggle('on')}
+    f.addEventListener('click',t);
+    f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}});
+  });
+  function wave(on,i){if(touched)return;if(i>=flips.length){timer=setTimeout(function(){wave(!on,0)},on?4200:2600);return}
+    flips[i].classList.toggle('on',on);timer=setTimeout(function(){wave(on,i+1)},380)}
+  if(!reduce)whenSeen($('#flips'),function(){timer=setTimeout(function(){wave(true,0)},900)});
+
+  /* Rueda de la Vida */
+  var AR=['Salud','Emociones','Yo misma','Familia','Amistades','Trabajo','Recursos','Descanso','Crecimiento','Propósito'];
+  var VA=[5,3,3,6,4,5,5,2,4,3], VB=[7,8,8,8,7,7,6,7,8,9];
+  var COL=['#b256a7','#c76bbd','#8e3f8a','#C9A45C','#d9b66e','#a8843b','#75d375','#5fbf66','#3f9b45','#d9a3d2'];
+  var svg=$('#wSvg'), NS='http://www.w3.org/2000/svg', cx=180, cy=180, R=118, cur=VA.slice(), wedges=[];
+  function el(n,a){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);svg.appendChild(e);return e}
+  for(var g=2;g<=10;g+=2)el('circle',{cx:cx,cy:cy,r:R*g/10,'class':'grid'});
+  function pt(r,a){return [cx+r*Math.cos(a),cy+r*Math.sin(a)]}
+  AR.forEach(function(n,i){
+    var a0=-Math.PI/2+i*2*Math.PI/10, am=a0+Math.PI/10;
+    wedges.push(el('path',{'class':'wedge',fill:COL[i],'fill-opacity':.82}));
+    var p=pt(R+8,a0);el('line',{x1:cx,y1:cy,x2:p[0],y2:p[1],stroke:'#eadcea'});
+    var t=pt(R+24,am), c=Math.cos(am);
+    var tx=el('text',{x:t[0].toFixed(1),y:(t[1]+4).toFixed(1),'text-anchor':Math.abs(c)<.3?'middle':(c>0?'start':'end')});tx.textContent=n;
+  });
+  function draw(v){wedges.forEach(function(w,i){var a0=-Math.PI/2+i*2*Math.PI/10+.015,a1=a0+2*Math.PI/10-.03,r=Math.max(.5,R*v[i]/10),p0=pt(r,a0),p1=pt(r,a1);
+    w.setAttribute('d','M'+cx+' '+cy+'L'+p0[0].toFixed(1)+' '+p0[1].toFixed(1)+'A'+r.toFixed(1)+' '+r.toFixed(1)+' 0 0 1 '+p1[0].toFixed(1)+' '+p1[1].toFixed(1)+'Z')})}
+  function stats(v){var s=0,lo=0;v.forEach(function(x,i){s+=x;if(x<v[lo])lo=i});$('#wAvg').textContent=(s/v.length).toFixed(1);$('#wLow').textContent=AR[lo]}
+  draw(cur);stats(VA);
+  var anim=null, wTouched=false, wTimer=null, side='a';
+  function go(to){side=to;var target=to==='a'?VA:VB, from=cur.slice(), t0=null;cancelAnimationFrame(anim);
+    $$('.seg button').forEach(function(b){b.classList.toggle('on',b.dataset.k===to)});stats(target);
+    if(reduce){cur=target.slice();draw(cur);return}
+    function step(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/1100),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
+      cur=from.map(function(f,i){return f+(target[i]-f)*e});draw(cur);if(k<1)anim=requestAnimationFrame(step)}
+    anim=requestAnimationFrame(step)}
+  $$('.seg button').forEach(function(b){b.addEventListener('click',function(){wTouched=true;clearInterval(wTimer);go(b.dataset.k)})});
+  whenSeen($('#rueda'),function(){setTimeout(function(){if(!wTouched)go('b')},700);if(!reduce)wTimer=setInterval(function(){if(!wTouched)go(side==='a'?'b':'a')},3800)});
+
+  /* detalle de cada semana */
+  var W=[
+   ['Etapa 1 · Volver a mí','Conocerme y escucharme','Ya di el paso más importante: decidir cuidarme.','<b>Cómo llego hoy.</b> Miramos con calma cómo estás, qué te pesa y qué te gustaría sentir en ti y en tu hogar. Coloreas tu Rueda de la Vida por primera vez.','<b>Tres momentos para mí.</b> Tres pausas de cinco minutos solo para ti, y una línea antes de dormir sobre cómo te sentiste.','Tu punto de partida, tus tres metas y la parte de ti que quieres despertar.'],
+   ['Etapa 1 · Volver a mí','Reconocer mis emociones','Mis emociones no son mis enemigas. Son mensajeras que me cuentan lo que necesito.','<b>Dónde vive el estrés en mi cuerpo.</b> Descubres dónde guardas la tensión, le pones nombre a lo que sientes y aprendes tu respiración de calma.','<b>Mi diario de emociones.</b> Observas qué pasó, qué sentiste, dónde lo sentiste y qué necesitabas, sin juzgarte.','Una respiración que te devuelve la calma en un minuto y las señales que tu cuerpo te da antes de explotar o apagarte.'],
+   ['Etapa 1 · Volver a mí','Cuidar mi energía','No puedo dar desde un vaso vacío. Cuidarme también es cuidar a los míos.','<b>Mi batería y mi ritual de llegada.</b> Miras cómo se mueve tu energía en el día y diseñas un ritual de tres a cinco minutos para dejar el trabajo atrás antes de llegar a casa.','<b>Mi menú de autocuidado.</b> Opciones de 5 minutos, 15 minutos y una hora, para elegir una cada día.','Tu ritual de llegada a casa y permiso para recargarte sin culpa.'],
+   ['Etapa 2 · Sanar y fortalecer','Pensamientos que me sostienen','No puedo controlar cada pensamiento que llega, pero sí elegir cuál riego.','<b>Atrapar, revisar y cambiar.</b> Tomas el pensamiento que más te pesa, lo revisas con preguntas honestas y creas una versión más justa y amable.','<b>Mis tres cosas buenas.</b> Cada noche anotas tres cosas buenas del día y lo que tú hiciste para que pasaran.','Tus tarjetas de pensamientos amables para el espejo, la cartera o la mesa de noche.'],
+   ['Etapa 2 · Sanar y fortalecer','Escuchar, expresar y poner límites','Poner límites es una forma de amar: me cuida a mí y cuida nuestra relación.','<b>Mis círculos de límites.</b> Aclaras qué necesitas cuidar con cada persona: tu tiempo, tu descanso, tu espacio, tus emociones y tu dinero.','<b>Mi conversación con amor.</b> Preparas esa conversación pendiente con una guía sencilla para hablar en primera persona y escuchar hasta el final.','Frases para ganar tiempo, decir que no sin herir y pedir lo que necesitas.'],
+   ['Etapa 2 · Sanar y fortalecer','Soltar la culpa y sanar','Me libero de cargar lo que no era mío. Me quedo con el amor y lo aprendido.','<b>Lo que estaba en mis manos.</b> Separas, con honestidad y sin juzgarte, lo que dependía de ti y lo que no, y descubres qué sí puedes hacer hoy.','<b>Carta de mí para mí.</b> Te escribes como le escribirías a alguien que amas, y cierras con una frase de paz para ti.','Más paz contigo misma y una frase propia para soltar la culpa.'],
+   ['Etapa 3 · Florecer con propósito','Mis dones y talentos','Tengo dones que el mundo necesita. Hoy los reconozco y los honro.','<b>Mi cuaderno de evidencias.</b> Reúnes momentos en los que resolviste, ayudaste o disfrutaste, y reconoces las habilidades que usaste.','<b>Lo que otros ven en mí.</b> Preguntas a dos personas de confianza qué haces bien, y escuchas sin discutir.','Tus tres dones más claros y uno que quieres usar más en tu vida.'],
+   ['Etapa 3 · Florecer con propósito','Mi propósito y mi plan','Suelto lo que fui, celebro en quién me convertí y avanzo con propósito.','<b>Mi mapa de propósito.</b> Unimos lo que valoras, tus dones y lo que quieres aportar en una frase de propósito escrita por ti, y vuelves a colorear tu Rueda de la Vida.','<b>Mi plan para seguir cuidándome.</b> Tu ritual diario, tu señal de alarma, tu límite, tu frase y a quién pedir apoyo, con una revisión a los 30 días.','Tu plan personal, una carta a tu yo de dentro de un año y tu certificado “Honro mi evolución”.']
+  ];
+  var cards=$$('.wk[data-w]'), dlg=$('#dlg'), cw=0;
+  function fill(i){
+    cw=i;var w=W[i], im=cards[i].querySelector('img');
+    $('#dlgImg').src=im.getAttribute('src');$('#dlgImg').alt=im.alt;
+    $('#dlgS').textContent='Semana '+(i+1)+' de 8 · '+w[0];$('#dlgT').textContent=w[1];$('#dlgQ').textContent=w[2];
+    $('#dlgE').innerHTML=w[3];$('#dlgP').innerHTML=w[4];$('#dlgK').textContent=w[5];
+    $('#dlgL').textContent=i<7?'Prepara el camino para la semana '+(i+2)+': '+W[i+1][1]+'.':'Cierra el camino que empezaste en la semana 1.';
+    $('#dlgPrev').disabled=i===0;$('#dlgNext').disabled=i===7;
+  }
+  cards.forEach(function(c,i){c.addEventListener('click',function(){fill(i);if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')})});
+  $('#dlgX').addEventListener('click',function(){dlg.close()});
+  $('#dlgPrev').addEventListener('click',function(){if(cw>0)fill(cw-1)});
+  $('#dlgNext').addEventListener('click',function(){if(cw<7)fill(cw+1)});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+
+  /* Qué incluye: reflector que pasa de tarjeta en tarjeta */
+  var li=$$('#inList li'), sp=-1, hold=false;
+  function spot(i){li.forEach(function(x,k){x.classList.toggle('spot',k===i)});sp=i}
+  function cycle(){if(!hold)spot((sp+1)%li.length);setTimeout(cycle,2600)}
+  li.forEach(function(x,k){x.addEventListener('mouseenter',function(){hold=true;spot(k)});x.addEventListener('mouseleave',function(){hold=false})});
+  if(!reduce)whenSeen($('#inList'),function(){setTimeout(cycle,400)});
+
+  /* formulario: WhatsApp y email siempre listos */
+  function radio(id){var os=$$('#'+id+' [role=radio]'),v=os[0].dataset.v;os.forEach(function(o){o.addEventListener('click',function(){os.forEach(function(x){x.setAttribute('aria-checked',String(x===o))});v=o.dataset.v;upd()})});return function(){return v}}
+  var focus=radio('focus'), when=radio('when');
+  function msg(){var n=($('#fName').value||'').trim();return 'Hola Mónica'+(n?', soy '+n:'')+'. Quiero mi llamada gratuita de Evolución. Me gustaría trabajar '+focus()+' y empezar '+when()+'.'}
+  function upd(){var m=msg();$('#sendWa').href=wa(m);$('#sendMail').href='mailto:'+MAIL+'?subject='+encodeURIComponent('Quiero conocer Evolución')+'&body='+encodeURIComponent(m+'\n\nMi WhatsApp: ')}
+  $('#fName').addEventListener('input',upd);upd();
   $('#apply').addEventListener('submit',function(e){e.preventDefault();$('#sendWa').click()});
 })();
 </script>
