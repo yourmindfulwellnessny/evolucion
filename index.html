@@ -262,6 +262,23 @@ dialog.dlg[open]{animation:pop .35s ease}
 .cupon b{display:block;font:600 1.15rem var(--serif)}
 .cupon:hover{background:linear-gradient(135deg,rgba(178,86,167,.2),rgba(117,211,117,.22))}
 
+.ins>summary{position:relative;padding:34px 24px 26px}
+.promo-tag{display:inline-block;padding:6px 14px;border-radius:999px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--plum);font:800 .7rem var(--sans);letter-spacing:.16em;text-transform:uppercase;animation:tagb 2.4s ease-in-out infinite}
+@keyframes tagb{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+.pr-was{display:block;margin-top:14px;font:700 .78rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.pr-was s{font:600 1.35rem var(--serif);letter-spacing:0;margin-left:6px;text-decoration-color:var(--wine2);text-decoration-thickness:2px}
+.pr-now{display:block;font:600 5rem/1 var(--serif);color:var(--plum);margin-top:4px}
+.pr-now sup{font-size:.42em;vertical-align:top;margin-right:4px}
+.pr-sub{display:block;margin-top:6px;color:var(--muted);font-size:.95rem}
+.pr-sub .nw{white-space:nowrap}.pr-sub .js-ahorro{font-weight:800;color:#2f7a3a}
+.ins .pl{margin-top:18px;font-size:.8rem;padding:15px 26px;background:var(--plum2);box-shadow:0 14px 28px -14px var(--plum2)}
+.pr-mcp{display:block;margin-top:14px;font:italic 500 1.08rem var(--serif);color:var(--wine2)}
+.ins[open] .pr-mcp{display:none}
+.v-tot b{font:600 1.6rem var(--serif);letter-spacing:0;color:var(--plum)}
+.ins:not([open]){animation:none}
+.ins:not([open]) .pl{animation:pulse2 2.6s ease-in-out infinite}
+@keyframes pulse2{0%,100%{box-shadow:0 0 0 0 rgba(178,86,167,.35)}50%{box-shadow:0 0 0 10px rgba(178,86,167,0)}}
+
 /* PREGUNTAS */
 .faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
 .faq details{border-bottom:1px solid var(--line)}
@@ -557,9 +574,16 @@ footer:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:
         <li><span class="ix">06</span><b>Tu plan y tu certificado</b>Tu plan para seguir cuidándote y “Honro mi evolución”.</li>
       </ul>
       <details class="ins rv d1" id="inscribirme">
-        <summary><span class="pq">¿Lista? Completa tu regalito</span><span class="ps">Ocho semanas que te regalas a ti misma</span><span class="pl">Reservar mi lugar</span></summary>
+        <summary>
+          <span class="promo-tag">Mejor precio</span>
+          <span class="pr-was">Valor total <s>$1,030</s></span>
+          <span class="pr-now"><sup>$</sup><span class="js-precio">599</span></span>
+          <span class="pr-sub">Las 8 semanas completas · <span class="nw">ahorras <span class="js-ahorro">$431</span></span></span>
+          <span class="pl">Reservar mi lugar <span class="arrow">→</span></span>
+          <span class="pr-mcp">Mujeres con Propósito: tienes un descuento adicional</span>
+        </summary>
         <div class="ins-b">
-          <div class="m-lbl">Si tomaras todo por separado</div>
+          <div class="m-lbl">Lo que recibes</div>
           <ul class="val">
             <li><span>8 encuentros individuales de 60 minutos</span><span>$600</span></li>
             <li><span>Tu Rueda de la Vida al llegar y al irte</span><span>$150</span></li>
@@ -567,11 +591,8 @@ footer:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:
             <li><span>Tu plan personal para seguir cuidándote</span><span>$75</span></li>
             <li><span>Tu cuaderno Evolución</span><span>$45</span></li>
           </ul>
-          <div class="v-tot"><span>Valor total</span><s>$1,030</s></div>
-          <div class="v-hoy">Tu inversión en Evolución</div>
-          <div class="amt"><sup>$</sup><span class="js-precio">599</span></div>
-          <div class="per">Programa completo de 8 semanas · menos de <span class="js-semana">$75</span> por semana</div>
-          <span class="ahorro">Ahorras <span class="js-ahorro">$431</span></span>
+          <div class="v-tot"><span>Tu inversión hoy</span><b>$599</b></div>
+          <div class="per">Menos de <span class="js-semana">$75</span> por semana</div>
           <div class="cuo-seg" id="cuoSeg"><button type="button" class="on" data-v="completo">Pago completo</button><button type="button" data-v="cuotas" id="cuoBtn">Cuotas</button></div>
           <div class="m-lbl">Elige cómo pagar</div>
           <div class="metodo" role="radiogroup" aria-label="Forma de pago">
@@ -583,7 +604,7 @@ footer:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:
               <p>Envía <strong class="js-monto">$599</strong> a <strong class="js-zn">Mindful Wellness &amp; Coaching LLC</strong> al <strong class="js-zt">201-679-9969</strong> y luego avísame aquí abajo.</p></div>
           </div>
           <a class="btn btn-gold" id="btnReservar" href="#" target="_blank" rel="noopener">Reservar mi lugar <span class="arrow">→</span></a>
-          <a class="cupon" id="btnCupon" href="#" target="_blank" rel="noopener"><b>¿Eres parte de Mujeres con Propósito?</b>Reclama tu cupón de descuento →</a>
+          <a class="cupon" id="btnCupon" href="#" target="_blank" rel="noopener"><b>¿Eres parte de Mujeres con Propósito?</b>Reclama aquí tu descuento antes de pagar →</a>
         </div>
       </details>
     </div>
