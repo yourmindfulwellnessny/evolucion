@@ -316,6 +316,68 @@ footer{padding:48px 0 30px;font-size:.9rem}
 @media(max-width:900px){.nav-links a.nav-tag{display:flex!important}}
 @media(max-width:420px){.nav-tag span{display:none}}
 
+
+/* ===== Ritmo y movimiento (dic. 2026) ===== */
+.forher,.weeks,.monica,.incl,.faq{padding:64px 0}
+.final{padding:68px 0}
+.hero{padding:120px 0 64px}
+.trans{margin-top:34px}
+.stage{margin-top:40px}.stage+.stage{margin-top:30px;padding-top:30px}
+.weeks-cta{margin-top:36px}
+.voices{margin-top:40px}
+/* franja que se mueve */
+.marq{overflow:hidden;background:var(--plum);border-top:1px solid rgba(231,211,166,.25);padding:14px 0}
+.mq-t{display:flex;gap:0;width:max-content;animation:mq 38s linear infinite}
+.mq-t span{font:italic 500 1.3rem var(--serif);color:var(--gold2);padding:0 26px;display:flex;align-items:center;gap:26px;white-space:nowrap}
+.mq-t span:after{content:"";width:6px;height:6px;border-radius:50%;background:var(--mint)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* foto de portada con movimiento suave */
+.hero-ph img{animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.07)}}
+/* fondos con profundidad */
+.forher{background:radial-gradient(40% 50% at 95% 10%,rgba(217,163,210,.25),transparent 70%),radial-gradient(35% 45% at 0% 90%,rgba(184,234,184,.25),transparent 70%),var(--ivory)}
+.weeks{background:radial-gradient(45% 40% at 100% 0%,rgba(231,211,166,.35),transparent 70%),linear-gradient(180deg,#fff,var(--lilac))}
+.monica{background:radial-gradient(40% 60% at 0% 30%,rgba(217,163,210,.3),transparent 70%),#fff}
+/* etapas con color propio */
+.st-head{position:relative}
+.st-n{display:block;font:600 3.4rem/1 var(--serif);background:linear-gradient(135deg,var(--lav),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:4px}
+.st-head>*:not(.st-n){position:relative}
+.ph1 .wk{border-top:3px solid var(--lav)}.ph2 .wk{border-top:3px solid var(--gold)}.ph3 .wk:not(.close-tile){border-top:3px solid var(--mint)}
+.ph1 .st-head small,.ph1 .wk-tx small{color:var(--lav)}.ph2 .st-head small,.ph2 .wk-tx small{color:#a8843b}.ph3 .st-head small,.ph3 .wk-tx small{color:#3f9b45}
+.ph2 .st-n{background-image:linear-gradient(135deg,var(--gold),#a8843b)}.ph3 .st-n{background-image:linear-gradient(135deg,var(--mint),#3f9b45)}
+.wk .more .arrow,.wk-tx .more{transition:letter-spacing .3s}
+.wk:hover .more{letter-spacing:.2em}
+/* llegas/te vas: filas que se iluminan al pasar */
+.tr:nth-child(even){background:#fffdfb}
+.tr.in .tr-b{animation:glow 1.2s ease .7s both}
+@keyframes glow{from{color:var(--muted)}to{color:var(--plum)}}
+/* testimonios */
+.vq{transition:transform .35s,box-shadow .35s}
+.vq:hover{transform:translateY(-4px);box-shadow:0 24px 40px -30px rgba(74,26,69,.5)}
+/* QUÉ INCLUYE en lavanda oscuro */
+.incl{background:var(--dark);color:#fff}
+.incl h2{color:#fff}.incl h2 em{color:var(--gold2)}
+.incl .kicker{color:var(--mint2)}.incl .kicker:before{background:var(--mint)}
+.in-grid{margin-top:30px}
+.in-list li{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:rgba(255,255,255,.85);transition:background .3s,transform .3s}
+.in-list li:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.in-list b{color:var(--gold2)}
+.pay-on>summary{background:var(--ivory);color:var(--plum)}
+.pay-on>summary span{color:var(--lav)}
+.price{background:var(--ivory);color:var(--ink)}
+.price small{color:var(--lav)}
+.amt{color:var(--plum)}
+.per,.price p.pay{color:var(--muted)}
+.price .btn-soft{margin-top:10px}
+@media(max-width:900px){
+  .forher,.weeks,.monica,.incl,.faq{padding:48px 0}
+  .final{padding:52px 0}
+  .hero{padding:96px 0 44px}
+  .st-n{font-size:2.6rem}
+  .mq-t span{font-size:1.1rem;padding:0 18px;gap:18px}
+}
+@media(prefers-reduced-motion:reduce){.mq-t,.hero-ph img{animation:none}}
+
 /* barra móvil */
 .mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;transform:translateY(140%);transition:transform .4s}
 .mbar.show{transform:none}
@@ -392,6 +454,11 @@ footer{padding:48px 0 30px;font-size:.9rem}
   </div>
 </header>
 
+<div class="marq" aria-hidden="true"><div class="mq-t">
+  <span>Calma</span><span>Energía</span><span>Límites con amor</span><span>Compasión</span><span>Mis dones</span><span>Propósito</span><span>Volver a mí</span>
+  <span>Calma</span><span>Energía</span><span>Límites con amor</span><span>Compasión</span><span>Mis dones</span><span>Propósito</span><span>Volver a mí</span>
+</div></div>
+
 <!-- 2. PARA QUIÉN ES · CÓMO LLEGAS Y CÓMO TE VAS -->
 <section class="forher" id="para-quien">
   <div class="wrap">
@@ -418,8 +485,8 @@ footer{padding:48px 0 30px;font-size:.9rem}
       <p class="lead rv d2">Un encuentro contigo cada semana y prácticas cortas que caben en tu día. Toca cada semana para ver lo que vivimos juntas.</p>
     </div>
 
-    <div class="stage">
-      <div class="st-head rv"><small>Etapa 1</small><h3>Volver a mí</h3><p>Te escuchas, entiendes lo que sientes y recuperas tu energía.</p><span class="wks">Semanas 1 a 3</span></div>
+    <div class="stage ph1">
+      <div class="st-head rv"><span class="st-n" aria-hidden="true">01</span><small>Etapa 1</small><h3>Volver a mí</h3><p>Te escuchas, entiendes lo que sientes y recuperas tu energía.</p><span class="wks">Semanas 1 a 3</span></div>
       <div class="st-cards">
         <button class="wk rv" type="button" data-w="0"><div class="wk-ph"><img src="assets/evolucion-01-conocerme-y-escucharme.webp" width="768" height="512" alt="Mujer que se toma una pausa para escribir en su cuaderno." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 1</small><h4>Conocerme y escucharme</h4><p>Miras con calma dónde estás y qué quieres sentir.</p><span class="more">Ver la semana →</span></div></button>
         <button class="wk rv d1" type="button" data-w="1"><div class="wk-ph"><img src="assets/evolucion-02-reconocer-mis-emociones.webp" width="768" height="512" alt="Mujer que respira con los ojos cerrados y una mano sobre el pecho." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 2</small><h4>Reconocer mis emociones</h4><p>Le pones nombre a lo que sientes y aprendes a calmarte.</p><span class="more">Ver la semana →</span></div></button>
@@ -427,8 +494,8 @@ footer{padding:48px 0 30px;font-size:.9rem}
       </div>
     </div>
 
-    <div class="stage">
-      <div class="st-head rv"><small>Etapa 2</small><h3>Sanar y fortalecer</h3><p>Te hablas con cariño, pones límites con amor y sueltas la culpa.</p><span class="wks">Semanas 4 a 6</span></div>
+    <div class="stage ph2">
+      <div class="st-head rv"><span class="st-n" aria-hidden="true">02</span><small>Etapa 2</small><h3>Sanar y fortalecer</h3><p>Te hablas con cariño, pones límites con amor y sueltas la culpa.</p><span class="wks">Semanas 4 a 6</span></div>
       <div class="st-cards">
         <button class="wk rv" type="button" data-w="3"><div class="wk-ph"><img src="assets/evolucion-04-pensamientos-que-me-sostienen.webp" width="768" height="512" alt="Mujer que escribe en una tarjeta bajo la luz de una lámpara." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 4</small><h4>Pensamientos que me sostienen</h4><p>Cambias la voz que te juzga por una que te cuida.</p><span class="more">Ver la semana →</span></div></button>
         <button class="wk rv d1" type="button" data-w="4"><div class="wk-ph"><img src="assets/evolucion-05-poner-limites.webp" width="768" height="512" alt="Mujer que conversa con otra persona y se expresa con un gesto tranquilo." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 5</small><h4>Escuchar, expresar y poner límites</h4><p>Dices lo que necesitas sin herir y sin callarte.</p><span class="more">Ver la semana →</span></div></button>
@@ -436,8 +503,8 @@ footer{padding:48px 0 30px;font-size:.9rem}
       </div>
     </div>
 
-    <div class="stage">
-      <div class="st-head rv"><small>Etapa 3</small><h3>Florecer con propósito</h3><p>Reconoces tus dones y sales con tu propio plan.</p><span class="wks">Semanas 7 y 8</span></div>
+    <div class="stage ph3">
+      <div class="st-head rv"><span class="st-n" aria-hidden="true">03</span><small>Etapa 3</small><h3>Florecer con propósito</h3><p>Reconoces tus dones y sales con tu propio plan.</p><span class="wks">Semanas 7 y 8</span></div>
       <div class="st-cards">
         <button class="wk rv" type="button" data-w="6"><div class="wk-ph"><img src="assets/evolucion-07-mis-dones-y-talentos.webp" width="768" height="512" alt="Mujer que sonríe mientras comparte su cuaderno con una amiga en una terraza." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 7</small><h4>Mis dones y talentos</h4><p>Reconoces lo que haces bien y lo que te hace sentir viva.</p><span class="more">Ver la semana →</span></div></button>
         <button class="wk rv d1" type="button" data-w="7"><div class="wk-ph"><img src="assets/evolucion-08-mi-proposito-y-mi-plan.webp" width="768" height="512" alt="Mujer que mira hacia la cámara junto a su plan abierto y una carta sellada." loading="lazy" decoding="async"></div><div class="wk-tx"><small>Semana 8</small><h4>Mi propósito y mi plan</h4><p>Sales con tu frase de propósito y tu plan para seguir.</p><span class="more">Ver la semana →</span></div></button>
@@ -461,7 +528,6 @@ footer{padding:48px 0 30px;font-size:.9rem}
         <div><dt>Durante la semana · 5 a 15 min</dt><dd id="dlgP"></dd></div>
         <div><dt>Te llevas</dt><dd class="take" id="dlgK"></dd></div>
       </dl>
-      <span class="mode" id="dlgM"></span>
       <a class="btn btn-plum dlg-cta" href="#empezar" id="dlgGo">Quiero vivir esta semana <span class="arrow">→</span></a><a class="alt-mail dlg-mail" id="dlgMail" href="mailto:info@mindfulbymonica.com">o envíame un email →</a>
       <div class="dlg-nav"><button type="button" id="dlgPrev">← Anterior</button><button type="button" id="dlgNext">Siguiente →</button></div>
     </div>
@@ -498,7 +564,7 @@ footer{padding:48px 0 30px;font-size:.9rem}
     <div class="in-grid">
       <ul class="in-list rv">
         <li><b>8 encuentros individuales</b>De 60 minutos, uno por semana, solo tú y yo.</li>
-        <li><b>3 encuentros en El Jardín</b>Semanas 1, 5 y 8 en Wallington NJ, o virtuales si lo prefieres.</li>
+        <li><b>Virtual o presencial</b>Desde tu casa o en El Jardín, en Wallington NJ, como prefieras.</li>
         <li><b>Tu cuaderno Evolución</b>Para escribir a mano, capítulo a capítulo.</li>
         <li><b>Un mensaje a mitad de semana</b>Para que no sueltes el hilo.</li>
         <li><b>Tu Rueda de la Vida</b>Al inicio, en la semana 7 y al cierre, para ver tu avance.</li>
@@ -510,7 +576,7 @@ footer{padding:48px 0 30px;font-size:.9rem}
         <div class="per">equivale a <span class="js-semana">$75</span> por semana</div>
         <div class="cuotas" id="cuotasTxt"></div>
         <a class="btn btn-gold" href="inscripcion.html">Reservar mi lugar <span class="arrow">→</span></a>
-        <a class="btn btn-line" href="#empezar">Prefiero hablar primero (gratis)</a>
+        <a class="btn btn-soft" href="#empezar">Prefiero hablar primero (gratis)</a>
         <p class="pay">Pago seguro con tarjeta o por Zelle · Acompaño a pocas mujeres a la vez</p>
       </div></details>
     </div>
@@ -528,7 +594,7 @@ footer{padding:48px 0 30px;font-size:.9rem}
     <div class="rv d1">
       <details><summary>¿Cómo sé si Evolución es para mí?</summary><p>Para eso es la llamada gratuita de 20 minutos. Me cuentas cómo estás y qué quieres sentir, y te digo con honestidad si este programa te sirve.</p></details>
       <details><summary>¿Cuánto tiempo necesito a la semana?</summary><p>Un encuentro de 60 minutos y prácticas cortas de 5 a 15 minutos que caben en tu día.</p></details>
-      <details><summary>¿Es virtual o presencial?</summary><p>Las dos. Las semanas 1, 5 y 8 pueden ser en El Jardín, en Wallington NJ, y el resto son virtuales. Si vives lejos, todo puede ser virtual.</p></details>
+      <details><summary>¿Es virtual o presencial?</summary><p>Como prefieras. Los encuentros pueden ser virtuales o presenciales en El Jardín, en Wallington NJ, y puedes combinar los dos.</p></details>
       <details><summary>¿Es terapia?</summary><p>No. Evolución es mentoría y coaching: miramos hacia adelante y construimos. Si en el camino aparece algo que necesita atención terapéutica, te ayudo a encontrar el apoyo adecuado.</p></details>
       <details><summary>¿Puedo hacerlo en inglés?</summary><p>Sí. Los encuentros pueden ser en español o en inglés.</p></details>
       <details><summary>¿Cuál es la inversión?</summary><p id="faqPrecio">El programa completo es de $600 por las 8 semanas. Puedes pagar con tarjeta o por Zelle, y si prefieres lo conversamos primero en tu llamada gratuita.</p></details>
@@ -545,7 +611,7 @@ footer{padding:48px 0 30px;font-size:.9rem}
       <ol class="steps rv d2">
         <li><b>1</b><span><strong>Llamada gratuita de 20 minutos</strong>Me cuentas cómo estás y qué quieres sentir.</span></li>
         <li><b>2</b><span><strong>Vemos si Evolución es para ti</strong>Si lo es, te explico todo y reservas tu lugar.</span></li>
-        <li><b>3</b><span><strong>Empiezas tu semana 1</strong>Presencial en El Jardín o virtual.</span></li>
+        <li><b>3</b><span><strong>Empiezas tu semana 1</strong>Virtual o presencial, como prefieras.</span></li>
       </ol>
       <span class="season rv d3">Nueva temporada · enero 2027 · cupos limitados</span>
     </div>
@@ -641,7 +707,6 @@ footer{padding:48px 0 30px;font-size:.9rem}
     $('#dlgImg').src=im.getAttribute('src'); $('#dlgImg').alt=im.alt;
     $('#dlgS').textContent='Semana '+(i+1)+' · '+w[0]; $('#dlgT').textContent=w[1]; $('#dlgQ').textContent=w[2];
     $('#dlgE').innerHTML=w[3]; $('#dlgP').innerHTML=w[4]; $('#dlgK').textContent=w[5];
-    $('#dlgM').textContent=w[6]?'Presencial en El Jardín o virtual':'Virtual';
     $('#dlgPrev').disabled=i===0; $('#dlgNext').disabled=i===7;
     $('#dlgMail').href='mailto:info@mindfulbymonica.com?subject='+encodeURIComponent('Quiero vivir Evolución')+'&body='+encodeURIComponent('Hola Mónica, me interesa Evolución, en especial la semana '+(i+1)+': '+w[1]+'.\n\nMi nombre:\nMi WhatsApp:\n');
   }
