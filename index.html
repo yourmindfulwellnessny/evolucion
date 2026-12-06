@@ -239,6 +239,29 @@ dialog.dlg[open]{animation:pop .35s ease}
 .zel-r p strong{color:var(--plum)}
 .zel .btn{margin-top:12px}
 
+/* valor del programa */
+.val{list-style:none;margin:6px 0 14px;text-align:left;border-top:1px solid var(--line)}
+.val li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink);opacity:0;transform:translateY(6px)}
+.ins[open] .val li{animation:vin .45s ease forwards}
+.ins[open] .val li:nth-child(2){animation-delay:.08s}.ins[open] .val li:nth-child(3){animation-delay:.16s}.ins[open] .val li:nth-child(4){animation-delay:.24s}.ins[open] .val li:nth-child(5){animation-delay:.32s}
+@keyframes vin{to{opacity:1;transform:none}}
+.val li span:last-child{font-weight:700;color:var(--muted);white-space:nowrap}
+.v-tot{display:flex;justify-content:space-between;align-items:baseline;font:800 .72rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.v-tot s{font:600 1.5rem var(--serif);letter-spacing:0;color:var(--muted);text-decoration-color:var(--wine2);text-decoration-thickness:2px}
+.v-hoy{margin-top:14px;font:800 .72rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--wine2)}
+.ahorro{display:inline-block;margin-top:8px;padding:6px 14px;border-radius:999px;background:rgba(117,211,117,.18);color:#2f7a3a;font:800 .78rem var(--sans)}
+.metodo{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.metodo label{cursor:pointer}
+.metodo input{position:absolute;opacity:0}
+.metodo span{display:block;padding:12px 8px;border-radius:14px;border:1.5px solid var(--line);font:700 .88rem var(--sans);color:var(--plum2);transition:.25s}
+.metodo input:checked+span{border-color:var(--plum2);background:var(--lilac);box-shadow:0 8px 18px -12px var(--plum2)}
+.metodo input:focus-visible+span{outline:2px solid var(--gold2);outline-offset:2px}
+.m-lbl{margin-top:16px;font:800 .7rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.zel[hidden]{display:none}
+.cupon{display:block;margin-top:16px;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,rgba(178,86,167,.12),rgba(117,211,117,.14));border:1px dashed var(--plum2);color:var(--plum);text-decoration:none;font-size:.9rem;line-height:1.35}
+.cupon b{display:block;font:600 1.15rem var(--serif)}
+.cupon:hover{background:linear-gradient(135deg,rgba(178,86,167,.2),rgba(117,211,117,.22))}
+
 /* PREGUNTAS */
 .faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
 .faq details{border-bottom:1px solid var(--line)}
@@ -534,18 +557,33 @@ footer:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:
         <li><span class="ix">06</span><b>Tu plan y tu certificado</b>Tu plan para seguir cuidándote y “Honro mi evolución”.</li>
       </ul>
       <details class="ins rv d1" id="inscribirme">
-        <summary><span class="pq">¿Lista? Completa tu regalito</span><span class="ps">Ocho semanas que te regalas a ti misma</span><span class="pl">Ver la inversión e inscribirme</span></summary>
+        <summary><span class="pq">¿Lista? Completa tu regalito</span><span class="ps">Ocho semanas que te regalas a ti misma</span><span class="pl">Reservar mi lugar</span></summary>
         <div class="ins-b">
-          <div class="amt"><sup>$</sup><span class="js-precio">600</span></div>
-          <div class="per">Programa completo · equivale a <span class="js-semana">$75</span> por semana</div>
+          <div class="m-lbl">Si tomaras todo por separado</div>
+          <ul class="val">
+            <li><span>8 encuentros individuales de 60 minutos</span><span>$600</span></li>
+            <li><span>Tu Rueda de la Vida al llegar y al irte</span><span>$150</span></li>
+            <li><span>Acompañamiento entre encuentros, 8 semanas</span><span>$160</span></li>
+            <li><span>Tu plan personal para seguir cuidándote</span><span>$75</span></li>
+            <li><span>Tu cuaderno Evolución</span><span>$45</span></li>
+          </ul>
+          <div class="v-tot"><span>Valor total</span><s>$1,030</s></div>
+          <div class="v-hoy">Tu inversión en Evolución</div>
+          <div class="amt"><sup>$</sup><span class="js-precio">599</span></div>
+          <div class="per">Programa completo de 8 semanas · menos de <span class="js-semana">$75</span> por semana</div>
+          <span class="ahorro">Ahorras <span class="js-ahorro">$431</span></span>
           <div class="cuo-seg" id="cuoSeg"><button type="button" class="on" data-v="completo">Pago completo</button><button type="button" data-v="cuotas" id="cuoBtn">Cuotas</button></div>
-          <a class="btn btn-gold" id="btnCard" href="#" target="_blank" rel="noopener">Pagar con tarjeta <span class="arrow">→</span></a>
-          <div class="zel">
-            <b>O paga por Zelle</b>
-            <div class="zel-r"><img src="assets/zelle-qr.jpg" alt="Código QR de Zelle de Mindful Wellness &amp; Coaching LLC" width="86" height="86" loading="lazy">
-              <p>Envía <strong class="js-monto">$600</strong> a <strong class="js-zn">Mindful Wellness &amp; Coaching LLC</strong> al <strong class="js-zt">201-679-9969</strong>.</p></div>
-            <a class="btn btn-soft" id="btnZelle" href="#" target="_blank" rel="noopener">Ya pagué por Zelle · Avisarle</a>
+          <div class="m-lbl">Elige cómo pagar</div>
+          <div class="metodo" role="radiogroup" aria-label="Forma de pago">
+            <label><input type="radio" name="metodo" value="tarjeta" checked><span>Tarjeta</span></label>
+            <label><input type="radio" name="metodo" value="zelle"><span>Zelle</span></label>
           </div>
+          <div class="zel" id="zelBox" hidden>
+            <div class="zel-r"><img src="assets/zelle-qr.jpg" alt="Código QR de Zelle de Mindful Wellness &amp; Coaching LLC" width="86" height="86" loading="lazy">
+              <p>Envía <strong class="js-monto">$599</strong> a <strong class="js-zn">Mindful Wellness &amp; Coaching LLC</strong> al <strong class="js-zt">201-679-9969</strong> y luego avísame aquí abajo.</p></div>
+          </div>
+          <a class="btn btn-gold" id="btnReservar" href="#" target="_blank" rel="noopener">Reservar mi lugar <span class="arrow">→</span></a>
+          <a class="cupon" id="btnCupon" href="#" target="_blank" rel="noopener"><b>¿Eres parte de Mujeres con Propósito?</b>Reclama tu cupón de descuento →</a>
         </div>
       </details>
     </div>
@@ -566,7 +604,7 @@ footer:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:
       <details><summary>¿Es virtual o presencial?</summary><p>Como prefieras. Los encuentros pueden ser virtuales o presenciales en El Jardín, en Wallington NJ, y puedes combinar los dos.</p></details>
       <details><summary>¿Es terapia?</summary><p>No. Evolución es mentoría y coaching: miramos hacia adelante y construimos. Si en el camino aparece algo que necesita atención terapéutica, te ayudo a encontrar el apoyo adecuado.</p></details>
       <details><summary>¿Puedo hacerlo en inglés?</summary><p>Sí. Los encuentros pueden ser en español o en inglés.</p></details>
-      <details><summary>¿Cuál es la inversión?</summary><p id="faqPrecio">El programa completo es de $600 por las 8 semanas. Puedes pagar con tarjeta o por Zelle, y si prefieres lo conversamos primero en tu llamada gratuita.</p></details>
+      <details><summary>¿Cuál es la inversión?</summary><p id="faqPrecio">El programa completo es de $599 por las 8 semanas. Puedes pagar con tarjeta o por Zelle, y si prefieres lo conversamos primero en tu llamada gratuita.</p></details>
     </div>
   </div>
 </section>
@@ -605,7 +643,7 @@ footer:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:
         <a class="btn btn-plum" id="sendWa" href="https://wa.me/12016799969" target="_blank" rel="noopener">Enviar por WhatsApp</a>
         <a class="btn btn-soft" id="sendMail" href="mailto:info@mindfulbymonica.com">Enviar por email</a>
       </div>
-      <a class="btn btn-gold f-ins js-ins" href="#inscribirme">Ya estoy lista · Inscribirme <span class="arrow">→</span></a>
+      <a class="btn btn-gold f-ins js-ins" href="#inscribirme">Reservar mi lugar <span class="arrow">→</span></a>
     </form>
   </div>
 </section>
@@ -635,7 +673,7 @@ footer:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:
   </div>
 </footer>
 
-<div class="mbar" id="mbar"><a class="btn btn-plum" href="#empezar">Llamada gratuita</a><a class="btn btn-gold js-ins" href="#inscribirme">Inscribirme</a></div>
+<div class="mbar" id="mbar"><a class="btn btn-plum" href="#empezar">Llamada gratuita</a><a class="btn btn-gold js-ins" href="#inscribirme">Reservar mi lugar</a></div>
 
 <script src="config.js"></script>
 <script>
@@ -647,21 +685,26 @@ footer:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* precio e inscripción */
-  var precio=C.precio||600, cu=C.cuotas||{}, plan='completo';
+  var precio=C.precio||599, valor=C.valor||1030, cu=C.cuotas||{}, plan='completo', metodo='tarjeta';
   $$('.js-precio').forEach(function(e){e.textContent=Number(precio).toLocaleString('en-US')});
-  $$('.js-semana').forEach(function(e){e.textContent=money(Math.round(precio/8))});
+  $$('.js-semana').forEach(function(e){e.textContent=money(Math.ceil(precio/8))});
+  $$('.js-ahorro').forEach(function(e){e.textContent=money(valor-precio)});
   if(C.zelle){$$('.js-zn').forEach(function(e){e.textContent=C.zelle.nombre});$$('.js-zt').forEach(function(e){e.textContent=C.zelle.numero})}
   var faq='El programa completo es de '+money(precio)+' por las 8 semanas';
   if(cu.activo){faq+=', o en '+cu.numero+' cuotas de '+money(cu.monto);$('#cuoSeg').style.display='grid';$('#cuoBtn').textContent=cu.numero+' cuotas de '+money(cu.monto)}
-  $('#faqPrecio').textContent=faq+'. Puedes pagar con tarjeta o por Zelle, y si prefieres lo conversamos primero en tu llamada gratuita.';
+  $('#faqPrecio').textContent=faq+'. Puedes pagar con tarjeta o por Zelle. Si eres parte de Mujeres con Propósito, pide tu cupón de descuento. Y si prefieres, lo conversamos primero en tu llamada gratuita.';
   var planTxt=function(){return plan==='cuotas'?cu.numero+' cuotas de '+money(cu.monto):'pago completo de '+money(precio)};
+  $('#btnCupon').href=wa('Hola Mónica. Soy parte de Mujeres con Propósito y quiero reclamar mi cupón de descuento para Evolución.\nMi nombre:');
   function payRefresh(){
     var link=(C.stripe||{})[plan];
-    $('#btnCard').href=link||wa('Hola Mónica. Quiero inscribirme en Evolución ('+planTxt()+') y pagar con tarjeta.');
     $$('.js-monto').forEach(function(e){e.textContent=plan==='cuotas'?money(cu.monto):money(precio)});
-    $('#btnZelle').href=wa('Hola Mónica. Acabo de pagar por Zelle mi inscripción en Evolución ('+planTxt()+').\nMi nombre:\nTe adjunto el comprobante.');
+    $('#zelBox').hidden=metodo!=='zelle';
+    $('#btnReservar').href=metodo==='zelle'
+      ? wa('Hola Mónica. Reservé mi lugar en Evolución y pagué por Zelle ('+planTxt()+').\nMi nombre:\nTe adjunto el comprobante.')
+      : (link||wa('Hola Mónica. Quiero reservar mi lugar en Evolución ('+planTxt()+') y pagar con tarjeta.'));
   }
   $$('#cuoSeg button').forEach(function(b){b.addEventListener('click',function(){$$('#cuoSeg button').forEach(function(x){x.classList.toggle('on',x===b)});plan=b.dataset.v;payRefresh()})});
+  $$('input[name=metodo]').forEach(function(r){r.addEventListener('change',function(){metodo=r.value;payRefresh()})});
   payRefresh();
   function openIns(){$('#inscribirme').open=true}
   $$('.js-ins').forEach(function(a){a.addEventListener('click',openIns)});
