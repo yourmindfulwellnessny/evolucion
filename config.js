@@ -19,8 +19,8 @@ window.CONFIG = {
   // En Stripe, en "After payment" elige "Don't show confirmation page" y pon esta dirección:
   //   https://www.mindfulbymonica.com/evolucion/gracias.html?session_id={CHECKOUT_SESSION_ID}
   stripe: {
-    // pendiente: enlace nuevo de $599 (el anterior era de $600: https://book.stripe.com/14A4gA6EVfsMgAg0e2enS0q)
-    completo: "",
+    // enlace de $599 (creado 2026-12-07)
+    completo: "https://buy.stripe.com/28E3cwe7ngwQgAge4SenS0B",
     cuotas: ""
   },
 
